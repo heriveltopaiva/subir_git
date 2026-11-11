@@ -1,0 +1,70 @@
+===============================================================================
+RESUMO E ANÁLISE: ARQUITETURA DE IA LOCAL E FLUXO DE DESENVOLVIMENTO
+===============================================================================
+
+Este documento reúne os conceitos explicados sobre o funcionamento da IA Local
+(Ollama), o dimensionamento de hardware (RTX 3060 12GB), a otimização de desempenho
+no editor de código e as estratégias de organização por meio de regras locais.
+
+-------------------------------------------------------------------------------
+1. COMO A IA LOCAL PROCESSA AS SUAS PERGUNTAS
+-------------------------------------------------------------------------------
+* Passagem Completa pelos Parâmetros: Sempre que você envia uma pergunta ou gera um
+  trecho de código, o modelo (ex: Qwen 3.5 9B ou modelos menores de 1.8B) passa
+  obrigatoriamente por TODOS os seus parâmetros para calcular a próxima palavra
+  mais provável. Ele não pesquisa em um banco de dados fixo; ele gera a lógica em
+  tempo real por meio de bilhões de multiplicações matemáticas.
+* Resolução de Problemas Complexos: Modelos puros não dividem tarefas complexas sozinhos
+  estruturalmente. O que muda em perguntas complexas é que o modelo consome mais
+  "Contexto" (histórico da conversa). A divisão de tarefas em partes só acontece
+  de forma autônoma se você utilizar uma arquitetura de múltiplos agentes (orquestração).
+
+-------------------------------------------------------------------------------
+2. CAPACIDADE REAL DA SUA GPU (RTX 3060 12GB + 30GB RAM)
+-------------------------------------------------------------------------------
+* Múltiplos Agentes: Com 12GB de VRAM, você não está limitado a apenas dois agentes.
+  Modelos leves de 1.8B ocupam entre 1.2GB e 1.5GB de VRAM após a quantização (Q4_K_M).
+  Como o Ollama carrega o modelo na memória apenas UMA vez, múltiplos agentes podem
+  consultar esse mesmo modelo na VRAM simultaneamente.
+* Modelos Maiores: O seu setup atual tem folga e capacidade para rodar modelos mais
+  robustos e inteligentes, como o Qwen 2.5 Coder 7B ou Llama 3.1 8B (que ocupam
+  cerca de 5GB a 6GB de VRAM), permitindo lógica mais apurada para o desenvolvimento
+  do seu projeto CRM AutoInsight.
+* Espaço de Processamento: O tamanho do arquivo do modelo no SSD é pequeno. O espaço
+  crítico que você precisa monitorar é o "KV Cache" na VRAM, que aumenta conforme
+  o histórico da conversa (contexto) entre os agentes fica muito longo.
+
+-------------------------------------------------------------------------------
+3. CURSOR VS. VS CODE (COM A EXTENSÃO CONTINUE)
+-------------------------------------------------------------------------------
+* Cursor (Foco em Nuvem): O editor Cursor oferece excelentes funções de IA (como o
+  Composer), mas ele foi desenhado para brilhar com modelos de nuvem pagos (Claude,
+  GPT-4o). A integração dele com modelos locais (Ollama) é limitada e engessada.
+* VS Code + Continue (Foco em IA Local): É a melhor estratégia para o seu caso.
+  A extensão Continue oferece controle total sobre os arquivos de contexto locais,
+  indexação de pastas e customização transparente para desenvolvedores que preferem
+  rodar seus próprios modelos offline no Linux sem restrições ou assinaturas.
+
+-------------------------------------------------------------------------------
+4. POR QUE O VS CODE FICA LENTO E COMO OTIMIZAR O CONTINUE
+-------------------------------------------------------------------------------
+Ao contrário do terminal Bash (que envia apenas a sua pergunta curta), as extensões
+de código enviam instruções ocultas pesadas (System Prompts) e tentam ler linhas e
+arquivos ao redor a todo instante. Para resolver o lag, otimize o arquivo `config.json`:
+  * Aumente o `debounceDelay` do Autocomplete para 500ms (evita requisições a cada tecla).
+  * Limite o `maxPromptTokens` para 1024 ou 2048 (economiza VRAM e reduz o texto enviado).
+  * Crie o hábito de limpar o histórico do chat lateral frequentemente para não acumular contexto antigo.
+
+-------------------------------------------------------------------------------
+5. ESTRATÉGIA DE REGRAS NA RAIZ DO PROJETO
+-------------------------------------------------------------------------------
+A sua abordagem de colocar arquivos de diretrizes, regras e habilidades na raiz de
+cada projeto está totalmente correta. No VS Code com Continue, você pode tirar
+proveito disso de duas maneiras:
+  * Manual: Usando o comando `@` no chat lateral para referenciar o seu arquivo de
+    regras (ex: `@regras.md`) antes de pedir a geração de um código.
+  * Automática: Criando um arquivo `.continuerc.json` na raiz da pasta do seu projeto.
+    Dessa forma, o Continue lerá as diretrizes exclusivas daquele repositório toda
+    vez que a pasta for aberta, impedindo que regras do AutoInsight se misturem com
+    outros projetos ou estudos independentes.
+===============================================================================

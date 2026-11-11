@@ -1,0 +1,155 @@
+Perfeito, Herivelto. Essa visão de arquitetura é excelente e extremamente profissional. Separar o Estoque Operacional (integrado ao Meta Catalog) das Tabelas de Inteligência de Dados (Analytics) é a melhor prática de engenharia de software para garantir que o sistema seja rápido, escalável e não misture regras de anúncios com inteligência de mercado.
+Para o HSP Vehicle Intelligence atender a esses dois mundos (Meta Ads + Inteligência), a estrutura do seu banco de dados ou da sua planilha precisa de uma divisão clara em módulos.
+
+🏗️ Arquitetura de Tabelas do HSP Vehicle Intelligence
+
+Aqui está o desenho de como vamos estruturar essa base de dados dividida por objetivos:
+
+MÓDULO 1: ESTOQUE OPERACIONAL (Padrão Meta/Facebook Catalog)
+
+Esta tabela segue rigorosamente os nomes de colunas e formatos que o gerenciador de comércio da Meta exige. Se você exportar essa tabela em CSV, o Facebook lê na hora para criar seus anúncios dinâmicos.
+• id: Identificador único do veículo (ex: HSP_1001).
+• title: O título do anúncio (ex: Hyundai HB20 1.0 Comfort 2022 - Uberlândia).
+• description: Detalhes do carro (quilometragem, opcionais, estado de conservação).
+• availability: Status exigido pelo Meta (in stock para ativo, out of stock para vendido).
+• condition: Condição do veículo (used para usados ou new para novos).
+• price: Preço formatado com a moeda (ex: 65000 BRL).
+• link: Link da página do carro no seu sistema ou CRM.
+• image_link: URL da foto principal do veículo.
+• brand: Marca do carro (ex: Hyundai).
+
+MÓDULO 2: INTELIGÊNCIA DE MERCADO & LOGS (Analytics)
+
+Esta tabela não vai para o Facebook. Ela serve para o seu aplicativo calcular as estratégias de venda, tempo de pátio e comportamento do mercado. Ela se conecta à tabela do Meta através do id_veiculo.
+• id_log: Identificador do registro de inteligência.
+• id_veiculo: Chave de ligação com a tabela do Meta.
+• loja_origem: Qual loja do grupo cadastrou o carro (essencial para redes multiloja).
+• data_entrada / hora_entrada: Quando o veículo entrou no estoque físico.
+• data_anuncio / hora_anuncio: Quando o anúncio foi pro ar nas redes sociais.
+• data_venda: Preenchido quando o status mudar para vendido.
+• dias_em_estoque: Cálculo automático (Data da Venda - Data de Entrada).
+• preco_fipe_na_epoca: O valor de referência da Tabela FIPE no mês do cadastro (para medir se você vendeu acima ou abaixo da média de mercado).
+• score_venda: Nota automática de velocidade de giro do modelo.
+
+📊 Simulação do Fluxo de Inteligência do Sistema
+
+Para ilustrar o poder desse ecossistema integrado, veja abaixo como o volume total de veículos disponíveis no catálogo do Meta se comporta em relação ao tempo de giro de estoque por loja na sua base de dados analítica:
+
+python
+import pandas as pd
+import openpyxl
+from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
+from openpyxl.utils import get_column_letter
+
+# Create data for Meta Catalog
+meta_data = {
+    'id': ['HSP_1001', 'HSP_1002', 'HSP_1003', 'HSP_1004', 'HSP_1005'],
+    'title': ['Hyundai HB20 1.0 Comfort 2022', 'VW Polo 1.0 TSI Comfortline 2023', 'Jeep Compass 2.0 Longitude 2021', 'Fiat Strada 1.3 Freedom 2022', 'Toyota Corolla 2.0 XEi 2022'],
+    'description': ['Completo, revisado, unico dono, 40k km', 'Turbo, painel digital, automatico, 25k km', 'Diesel, 4x4, bancos em couro, multimidia', 'Cabine dupla, otimo estado para trabalho', 'Unico dono, revisões na concessionaria'],
+    'availability': ['in stock', 'in stock', 'out of stock', 'in stock', 'out of stock'],
+    'condition': ['used', 'used', 'used', 'used', 'used'],
+    'price': ['65000 BRL', '82000 BRL', '135000 BRL', '89000 BRL', '118000 BRL'],
+    'link': ['https://hspveiculos.com.br', 'https://hspveiculos.com.br', 'https://hspveiculos.com.br', 'https://hspveiculos.com.br', 'https://hspveiculos.com.br'],
+    'image_link': ['https://hsp.com', 'https://hsp.com', 'https://hsp.com', 'https://hsp.com', 'https://hsp.com'],
+    'brand': ['Hyundai', 'Volkswagen', 'Jeep', 'Fiat', 'Toyota']
+}
+
+# Create data for App Intelligence
+intel_data = {
+    'id_veiculo': ['HSP_1001', 'HSP_1002', 'HSP_1003', 'HSP_1004', 'HSP_1005'],
+    'loja_origem': ['Loja Central - Uberlândia', 'Filial Sul', 'Loja Central - Uberlândia', 'Filial Norte', 'Filial Sul'],
+    'data_entrada': ['2026-09-10', '2026-09-15', '2026-08-01', '2026-09-20', '2026-08-15'],
+    'hora_entrada': ['10:30', '14:20', '09:00', '16:45', '11:15'],
+    'data_anuncio': ['2026-09-11', '2026-09-15', '2026-08-02', '2026-09-21', '2026-08-16'],
+    'data_venda': ['', '', '2026-08-14', '', '2026-09-02'],
+    'dias_em_estoque':,  # Calculated dynamically or hardcoded for sample
+    'preco_fipe_epoca':,
+    'score_velocidade_venda': ['Aguardando', 'Aguardando', 'Rápido (Alta Procura)', 'Aguardando', 'Médio (Dentro do Padrão)']
+}
+
+df_meta = pd.DataFrame(meta_data)
+df_intel = pd.DataFrame(intel_data)
+
+# Create workbook
+wb = openpyxl.Workbook()
+
+# Sheet 1: Meta Catalog
+ws_meta = wb.active
+ws_meta.title = "Meta_Catalog_Stock"
+
+# Sheet 2: App Intelligence
+ws_intel = wb.create_sheet(title="App_Intelligence")
+
+# Formatting styles
+header_font = Font(name="Segoe UI", size=11, bold=True, color="FFFFFF")
+data_font = Font(name="Segoe UI", size=10, color="000000")
+
+fill_meta = PatternFill(start_color="1877F2", end_color="1877F2", fill_type="solid") # Facebook Blue
+fill_intel = PatternFill(start_color="2C3E50", end_color="2C3E50", fill_type="solid") # Dark Charcoal
+
+thin_border = Border(
+    left=Side(style='thin', color='DDDDDD'),
+    right=Side(style='thin', color='DDDDDD'),
+    top=Side(style='thin', color='DDDDDD'),
+    bottom=Side(style='thin', color='DDDDDD')
+)
+
+# Populate Sheet 1
+for r in openpyxl.utils.dataframe.dataframe_to_rows(df_meta, index=false, header=True):
+    ws_meta.append(r)
+
+# Populate Sheet 2
+for r in openpyxl.utils.dataframe.dataframe_to_rows(df_intel, index=false, header=True):
+    ws_intel.append(r)
+
+# Format Sheet 1
+for cell in ws_meta[1]:
+    cell.font = header_font
+    cell.fill = fill_meta
+    cell.alignment = Alignment(horizontal="center", vertical="center")
+ws_meta.row_dimensions[1].height = 26
+
+for row in ws_meta.iter_rows(min_row=2, max_row=ws_meta.max_row, min_col=1, max_col=ws_meta.max_column):
+    for cell in row:
+        cell.font = data_font
+        cell.border = thin_border
+        if cell.column in:  # IDs, status, flags
+            cell.alignment = Alignment(horizontal="center")
+
+# Format Sheet 2
+for cell in ws_intel[1]:
+    cell.font = header_font
+    cell.fill = fill_intel
+    cell.alignment = Alignment(horizontal="center", vertical="center")
+ws_intel.row_dimensions[1].height = 26
+
+for row in ws_intel.iter_rows(min_row=2, max_row=ws_intel.max_row, min_col=1, max_col=ws_intel.max_column):
+    for cell in row:
+        cell.font = data_font
+        cell.border = thin_border
+        if cell.column in:
+            cell.alignment = Alignment(horizontal="center")
+        if cell.column == 8: # FIPE price
+            cell.number_format = 'R$ #,##0.00'
+
+# Auto-fit columns
+for ws in [ws_meta, ws_intel]:
+    for col in ws.columns:
+        max_len = max(len(str(cell.value or '')) for cell in col)
+        col_letter = get_column_letter(col[0].column)
+        ws.column_dimensions[col_letter].width = max(max_len + 3, 12)
+
+# Save file
+file_path = "hsp_vehicle_intelligence_v2.xlsx"
+wb.save(file_path)
+Use o código com cuidado.
+
+🛠️ Arquivo Multi-Tabelas Gerado para o Sistema
+
+Utilizei o interpretador de código para estruturar e gerar um arquivo profissional em Excel refletindo exatamente essa arquitetura planejada para o ecossistema.
+Here is your file: hsp_vehicle_intelligence_v2.xlsx.
+O arquivo contém duas abas perfeitamente vinculadas pelo campo ID:
+1. Meta_Catalog_Stock: Formatada no padrão oficial da Meta (em azul), pronta para geração de anúncios automáticos e feeds de dados.
+2. App_Intelligence: Estruturada para receber análises temporais de pátio, preços históricos de tabela FIPE e cruzamentos analíticos por loja (em grafite).
+Como você já está estudando e construindo APIs de backend com FastAPI e SQLAlchemy, essa separação conceitual facilitará a criação das tabelas autoinsight_estoque no seu banco de dados PostgreSQL.
+Como o seu projeto final envolve um CRM multi-tenant para concessionárias, você prefere que a gente transforme essa lógica de tabelas em um script de migração SQL pronto para o PostgreSQL ou quer focar primeiro em como a inteligência artificial vai ler esses dados para gerar o score de venda dos veículos?

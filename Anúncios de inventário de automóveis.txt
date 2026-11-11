@@ -1,0 +1,46 @@
+Anúncios de inventário de automóveis
+Updated: 5 de dez de 2025
+Os anúncios no Status do WhatsApp são disponibilizados por meio da API de Marketing. Saiba mais sobre anúncios no Status do WhatsApp.
+Os anúncios de inventário automotivo do Facebook usam sinais de intenção em todos os dispositivos para promover automaticamente veículos relevantes do seu inventário com criativos únicos no Facebook. Esses anúncios são uma solução vertical para a indústria automotiva que inclui um formato de criativo personalizado, modelos de dados e otimização da veiculação de anúncios importantes aos clientes do setor.
+Antes de começar
+Antes de começar a usar anúncios de inventário de automóveis, consulte estes tópicos:
+Visão geral
+Introdução
+Próximas etapas
+Para usar anúncios de inventário de automóveis, siga estes guias:
+Criar um catálogo de automóveis
+Formatos compatíveis
+Campos compatíveis para veículos
+Campos compatíveis – Concessionária
+Como definir eventos de automóveis
+Gerenciar seu público
+Criar os anúncios
+Você achou esta página útil?
+Ícone de polegar para cima
+Ícone de polegar para baixo
+Meta
+FacebookInstagramXLinkedInYouTube
+Desenvolva com a Meta
+IA
+Meta Horizon
+Tecnologias sociais
+Notícias
+Meta for Developers
+Blog
+Casos de sucesso
+Suporte
+Suporte ao desenvolvedor
+Ferramenta de bug
+Status da plataforma
+Fórum da Comunidade de Desenvolvedores
+Relatar um incidente
+Quem somos
+Sobre
+Carreiras
+Termos e políticas
+Iniciativas de plataforma responsável
+Termos da plataforma
+Políticas do Desenvolvedor
+Política de Privacidade
+Cookies
+Português (Brasil)

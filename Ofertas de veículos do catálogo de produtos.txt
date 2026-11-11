@@ -1,0 +1,78 @@
+Ofertas de veículos do catálogo de produtos
+Updated: 27 de ago de 2024
+Os anúncios no Status do WhatsApp são disponibilizados por meio da API de Marketing. Saiba mais sobre anúncios no Status do WhatsApp.
+Leitura
+ProductCatalogVehicleOffers.
+Exemplo
+Selecionar idioma
+
+HTTP
+GET /v25.0/{product-catalog-id}/vehicle_offers HTTP/1.1
+Host: graph.facebook.com
+
+Teste no Explorador da Graph API
+Para saber como usar a Graph API, leia nosso guia Como usar a Graph API
+Parâmetros
+Parâmetro	Descrição
+bulk_pagination
+booleano
+bulk_pagination
+filter
+Uma regra codificada em JSON
+filter
+Campos
+A leitura a partir dessa borda retornará um resultado no formato JSON:
+
+{
+"data": [],
+"paging": {},
+"summary": {}
+}
+data
+Uma lista de nós VehicleOffer.
+paging
+Para obter mais detalhes sobre paginação, consulte o guia da Graph API.
+summary
+Informações agregadas sobre a borda, como contagens. Especifique os campos que deseja buscar no parâmetro de resumo (por exemplo, summary=total_count).
+Campo	Descrição
+total_count
+unsigned int32
+total_count
+Códigos de erro
+Código de erro	Descrição
+200
+Erro de permissões
+Criação
+Não é possível executar essa operação no ponto de extremidade.
+Atualização
+Não é possível executar essa operação no ponto de extremidade.
+Exclusão
+Não é possível executar essa operação no ponto de extremidade.
+Você achou esta página útil?
+Ícone de polegar para cima
+Ícone de polegar para baixo
+Meta
+FacebookInstagramXLinkedInYouTube
+Desenvolva com a Meta
+IA
+Meta Horizon
+Tecnologias sociais
+Notícias
+Meta for Developers
+Blog
+Casos de sucesso
+Suporte
+Suporte ao desenvolvedor
+Ferramenta de bug
+Status da plataforma
+Fórum da Comunidade de Desenvolvedores
+Relatar um incidente
+Quem somos
+Sobre
+Carreiras
+Termos e políticas
+Iniciativas de plataforma responsável
+Termos da plataforma
+Políticas do Desenvolvedor
+Política de Privacidade
+Cookies

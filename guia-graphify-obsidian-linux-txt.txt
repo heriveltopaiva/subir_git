@@ -1,0 +1,107 @@
+================================================================================
+GUIA PRÁTICO: GRAPHIFY + OBSIDIAN NO LINUX (INCLUINDO ARQUIVOS .TXT)
+================================================================================
+
+Este arquivo reúne todos os comandos e passos para instalar o Graphify no Linux,
+processar pastas (incluindo arquivos .txt e .md) e abrir o grafo resultante no
+Obsidian.
+
+--------------------------------------------------------------------------------
+1. INSTALAÇÃO DO GRAPHIFY NO LINUX (USANDO UV)
+--------------------------------------------------------------------------------
+O pacote no PyPI chama-se "graphifyy" (com dois 'y'), mas o comando no terminal
+é "graphify" (com um 'y').
+
+Passo 1.1: Instale o gerenciador de pacotes uv (evita conflitos no Linux):
+  curl -LsSf https://astral.sh/uv/install.sh | sh
+
+Passo 1.2: Atualize o shell ou reinicie o terminal:
+  source ~/.bashrc
+  (Se usar Zsh, rode: source ~/.zshrc)
+
+Passo 1.3: Instale o Graphify globalmente:
+  uv tool install graphifyy
+
+Passo 1.4: Verifique se a instalação funcionou:
+  graphify --help
+
+--------------------------------------------------------------------------------
+2. COMO PROCESSAR ARQUIVOS .TXT E DOCUMENTOS NO GRAPHIFY
+--------------------------------------------------------------------------------
+O Graphify analisa arquivos de texto, notas em Markdown, PDFs e código.
+Para garantir que seus arquivos .txt sejam lidos sem problemas pelo parser de
+documentos (que dá prioridade nativa a .md e .pdf), siga estas recomendações:
+
+Passo 2.1: Acesse a pasta onde estão seus arquivos .txt:
+  cd /caminho/da/sua/pasta
+
+Passo 2.2: (Opcional, mas recomendado) Converta ou copie .txt para .md:
+  Se o Graphify ignorar algum .txt puro na varredura padrão, crie cópias .md
+  com um comando simples no terminal Linux:
+  for f in *.txt; do cp "$f" "${f%.txt}.md"; done
+
+Passo 2.3: Extraia o grafo de conhecimento (usando LLM/subagentes para texto):
+  Nota: Diferente de código-fonte (que roda 100% offline via tree-sitter),
+  arquivos de texto (.txt/.md) e PDFs usam extração semântica (Pass 3).
+  Você pode rodar via assistente de IA ou direto pelo terminal com um backend:
+
+  - Usando um modelo local via Ollama (gratuito e offline):
+    graphify extract . --backend ollama
+
+  - Usando API externa (ex: OpenAI, Gemini, Anthropic, DeepSeek):
+    export OPENAI_API_KEY="sua-chave-aqui"
+    graphify extract . --backend openai
+
+  - Ou pelo assistente de IA (Claude Code / OpenCode / Cursor):
+    graphify install
+    (Depois, abra o assistente na pasta e digite: /graphify .)
+
+Passo 2.4: Gere a visualização e exporte diretamente para o Obsidian:
+  graphify . --obsidian
+
+  Ou, para salvar o cofre (vault) do Obsidian em uma pasta específica:
+  graphify . --obsidian --obsidian-dir ~/vaults/meu-projeto
+
+  Saídas geradas na pasta "graphify-out/":
+  - graphify-out/graph.json       -> Grafo estruturado consultável
+  - graphify-out/graph.html       -> Mapa interativo para abrir no navegador
+  - graphify-out/GRAPH_REPORT.md  -> Resumo dos nós centrais e conexões
+  - graphify-out/obsidian/        -> Cofre pronto com notas .md interligadas
+
+--------------------------------------------------------------------------------
+3. INSTALAR E ABRIR NO OBSIDIAN (LINUX)
+--------------------------------------------------------------------------------
+Passo 3.1: Instale o Obsidian no Linux:
+  - Via Flatpak (recomendado):
+    flatpak install flathub md.obsidian.Obsidian
+
+  - Via AppImage:
+    Baixe em https://obsidian.md/download, dê permissão e execute:
+    chmod +x Obsidian-*.AppImage
+    ./Obsidian-*.AppImage
+
+Passo 3.2: Abra o cofre gerado pelo Graphify:
+  1. Abra o Obsidian.
+  2. Clique em "Open folder as vault" (Abrir pasta como cofre).
+  3. Selecione a pasta "graphify-out/obsidian/" (ou ~/vaults/meu-projeto).
+  4. Vá em Settings (Configurações) -> Community Plugins -> ative o "Dataview"
+     para visualizar as tabelas dinâmicas geradas automaticamente.
+
+--------------------------------------------------------------------------------
+4. COMANDOS ÚTEIS PARA CONSULTAR E ATUALIZAR O GRAFO
+--------------------------------------------------------------------------------
+- Fazer perguntas ao grafo sem gastar tokens lendo os arquivos originais:
+  graphify query "Quais são os principais temas nos meus arquivos?"
+
+- Ver o caminho de conexão entre dois conceitos:
+  graphify path "ConceitoA" "ConceitoB"
+
+- Explicar um nó específico do grafo:
+  graphify explain "NomeDoNo"
+
+- Atualizar o grafo apenas com arquivos novos ou modificados:
+  graphify . --update
+
+- Monitorar a pasta automaticamente enquanto você edita arquivos:
+  graphify . --watch
+================================================================================

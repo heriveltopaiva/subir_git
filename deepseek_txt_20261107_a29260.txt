@@ -1,0 +1,252 @@
+================================================================
+MANUAL DE INSTRUÇÕES — COMANDOS DE PROMPT
+Versão 1.0 · Guia completo de uso, posicionamento e combinação
+================================================================
+
+----------------------------------------------------------------
+1. O QUE SÃO ESSES COMANDOS
+----------------------------------------------------------------
+São atalhos de palavras-chave (prompt shortcuts) que você digita
+junto com seu pedido para mudar COMO a IA responde — o tom, a
+profundidade, o formato ou o nível de crítica. Não são comandos
+oficiais de nenhuma plataforma; funcionam como instruções em
+linguagem natural que a IA interpreta.
+
+REGRA BÁSICA: sempre escreva o comando exatamente como está
+(com a barra "/"), seguido do seu pedido ou do material a ser
+analisado.
+
+----------------------------------------------------------------
+2. TABELA-RESUMO DE TODOS OS COMANDOS
+----------------------------------------------------------------
+#   COMANDO          FUNÇÃO                              POSIÇÃO
+1   /human           Tom natural, humano, sem jargão     Começo
+2   /Blindspot       Expõe erro crítico / ponto cego     Final
+3   /X10THINK        Análise profunda passo a passo      Começo
+4   /KILLCRITIC      Crítica brutalmente honesta         Final
+5   /ALT3            3 alternativas distintas            Final
+6   /ELI10 (/ELI5)   Explica como para criança           Começo/Final
+7   /TRUTHMODE       Precisão, reduz alucinação          Começo
+8   /TABULAR         Converte em tabela limpa            Final
+9   /ACT AS [papel]  Assume persona de especialista      Começo
+10  Passo a passo    Mostra raciocínio antes da resposta Final
+11  /LISTIFY         Transforma em lista de pontos       Final
+
+----------------------------------------------------------------
+3. FICHA DETALHADA DE CADA COMANDO
+----------------------------------------------------------------
+
+3.1 /human
+- O que faz: remove o "sotaque de IA", deixa a linguagem
+  coloquial, direta e natural.
+- Quando usar: redes sociais, e-mails casuais, mensagens,
+  quando a resposta ficou rígida ou formal demais.
+- Onde colocar: COMEÇO. Se quiser no final, escreva:
+  "Reescreva tudo acima em tom /human."
+- Exemplo: /human Me explica o que é CDB de um jeito simples.
+- Cuidado: sozinho no final, às vezes humaniza só metade.
+
+3.2 /Blindspot
+- O que faz: identifica e expõe o erro mais crítico ou o
+  ponto cego da sua ideia, estratégia ou texto.
+- Quando usar: antes de lançar produto, enviar proposta,
+  tomar decisão importante.
+- Onde colocar: FINAL (a IA precisa ler a ideia primeiro).
+- Exemplo: [cole sua estratégia]. /Blindspot Qual o erro
+  mais fatal que eu não estou vendo?
+
+3.3 /X10THINK
+- O que faz: força análise profunda, passo a passo, com
+  solução estratégica de alto nível.
+- Quando usar: problemas complexos, decisões estratégicas,
+  quando não quer resposta superficial.
+- Onde colocar: COMEÇO.
+- Exemplo: /X10THINK Como valido uma ideia de SaaS com
+  orçamento zero?
+
+3.4 /KILLCRITIC
+- O que faz: desliga a bajulação, faz crítica brutalmente
+  honesta e realista, apontando erros e fraquezas.
+- Quando usar: quando precisa de feedback real (mesmo
+  desconfortável), para testar resistência de um plano.
+- Onde colocar: FINAL.
+- Exemplo: Aqui está meu plano: [texto]. /KILLCRITIC
+  Aponte as fraquezas reais.
+- Cuidado: sem contexto/restrições reais, a crítica fica
+  vazia. Diga orçamento, equipe, prazo.
+
+3.5 /ALT3
+- O que faz: entrega 3 alternativas de resposta distintas
+  e criativas.
+- Quando usar: quando está indeciso ou quer estimular a
+  criatividade e comparar possibilidades.
+- Onde colocar: FINAL.
+- Exemplo: Preciso divulgar meu curso sem gastar em
+  anúncios. /ALT3
+
+3.6 /ELI10 (ou /ELI5)
+- O que faz: explica como se fosse para uma criança de 10
+  (ou 5) anos.
+- Quando usar: para testar se você entendeu — se a
+  explicação continuar confusa, o conceito é abstrato demais.
+- Onde colocar: começo ou final.
+- Exemplo: /ELI10 O que é inflação?
+
+3.7 /TRUTHMODE
+- O que faz: foca em precisão, reduz especulação e
+  alucinação, marcando explicitamente as partes incertas.
+- Quando usar: verificação de dados, fatos históricos,
+  quando não quer que a IA invente.
+- Onde colocar: COMEÇO.
+- Exemplo: /TRUTHMODE Quais foram as causas da Crise de
+  1929? Marque o que for incerto.
+
+3.8 /TABULAR
+- O que faz: converte grandes blocos de texto em tabela limpa.
+- Quando usar: para comparar rapidamente vantagens e
+  desvantagens, listar parâmetros, resumir comparações.
+- Onde colocar: FINAL.
+- Exemplo: Compare Python, JavaScript e Go para backend.
+  /TABULAR
+
+3.9 /ACT AS [papel]
+- O que faz: faz a IA interpretar um especialista específico.
+- Quando usar: quando quer "cheiro profissional" na área e
+  evitar sugestões leigas.
+- Onde colocar: COMEÇO.
+- Exemplo: /ACT AS auditor financeiro sênior Revise este
+  orçamento: [texto].
+
+3.10 Passo a passo
+- O que faz: força a IA a mostrar o raciocínio antes da
+  resposta.
+- Quando usar: quando suspeita que a IA "acertou por acaso"
+  — ver os passos revela onde está a falha lógica.
+- Onde colocar: FINAL (ou junto do pedido).
+- Exemplo: Resolva este problema de lógica. Passo a passo.
+
+3.11 /LISTIFY
+- O que faz: transforma o texto em lista de pontos clara.
+- Quando usar: quando precisa executar algo — lista é mais
+  operacional que texto corrido.
+- Onde colocar: FINAL.
+- Exemplo: Como organizar minha rotina de estudos?
+  /LISTIFY
+
+----------------------------------------------------------------
+4. REGRA DE OURO DE POSICIONAMENTO
+----------------------------------------------------------------
+Comando de "como pensar"  -> COMEÇO.
+Comando de "como entregar / revisar" -> FINAL.
+
+COMEÇO: /human, /X10THINK, /TRUTHMODE, /ACT AS, /ELI10
+FINAL:  /Blindspot, /KILLCRITIC, /ALT3, /TABULAR,
+        /LISTIFY, Passo a passo
+
+Único caso em que a posição realmente importa:
+/human (começo) e /KILLCRITIC (final).
+
+----------------------------------------------------------------
+5. COMBINAÇÕES PRONTAS (COPIE E USE)
+----------------------------------------------------------------
+
+5.1 Avaliar um plano a fundo
+---
+/X10THINK
+
+[cole seu plano aqui]
+
+/Blindspot
+
+/KILLCRITIC
+
+/ALT3
+
+Por fim, reescreva a alternativa mais viável em tom /human.
+---
+Lógica: raciocínio profundo -> contexto -> ponto cego +
+crítica -> alternativas -> humaniza o resultado.
+
+5.2 Aprender um conceito difícil
+---
+/ELI10
+
+/TRUTHMODE
+
+Me explique [conceito]. Depois, /LISTIFY os pontos
+principais.
+---
+Lógica: explica simples -> com precisão -> lista.
+
+5.3 Comparar opções
+---
+/ACT AS especialista em [área]
+
+Compare [opção A], [opção B] e [opção C] para [objetivo].
+
+/TABULAR
+
+/ALT3
+---
+Lógica: persona especialista -> comparação -> tabela ->
+alternativas.
+
+5.4 Testar resistência de uma ideia
+---
+[descreva sua ideia com restrições reais: orçamento,
+prazo, equipe]
+
+/KILLCRITIC
+
+/Blindspot
+
+Antes de responder, liste quais informações eu não forneci
+que podem fazer sua conclusão estar errada.
+---
+Lógica: crítica dura -> ponto cego -> expõe premissas
+ocultas.
+
+----------------------------------------------------------------
+6. COMO SE APROXIMAR DA "REALIDADE" (3 REGRAS)
+----------------------------------------------------------------
+1. DÊ RESTRIÇÕES DE CONTEXTO. Só /KILLCRITIC não basta.
+   Diga: "Sou uma pessoa só, orçamento de R$ 5.000".
+   Sem restrições, a crítica é vazia.
+2. COMBINE COMANDOS EM SEQUÊNCIA. Divergir primeiro
+   (/ALT3), depois convergir (/KILLCRITIC), depois refinar
+   (/X10THINK).
+3. PEÇA AS PREMISSAS OCULTAS. Sempre que quiser realidade,
+   adicione no final:
+   "Antes de responder, liste quais informações eu não
+   forneci que podem fazer sua conclusão estar errada."
+
+----------------------------------------------------------------
+7. ERROS COMUNS (EVITE)
+----------------------------------------------------------------
+ERRO                                  | CORREÇÃO
+--------------------------------------|-------------------------
+/KILLCRITIC no começo sem contexto    | Coloque no final, depois
+                                      | do material
+/human sozinho no final               | Use no começo, ou escreva
+                                      | "reescreva em /human"
+Empilhar 6 comandos sem pedido claro  | Máximo 3-4 comandos, com
+                                      | pedido explícito
+Esperar "realidade" sem restrições    | Informe orçamento, prazo,
+                                      | equipe, objetivo
+Escrever comando sem a barra          | Mantenha o formato
+                                      | /comando
+
+----------------------------------------------------------------
+8. CHECKLIST RÁPIDO ANTES DE ENVIAR
+----------------------------------------------------------------
+[ ] O comando está escrito com a barra "/"?
+[ ] Coloquei comandos de "pensar" no começo e de "revisar"
+    no final?
+[ ] Dei contexto real (orçamento, prazo, objetivo)?
+[ ] Usei no máximo 3-4 comandos?
+[ ] Pedi para a IA listar as premissas incertas quando
+    preciso de realidade?
+
+================================================================
+FIM DO MANUAL
+================================================================
