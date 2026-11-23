@@ -1,0 +1,71 @@
+Documentação: OSINT, Google Dorks e DorkSearch
+Aprenda como os dorks de busca impulsionam a inteligência de código aberto, o que eles podem revelar, quando é legal usá-los e como o DorkSearch ajuda você a trabalhar com mais rapidez e segurança em investigações reais.
+
+O que são search dorks?
+Uma busca dork (frequentemente chamada de Google dork ) é uma consulta de pesquisa cuidadosamente construída que utiliza operadores avançados como `&&` site:, filetype:`&&` intitle:e inurl:`&&` para descobrir informações indexadas, mas não óbvias. Em OSINT (Inteligência de Fontes Abertas) e investigações cibernéticas, dorks são usados ​​diariamente para mapear a superfície de ataque, descobrir documentos expostos e compreender a pegada digital de uma organização.
+
+Em vez de digitar uma pesquisa vaga como "página de login" , um investigador pode combinar operadores para fazer uma pergunta precisa, como:
+
+site:example.com (intitle:"login" OR inurl:login) -site:support.example.com
+Esse estilo de pesquisa OSINT não se limita ao Google. As mesmas ideias se aplicam ao Bing, DuckDuckGo e plataformas de busca internas, e é por isso que o DorkSearch trata a própria consulta como um objeto de primeira classe.
+
+O que os especialistas em informática podem revelar em investigações de código aberto e cibernéticas?
+Utilizadas corretamente, as ferramentas de busca de ameaças (dorks) ajudam analistas e caçadores de ameaças a descobrir dados de alto impacto que já são públicos, mas de difícil acesso. Os objetivos comuns incluem:
+
+Descoberta de infraestrutura – localização de portais VPN, painéis de administração, dashboards na nuvem e serviços expostos em toda a presença externa de um alvo.
+Inteligência de documentos e arquivos – revelando PDFs, planilhas, apresentações de slides, backups e trechos de código relacionados a uma empresa, conjunto de tecnologias ou indivíduo.
+Detecção de vazamentos e erros de configuração – identificação de índices abertos, buckets S3 públicos, repositórios Git e ambientes de teste que não deveriam estar expostos.
+OSINT de pessoas e organizações – enriquecendo investigações com currículos, biografias, pesquisas publicadas, slides de conferências e perfis armazenados.
+Enriquecimento da inteligência de ameaças – transição de indicadores de comprometimento (domínios, hashes, endereços de e-mail) para infraestrutura relacionada e relatórios públicos.
+O DorkSearch foi desenvolvido para tornar esses fluxos de trabalho de OSINT repetíveis e compartilháveis. Em vez de manter consultas poderosas em anotações pessoais, você pode armazená-las, marcá-las e executá-las a partir de uma única interface.
+
+É legal usar o Google Dorking?
+Na maioria das jurisdições, usar mecanismos de busca públicos para acessar informações disponíveis publicamente é legal , mas existem limites importantes. Os operadores de busca não lhe dão acesso especial; eles simplesmente alteram a forma como um mecanismo de busca filtra e classifica o conteúdo que já está indexado.
+
+Os problemas começam quando dorks são usados ​​para realizar atividades claramente maliciosas. Exemplos incluem:
+
+Exploração de sistemas expostos sem permissão.
+Tentativas de ataques de preenchimento de credenciais ou de força bruta após a descoberta de um painel de login.
+Coleta de dados pessoais em violação das normas de privacidade.
+Ignorar os termos de serviço dos mecanismos de busca ou das plataformas de destino.
+O DorkSearch foi projetado para defensores, equipes vermelhas que operam sob contrato e analistas OSINT legítimos . Sempre:
+
+Trabalhar dentro de um escopo definido e com a devida permissão.
+Respeite as leis, regulamentos e requisitos de proteção de dados locais.
+Siga os processos coordenados de divulgação de vulnerabilidades ou de divulgação responsável.
+Consulte sua equipe jurídica ou de compliance caso tenha dúvidas.
+Como o DorkSearch ajuda as equipes de OSINT e inteligência de ameaças
+Gerenciar manualmente centenas de consultas em diversas investigações rapidamente se torna inviável. Abas se multiplicam, anotações ficam desatualizadas e consultas valiosas se perdem em wikis pessoais. O DorkSearch centraliza suas práticas de pesquisa :
+
+Explore – navegue pelo que pretendemos ser a maior coleção central de termos de pesquisa do Google conhecidos online (aproximando-se de um milhão de consultas selecionadas), organizada por perfil de OSINT (pessoas, empresas, infraestrutura, vazamentos de dados) e por tema de investigação.
+Construtor – crie visualmente funções complexas com operadores como site:`&&` inurl:, `&& intitle:`, filetype:`&&` e lógica de exclusão, sem perder o controle da sintaxe.
+Assistente (IA) – descreva um objetivo de OSINT, segurança cibernética ou inteligência de ameaças em linguagem natural e deixe a IA sugerir consultas seguras e bem estruturadas que você pode revisar, refinar e executar. A IA é configurada para gerar apenas consultas concisas, para que você mantenha o controle de cada pesquisa realizada.
+Biblioteca de dorks – armazene, etiquete e refine dorks de alto valor para reutilização em diferentes casos e equipes, criando um ativo duradouro em vez de strings de pesquisa pontuais.
+A plataforma foi criada para dar suporte a fluxos de trabalho em inteligência de ameaças, operações de segurança, proteção contra riscos digitais, testes de intrusão (red teaming) e jornalismo investigativo , onde técnicas repetíveis e bem documentadas podem reduzir drasticamente o tempo de análise. Você sempre pode retornar à interface principal em dorksearch.com para colocar essas técnicas em prática.
+
+Exploração inteligente com IA usando o DorkSearch
+A busca tradicional por informações confidenciais depende da memória, de anotações pessoais e de tentativa e erro. Com o DorkSearch Assist, você pode expressar um objetivo como "mapear painéis expostos para nossa infraestrutura europeia" ou "encontrar PDFs públicos sobre a configuração de SSO em example.com", e a IA irá propor buscas concretas e revisáveis, adaptadas a essa tarefa.
+
+Como a IA é limitada a gerar apenas consultas de pesquisa seguras e de linha única , ela aprimora seu fluxo de trabalho OSINT sem assumir o controle operacional. Você decide qual consulta executar, qual mecanismo usar e como interpretar os resultados. Combinado com nossa extensa biblioteca central de dorks, isso torna o DorkSearch um assistente poderoso tanto para iniciantes quanto para analistas experientes.
+
+Melhores práticas para uma dorkagem responsável
+Seja você um profissional de OSINT (Inteligência de Fontes Abertas), um especialista em testes de segurança cibernética ou um pesquisador de inteligência de ameaças , alguns princípios básicos podem ser muito úteis:
+
+Mantenha-se dentro do escopo – investigue apenas domínios, organizações ou ativos que você esteja autorizado a avaliar, ou que estejam explicitamente dentro do escopo da pesquisa aberta.
+Evite a exploração direta – o objetivo do "dorking" é a descoberta e o conhecimento da situação, não o acesso não autorizado.
+Documente suas consultas – para fins de repetibilidade, auditabilidade e treinamento, especialmente em ambientes de SOC e inteligência de ameaças.
+Respeite os limites de taxa e o arquivo robots.txt – não automatize a extração de dados em grande volume diretamente de mecanismos de busca por meio do DorkSearch.
+O DorkSearch é apenas uma parte de um conjunto de ferramentas OSINT responsável. Combine-o com análise de logs, telemetria de endpoints e outras fontes de inteligência de ameaças para construir uma visão completa sem depender excessivamente de uma única técnica.
+
+Perguntas frequentes
+O DorkSearch realiza as buscas para mim?
+Não. O DorkSearch ajuda você a criar e gerenciar consultas e, em seguida, as abre no mecanismo de busca escolhido (por exemplo, Google ou Bing). Os resultados em si são retornados por esses mecanismos, não pelo DorkSearch.
+
+O DorkSearch consegue encontrar dados que não estão indexados?
+Não. O DorkSearch funciona apenas com informações de código aberto que já estejam indexadas ou disponíveis publicamente na web. Ele não ignora a autenticação nem acessa bancos de dados privados.
+
+O DorkSearch é uma ferramenta de hacking?
+O DorkSearch foi desenvolvido para defensores e investigadores que desejam usar dorks e operadores de pesquisa do Google de forma ética . Ele não inclui módulos de exploração, ataques de senha ou scanners de vulnerabilidades.
+
+Como o DorkSearch usa IA?
+No modo Assist, o DorkSearch usa IA para transformar um objetivo em linguagem natural em uma ou mais sugestões de buscas. A IA é instruída a retornar apenas consultas seguras e de uma única linha , e você mantém o controle sobre em qual mecanismo de busca elas serão abertas.

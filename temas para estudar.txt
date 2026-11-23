@@ -1,0 +1,55 @@
+
+1. Base Obrigatória (Antes dos 3 temas)
+
+• Python Intermediário: Manipulação de estruturas de dados, orientação a objetos e ambientes virtuais (venv ou conda).
+• Consumo e Criação de APIs: Frameworks como FastAPI ou Flask para conectar seus modelos de IA e bancos de dados ao restante do seu sistema.
+
+2. Regressão Linear (Machine Learning Clássico)
+
+Para prever valores numéricos (preços, vendas, tempo) dentro do seu sistema.
+• Matemática Básica: Estatística descritiva (média, variância, correlação) e noção intuitiva de derivada (para entender como o modelo ajusta os erros).
+• Manipulação de Dados: Bibliotecas Pandas (limpeza e organização de tabelas) e NumPy (cálculos numéricos).
+• Modelagem e Avaliação:
+	• Uso da biblioteca Scikit-Learn (LinearRegression).
+	• Métricas de erro para saber se o modelo está bom: MSE (Erro Quadrático Médio), RMSE e R² (Coeficiente de Determinação).
+	• Prevenção de erros: Overfitting (quando o modelo decora os dados), Underfitting e validação cruzada (Train/Test Split).
+
+3. Grafos (Estruturas de Dados e Bancos Relacionais de Rede)
+
+(Nota: Assumindo que "garfos" foi um erro de digitação para grafos).
+Para mapear conexões complexas (redes sociais, sistemas de recomendação, rotas ou dependências).
+• Teoria dos Grafos: Conceitos de Nós/Vértices (entidades), Arestas (relacionamentos), grafos direcionados e não direcionados, e pesos.
+• Algoritmos Fundamentais: Busca em Largura (BFS), Busca em Profundidade (DFS) e caminho mais curto (Dijkstra).
+• Ferramentas e Bancos de Dados:
+	• NetworkX (Python): Para criar, analisar e testar algoritmos de grafos em memória.
+	• Neo4j e Linguagem Cypher: O banco de dados de grafos mais usado no mercado e sua linguagem de consulta (equivalente ao SQL para grafos).
+
+4. RAG – Retrieval-Augmented Generation (IA Generativa)
+
+Para fazer uma IA (como GPT, Gemini ou Llama) responder perguntas usando os documentos e dados específicos da sua empresa/sistema.
+• Embeddings e Busca Vetorial: Como transformar textos em listas de números (vetores) e calcular a similaridade entre eles (Similaridade de Cosseno).
+• Bancos de Dados Vetoriais (Vector Stores): Como armazenar e buscar esses vetores rapidamente. Estude ferramentas como ChromaDB, FAISS (ótimos para começar local) ou Pinecone / Qdrant (para produção).
+• Engenharia de Dados para RAG:
+	• Document Loaders: Extração de texto de PDFs, bancos de dados e sites.
+	• Chunking: Estratégias para quebrar textos grandes em pedaços menores sem perder o contexto.
+• Orquestração: Frameworks como LangChain ou LlamaIndex, que conectam o banco vetorial ao modelo de linguagem (LLM).
+
+Tabela Resumo: Onde focar primeiro
+
+
+Tecnologia	Complexidade	Bibliotecas / Ferramentas Principais	Caso de Uso no Sistema
+Regressão Linear	Baixa	Pandas, Scikit-Learn	Previsão de demanda, faturamento ou tendências.
+Grafos	Média	NetworkX, Neo4j (Cypher)	Recomendação de produtos, detecção de fraudes, rotas.
+RAG	Média/Alta	LangChain, ChromaDB, APIs de LLMs	Chatbots que consultam manuais, contratos ou bancos internos.
+
+
+Plano de Ação Sugerido
+
+1. Semanas 1 e 2: Estude Pandas + Scikit-Learn e crie um script simples que lê uma planilha CSV e prevê um valor numérico.
+2. Semanas 3 e 4: Instale o Neo4j Desktop (gratuito), aprenda o básico de Cypher e modele um pequeno sistema de recomendações.
+3. Semanas 5 e 6: Crie um projeto em Python usando LangChain + ChromaDB para fazer perguntas a um arquivo PDF local.
+4. Semana 7: Empacote tudo em rotas de uma API usando FastAPI para integrar ao seu sistema principal.
+Se você quiser aprofundar em alguma dessas frentes, me diga:
+• Qual é a linguagem de programação atual do seu sistema?
+• Qual desses três recursos você precisa implementar com mais urgência?
+Posso montar um exemplo prático de código para você começar.

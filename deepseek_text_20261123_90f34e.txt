@@ -1,0 +1,80 @@
+====================================================================
+MANUAL DE PROMPTS: TRANSFORMANDO A IA EM UM CONSELHEIRO ESTRATÉGICO
+====================================================================
+
+--- OS 9 PROMPTS ORIGINAIS (Tradução do Documento) ---
+
+1. O PARCEIRO DE REFLEXÃO
+Prompt: Não responda à minha pergunta de imediato. Primeiro, identifique o que estou realmente tentando resolver. Em seguida, faça as 3 perguntas mais importantes que me ajudariam a obter uma resposta muito melhor.
+
+2. O CRÍTICO IMPLACÁVEL
+Prompt: Vou te apresentar uma ideia. Seu papel não é concordar comigo. Encontre os 5 maiores pontos fracos, questione minhas hipóteses, identifique o que estou deixando passar e me diga o que pode fazer essa ideia falhar.
+
+3. O SIMPLIFICADOR
+Prompt: Explique-me [ASSUNTO] como se eu tivesse 12 anos. Depois, explique a mesma coisa no nível de um especialista. Termine com as 3 principais ideias para eu lembrar e uma analogia simples para nunca mais esquecer.
+
+4. O SIMULADOR DE ESPECIALISTA
+Prompt: Aja como um especialista do top 1% em [ÁREA/ASSUNTO]. Avalie minha abordagem atual, identifique os erros mais comuns que os iniciantes cometem, explique o que os profissionais experientes fazem de diferente e mostre como pensar em um nível mais avançado.
+
+5. O ARQUITETO DE DECISÕES
+Prompt: Estou em dúvida entre [OPÇÃO A] e [OPÇÃO B]. Construa uma matriz de decisão que compare as duas opções com base nas minhas prioridades, nos riscos, nos custos de oportunidade e nas consequências de longo prazo. Identifique a opção mais provável de gerar o melhor resultado.
+
+6. O CAÇADOR DE OPORTUNIDADES
+Prompt: Analise [SETOR, HABILIDADE OU NEGÓCIO]. Identifique 10 oportunidades negligenciadas que a maioria das pessoas não percebe. Explique por que cada oportunidade existe, quem estaria disposto a pagar por ela e como eu posso, na prática, aproveitá-la.
+
+7. O ACELERADOR DE APRENDIZADO
+Prompt: Quero dominar a habilidade de [HABILIDADE] da forma mais eficiente possível. Crie um sistema de aprendizado baseado em prática deliberada, recall ativo (evocação ativa), repetição espaçada e projetos práticos. Foque nos conhecimentos que oferecem o maior benefício prático.
+
+8. O CONSTRUTOR DE SISTEMAS
+Prompt: Ajude-me a alcançar [MEU OBJETIVO] de forma consistente. Em vez de me dar apenas motivação ou conselhos genéricos, crie um sistema reprodutível com ações diárias, gatilhos (triggers), pontos de controle, ciclos de feedback e indicadores de progresso mensuráveis.
+
+9. O EXTRATOR DE CONHECIMENTO
+Prompt: Vou te fornecer um [ARTIGO, LIVRO, TRANSCRIÇÃO OU DOCUMENTO]. Não se limite a resumi-lo. Extraia as ideias mais valiosas, as hipóteses implícitas, as aplicações práticas, os aprendizados contraintuitivos e as ideias que posso aplicar imediatamente.
+
+--------------------------------------------------------------------
+TEXTO ADICIONAL DO POST:
+"SE VOCÊ FAZ PARTE DA MINORIA QUE CHEGOU ATÉ AQUI, EU TENHO UM DESAFIO ESPECIAL PARA VOCÊ..."
+
+====================================================================
+ANÁLISE: O QUE PODEMOS EXTRAIR DESTE TEXTO? (Além da IA)
+====================================================================
+
+Este documento vai além de comandos de computador. Ele ensina como pensar melhor, aprender mais rápido e tomar decisões mais inteligentes.
+
+1. O PODER DO "META-PENSAMENTO" (Pensar sobre o pensamento)
+- Não aceite a primeira resposta: Antes de resolver um problema, entenda qual é o *verdadeiro* problema.
+- A crítica é um superpoder: Para que uma ideia dê certo, você precisa tentar destruí-la primeiro. Encontre seus pontos cegos antes de investir tempo.
+
+2. ESTRATÉGIAS DE APRENDIZADO ACELERADO
+- Técnica Feynman (Simplificação): Se você não consegue explicar algo de forma simples (para uma criança de 12 anos), você não entendeu o assunto de verdade.
+- Base Científica: Aprender não é ler passivamente. É usar "prática deliberada", "recall ativo" (lembrar sem consultar) e "repetição espaçada".
+
+3. MUDANÇA DE NÍVEL (De Iniciante para Profissional)
+- Modelagem Mental: A diferença entre um amador e o top 1% não é só conhecimento, é *como eles pensam*. Copie o modelo mental dos experts.
+- Sistemas > Metas: Motivação é passageira; um sistema (hábitos, gatilhos, feedback) é o que gera resultados consistentes a longo prazo.
+
+4. TOMADA DE DECISÃO E VISÃO DE NEGÓCIOS
+- Decisões Racionais: Tire a emoção da escolha. Use matrizes que avaliem custos de oportunidade e consequências a longo prazo.
+- Enxergar o invisível: Onde há dor, ineficiência ou algo negligenciado pela maioria, há oportunidade de negócio.
+
+5. EXTRAÇÃO MÁXIMA DE VALOR (Leitura Ativa)
+- Leia para aplicar: Não consuma conteúdo apenas para resumir. Busque "aprendizados contraintuitivos" (o que muda o que você já acredita) e como aplicar aquilo amanhã.
+
+6. O EFEITO "FUNIL" (Persuasão)
+- O texto do slide 11 e a legenda são técnicas de copywriting. O autor quer criar uma "lacuna de curiosidade" para que você sinta que pertence a uma minoria especial e clique no link dele (provavelmente para vender um curso).
+
+====================================================================
+RESUMO PRÁTICO: AS 9 PERGUNTAS PARA SE FAZER SOZINHO
+====================================================================
+
+Se você não quiser usar o ChatGPT, use estas perguntas em um diário:
+
+1. Qual é o real problema aqui?
+2. Quais são os 5 maiores riscos dessa minha ideia?
+3. Como eu explicaria isso para uma criança?
+4. O que a pessoa mais experiente da minha área faria diferente?
+5. Quais são os prós e contras reais dessa escolha?
+6. Que oportunidade estou deixando passar no meu setor?
+7. Como posso criar um hábito para aprender isso mais rápido?
+8. Qual é o sistema diário que vai me fazer chegar lá?
+9. Qual é a lição contraintuitiva desse livro/vídeo que acabei de ver?
