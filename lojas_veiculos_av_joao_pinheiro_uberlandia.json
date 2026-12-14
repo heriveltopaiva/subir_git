@@ -1,0 +1,570 @@
+[
+  {
+    "nome": "Super Novos Multimarcas",
+    "endereco": "Av. João Pinheiro, 3435",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.8,
+    "totalAvaliacoes": 88,
+    "horariosDeFuncionamento": "Seg-Sex: 8h-18h30 | Sáb: 8h-13h",
+    "telefones": [
+      "(34) 3212-7002"
+    ],
+    "site": "https://supernovos.com.br/"
+  },
+  {
+    "nome": "É Top Veículos",
+    "endereco": "Av. João Pinheiro, 3442",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 79,
+    "horariosDeFuncionamento": "Seg-Sex: 8h-18h | Sáb: 8h-13h",
+    "telefones": [
+      "(34) 3216-6000"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Auto Motors",
+    "endereco": "Av. João Pinheiro, 3488",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 990,
+    "horariosDeFuncionamento": "Seg-Sáb: 8h-18h (Sex até 18h30)",
+    "telefones": [
+      "(34) 99128-7833"
+    ],
+    "site": null
+  },
+  {
+    "nome": "X Motors",
+    "endereco": "Av. João Pinheiro, 3250",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 364,
+    "horariosDeFuncionamento": "Seg-Sex: 8h-18h | Sáb: 8h-12h",
+    "telefones": [
+      "(34) 99631-7070",
+      "(34) 99695-3837"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Gigante Multimarcas",
+    "endereco": "Av. João Pinheiro, 3331",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5.0,
+    "totalAvaliacoes": 380,
+    "horariosDeFuncionamento": "Seg-Sex: 8h-18h | Sáb: 8h-13h",
+    "telefones": [
+      "(34) 98856-1234"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Renatim Automóveis",
+    "endereco": "Av. João Pinheiro, 2971",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5.0,
+    "totalAvaliacoes": 384,
+    "horariosDeFuncionamento": "Seg-Sex: 8h-18h | Sáb: 8h-12h",
+    "telefones": [
+      "(34) 99191-0727"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Up Motors",
+    "endereco": "Av. João Pinheiro, 2845",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 211,
+    "horariosDeFuncionamento": "Seg-Sex: 8h-18h | Sáb: 8h-13h",
+    "telefones": [
+      "(34) 99838-8727"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Auto Nunes Veículos",
+    "endereco": "Av. João Pinheiro, 2794 / 2806",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 190,
+    "horariosDeFuncionamento": "Seg-Sex: 8h-18h | Sáb: 8h-13h",
+    "telefones": [
+      "(34) 3484-6100",
+      "(34) 99917-6161"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Montini Veículos",
+    "endereco": "Av. João Pinheiro, 3051",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 252,
+    "horariosDeFuncionamento": "Seg-Sex: 8h-17h30 | Sáb: 8h-12h",
+    "telefones": [
+      "(34) 3238-9629"
+    ],
+    "site": null
+  },
+  {
+    "nome": "City Car Multimarcas",
+    "endereco": "Av. João Pinheiro, 2982",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.8,
+    "totalAvaliacoes": 129,
+    "horariosDeFuncionamento": "Seg-Sex: 8h-18h | Sáb: 8h-12h",
+    "telefones": [
+      "(34) 99647-0555"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Aguirre Motors",
+    "endereco": "Av. João Pinheiro, 2864",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 153,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 99134-6970",
+      "(34) 99694-9090"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Pratinha Automóveis",
+    "endereco": "Av. João Pinheiro, 3830",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.5,
+    "totalAvaliacoes": 227,
+    "horariosDeFuncionamento": "Seg-Sex: 8h-18h | Sáb: 8h-12h",
+    "telefones": [
+      "(34) 3232-3242",
+      "(34) 99777-5554"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Milani Veículos",
+    "endereco": "Av. João Pinheiro, 3885",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 1688,
+    "horariosDeFuncionamento": "Seg-Sex: 8h-18h | Sáb: 8h-13h",
+    "telefones": [
+      "(34) 99303-0707"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Okei Veículos",
+    "endereco": "Av. João Pinheiro, 3600",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.6,
+    "totalAvaliacoes": 354,
+    "horariosDeFuncionamento": "Seg-Sex: 8h-18h | Sáb: 8h-12h",
+    "telefones": [
+      "(34) 3212-3333",
+      "(34) 99924-1222"
+    ],
+    "site": "https://okeiveiculos.com.br/"
+  },
+  {
+    "nome": "Jacaré Veículos",
+    "endereco": "Av. João Pinheiro, 3554",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.4,
+    "totalAvaliacoes": 32,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 3210-8585",
+      "(34) 99892-2626"
+    ],
+    "site": "https://jacareveiculos.com/"
+  },
+  {
+    "nome": "Scuderia Motors",
+    "endereco": "Av. João Pinheiro, 3554",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.2,
+    "totalAvaliacoes": 58,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 3210-8585",
+      "(34) 99892-2626"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Montana Veículos",
+    "endereco": "Av. João Pinheiro, 3503",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.7,
+    "totalAvaliacoes": 144,
+    "horariosDeFuncionamento": "Seg-Sex: 8h-18h | Sáb: 8h-12h",
+    "telefones": [
+      "(34) 99764-7755"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Auttomais Multimarcas",
+    "endereco": "Av. João Pinheiro, 3230",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5.0,
+    "totalAvaliacoes": 40,
+    "horariosDeFuncionamento": "Seg-Sex: 8h-18h | Sáb: 8h-12h",
+    "telefones": [
+      "(34) 99144-1944"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Detroit Multimarcas",
+    "endereco": "Av. João Pinheiro, 3230",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.7,
+    "totalAvaliacoes": 13,
+    "horariosDeFuncionamento": "Seg-Sex: 8h-18h | Sáb: 8h-14h",
+    "telefones": [
+      "(34) 99734-2652"
+    ],
+    "site": null
+  },
+  {
+    "nome": "ViaCar Motors",
+    "endereco": "Av. João Pinheiro, 3210",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.7,
+    "totalAvaliacoes": 47,
+    "horariosDeFuncionamento": "Seg-Sáb: 8h30-18h",
+    "telefones": [
+      "(34) 3231-9191"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Center Veículos",
+    "endereco": "Av. João Pinheiro, 3161",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5.0,
+    "totalAvaliacoes": 41,
+    "horariosDeFuncionamento": "Seg-Sex: 8h-18h | Sáb: 8h-14h",
+    "telefones": [
+      "(34) 3257-2020"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Attiva Multimarcas",
+    "endereco": "Av. João Pinheiro, 3240",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.6,
+    "totalAvaliacoes": 30,
+    "horariosDeFuncionamento": "Seg-Sex: 8h-18h | Sáb: 8h-12h",
+    "telefones": [
+      "(34) 3232-9700"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Capital Veículos",
+    "endereco": "Av. João Pinheiro, 3223",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.6,
+    "totalAvaliacoes": 65,
+    "horariosDeFuncionamento": "Seg-Sex e Dom: 8h-18h | Sáb: 8h-12h",
+    "telefones": [
+      "(34) 3232-3886"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Mauro Car Multimarcas",
+    "endereco": "Av. João Pinheiro, 2980",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5.0,
+    "totalAvaliacoes": 4,
+    "horariosDeFuncionamento": "Seg-Sex: 8h-18h | Sáb: 8h-12h",
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "RB Veículos",
+    "endereco": "Av. João Pinheiro, 2884",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5.0,
+    "totalAvaliacoes": 3,
+    "horariosDeFuncionamento": "Seg-Sex: 8h30-18h | Sáb: 8h30-12h",
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Atual Automóveis",
+    "endereco": "Av. João Pinheiro, 2726",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 3211-0967",
+      "(34) 98428-7948"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Mega Veículos",
+    "endereco": "Av. João Pinheiro, 2677",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 3232-1414",
+      "(34) 99977-3435"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Space Car Multimarcas",
+    "endereco": "Av. João Pinheiro, 2551",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.3,
+    "totalAvaliacoes": 35,
+    "horariosDeFuncionamento": "Seg-Sex: 7h30-18h | Sáb: 7h30-12h30",
+    "telefones": [
+      "(34) 99219-0088"
+    ],
+    "site": "https://www.spacecarmultimarcas.com.br/"
+  },
+  {
+    "nome": "Confiautos Multimarcas",
+    "endereco": "Av. João Pinheiro, 2030",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5.0,
+    "totalAvaliacoes": 18,
+    "horariosDeFuncionamento": "Seg-Sex: 8h-18h | Sáb: 8h-12h",
+    "telefones": [
+      "(34) 99888-2031"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Fama Veículos",
+    "endereco": "Av. João Pinheiro, 3650",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 3.8,
+    "totalAvaliacoes": 27,
+    "horariosDeFuncionamento": "Seg-Sex: 8h-12h e 13h-18h | Sáb: 8h-12h",
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Auto Sport Multimarcas",
+    "endereco": "Av. João Pinheiro, 3465",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 3.7,
+    "totalAvaliacoes": 3,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "MHS Multimarcas",
+    "endereco": "Av. João Pinheiro, 3487",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5.0,
+    "totalAvaliacoes": 5,
+    "horariosDeFuncionamento": "Seg-Sex: 8h-18h | Sáb: 8h-13h",
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "GVM Multimarcas",
+    "endereco": "Av. João Pinheiro, 3865",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.6,
+    "totalAvaliacoes": 29,
+    "horariosDeFuncionamento": "Seg-Sex: 8h-18h | Sáb: 8h-12h",
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Osaka Uberlândia João Pinheiro",
+    "endereco": "Av. João Pinheiro, 3783",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": "Seg-Sex: 8h-18h | Sáb: 8h-12h",
+    "telefones": [
+      "(34) 4004-9770"
+    ],
+    "site": "https://aguiabrancaseminovos.com.br/nossas-lojas/osaka-uberlandia-joao-pinheiro"
+  },
+  {
+    "nome": "Teles Car Veículos",
+    "endereco": "Av. João Pinheiro, 1850",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5.0,
+    "totalAvaliacoes": 199,
+    "horariosDeFuncionamento": "Seg-Sáb: 8h30-18h (Sáb até 13h)",
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Carrijo Veículos",
+    "endereco": "Av. João Pinheiro, 1797",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.5,
+    "totalAvaliacoes": 88,
+    "horariosDeFuncionamento": "Seg-Sex: 8h-18h | Sáb: 8h-12h",
+    "telefones": [
+      "(34) 3212-8007",
+      "(34) 98851-1592"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Unimarcas Veículos",
+    "endereco": "Av. João Pinheiro, 1569",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.7,
+    "totalAvaliacoes": 118,
+    "horariosDeFuncionamento": "Seg-Sex: 8h-18h | Sáb: 8h-14h",
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Meta Veículos",
+    "endereco": "Av. João Pinheiro, 1453",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5.0,
+    "totalAvaliacoes": 9,
+    "horariosDeFuncionamento": "Seg-Sex: 8h-18h | Sáb: 8h-12h",
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Luan Automóveis",
+    "endereco": "Av. João Pinheiro, 1318",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 3214-1188",
+      "(34) 3236-3940"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Aqui Multimarcas",
+    "endereco": "Av. João Pinheiro, 2420",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5.0,
+    "totalAvaliacoes": 18,
+    "horariosDeFuncionamento": "Seg-Sáb: 8h30-18h (Sáb até 12h)",
+    "telefones": [
+      "(34) 99691-6251",
+      "(34) 99155-0079"
+    ],
+    "site": "https://www.aquimultimarcas.com.br/"
+  },
+  {
+    "nome": "Attra Veículos",
+    "endereco": "Av. João Pinheiro, 785",
+    "bairro": "Vila Santa Terezinha",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 3226-0202"
+    ],
+    "site": null
+  }
+]

@@ -1,0 +1,3786 @@
+{
+    "apiVersion": "1",
+    "transactionId": "563f28a2-d88e-4d60-8154-b4f25280b5f72161609",
+    "data": {
+        "data": [
+            {
+                "ano_fabricacao": 2023,
+                "caracteristicas": [
+                    "Travas elétricas",
+                    "Airbags frontais",
+                    "Banco do motorista com ajuste de altura",
+                    "Conexão USB",
+                    "Freios ABS",
+                    "Airbag para motorista",
+                    "Volante com ajuste de altura",
+                    "Airbags laterais",
+                    "Controle elétrico do vidros dianteiros",
+                    "Ar condicionado",
+                    "Conexão Bluetooth",
+                    "Volante multifuncional",
+                    "Ar quente",
+                    "Rádio"
+                ],
+                "cidade": "Goiânia",
+                "estado": "Goiás",
+                "tem_fotos": false,
+                "img": null,
+                "portas": 4,
+                "cor": "Branco",
+                "loja": "Goiânia Mutirão",
+                "codigo_fipe": "025266-2",
+                "marca_modelo": "Renault Kwid",
+                "marca_modelo_versao": "Renault Kwid ZEN 1.0 FLEX 12V 5P MEC.",
+                "id_marca": 48,
+                "preco": 47000,
+                "marca": "Renault",
+                "uf": "GO",
+                "grupo_id": "AX",
+                "id": 995226,
+                "complemento_opcional": "",
+                "id_loja": 168,
+                "preco_0km": 54769,
+                "disponivel_assinatura": false,
+                "combustivel": "Flex",
+                "promocoes": [],
+                "itens_especiais": [],
+                "selos": [],
+                "localizacao": {
+                    "type": "Point",
+                    "coordinates": [
+                        -49.270411226988,
+                        -16.696879338019
+                    ]
+                },
+                "financiamento": {
+                    "parcelas": 60,
+                    "valor_entrada": 28200,
+                    "valor_parcela": 695.86,
+                    "coeficiente": "0.037014",
+                    "porcentagem_entrada": 60
+                },
+                "incentivos": [
+                    {
+                        "incentivo": "12x sem juros",
+                        "img": "https://static.seminovosmovida.com.br/storage_dev/12x_sem_juros_sf.png"
+                    }
+                ],
+                "quantidade_visualizacoes": 0,
+                "modelo_versao": "Kwid ZEN 1.0 FLEX 12V 5P MEC.",
+                "categoria": "Hatch",
+                "subcategoria": "Hatch Compacto",
+                "final_placa": "2",
+                "modelo": "Kwid",
+                "id_vetor": 995226,
+                "especial_ecommerce": 37555,
+                "baixo_km": false,
+                "preco_anterior": 47000,
+                "ano_modelo": 2024,
+                "quilometragem": 81243,
+                "transmissao": "Manual",
+                "versao": "ZEN 1.0 FLEX 12V 5P MEC.",
+                "fotos": [],
+                "loja_info": {
+                    "FILIALID": 168,
+                    "CNPJ": "21.314.559/0179-99",
+                    "IATA": "LJ017",
+                    "EXTCODE": "",
+                    "AIRPORT": 0,
+                    "NOME": "Goiânia Mutirão",
+                    "ENDERECO": "Avenida Mutirão",
+                    "NUMERO": 2370,
+                    "COMPLEMENTO": "Lotes 01 ao 24 - Quadra 72 Lote 01E - Setor Bueno",
+                    "UF": "GO",
+                    "ESTADO": "Goiás",
+                    "CIDADE": "Goiânia",
+                    "BAIRRO": "Setor Bueno",
+                    "IBGE": 5208707,
+                    "CEP": "74215-240",
+                    "DDI": "55",
+                    "DDD": "62",
+                    "FONE": "32549550",
+                    "FONE1": "6232549550",
+                    "FONE2": "",
+                    "FAX": "",
+                    "HORARIO_ATENDIMENTO": "Seg -Sexta: 8h às 19h / Sábado: 8h às 19h /Domingos e Feriados: 9h às 17h",
+                    "EMAIL": "",
+                    "LATITUDE": "-16.6968793380195",
+                    "LONGITUDE": "-49.2704112269877",
+                    "LOCALIDADE": "SEMINOVOS",
+                    "REFERENCIAS": "",
+                    "MAPA": "https://www.google.com/maps/place/Seminovos+Movida+-+Goi%C3%A2nia/@-16.6970482,-49.2726652,17z/data=!3m1!4b1!4m5!3m4!1s0x935ef1477533a3af:0xcf0cb3112f58b3c6!8m2!3d-16.6970533!4d-49.2704765",
+                    "TEXTOCIDADE": "",
+                    "TAGS": "",
+                    "MOBIAUTOID": 18999,
+                    "StatusID": 1,
+                    "img": "https://content.seminovosmovida.com.br/filiais/f0791fc207362712b1c94742c4538ee183d879f3197e826bb5b279c97f0e84f0.webp"
+                }
+            },
+            {
+                "ano_fabricacao": 2023,
+                "caracteristicas": [
+                    "Travas elétricas",
+                    "Airbags frontais",
+                    "Banco do motorista com ajuste de altura",
+                    "Conexão USB",
+                    "Freios ABS",
+                    "Airbag para motorista",
+                    "Volante com ajuste de altura",
+                    "Airbags laterais",
+                    "Controle elétrico do vidros dianteiros",
+                    "Ar condicionado",
+                    "Conexão Bluetooth",
+                    "Volante multifuncional",
+                    "Ar quente",
+                    "Rádio"
+                ],
+                "cidade": "Salvador",
+                "estado": "Bahia",
+                "tem_fotos": true,
+                "img": "https://content.seminovosmovida.com.br/veiculos/970978_11a10e362f2cb36543c7a0bdcd1e1e231.webp",
+                "portas": 4,
+                "cor": "Branco",
+                "loja": "Salvador Paralela",
+                "codigo_fipe": "025266-2",
+                "marca_modelo": "Renault Kwid",
+                "marca_modelo_versao": "Renault Kwid ZEN 1.0 FLEX 12V 5P MEC.",
+                "id_marca": 48,
+                "preco": 47400,
+                "marca": "Renault",
+                "uf": "BA",
+                "grupo_id": "GT",
+                "id": 970978,
+                "complemento_opcional": "",
+                "id_loja": 478,
+                "preco_0km": 54769,
+                "disponivel_assinatura": false,
+                "combustivel": "Flex",
+                "promocoes": [],
+                "itens_especiais": [],
+                "selos": [],
+                "localizacao": {
+                    "type": "Point",
+                    "coordinates": [
+                        -38.410139001848,
+                        -12.939381743809
+                    ]
+                },
+                "financiamento": {
+                    "parcelas": 60,
+                    "valor_entrada": 28440,
+                    "valor_parcela": 701.79,
+                    "coeficiente": "0.037014",
+                    "porcentagem_entrada": 60
+                },
+                "incentivos": [
+                    {
+                        "incentivo": "12x sem juros",
+                        "img": "https://static.seminovosmovida.com.br/storage_dev/12x_sem_juros_sf.png"
+                    }
+                ],
+                "quantidade_visualizacoes": 0,
+                "modelo_versao": "Kwid ZEN 1.0 FLEX 12V 5P MEC.",
+                "categoria": "Hatch",
+                "subcategoria": "Hatch Compacto",
+                "final_placa": "3",
+                "modelo": "Kwid",
+                "id_vetor": 970978,
+                "especial_ecommerce": 37867,
+                "baixo_km": false,
+                "preco_anterior": 47400,
+                "ano_modelo": 2024,
+                "quilometragem": 86012,
+                "transmissao": "Manual",
+                "versao": "ZEN 1.0 FLEX 12V 5P MEC.",
+                "fotos": [
+                    "https://content.seminovosmovida.com.br/veiculos/970978_11a10e362f2cb36543c7a0bdcd1e1e231.webp"
+                ],
+                "loja_info": {
+                    "FILIALID": 478,
+                    "CNPJ": "21.314.559/0234-50",
+                    "IATA": "SSP",
+                    "EXTCODE": "",
+                    "AIRPORT": 0,
+                    "NOME": "Salvador Paralela",
+                    "ENDERECO": "Avenida Avenida Luís Viana Filho",
+                    "NUMERO": 6650,
+                    "COMPLEMENTO": "LOJA TERREO",
+                    "UF": "BA",
+                    "ESTADO": "Bahia",
+                    "CIDADE": "Salvador",
+                    "BAIRRO": "Paralela",
+                    "IBGE": 2927408,
+                    "CEP": "41730-101",
+                    "DDI": "55",
+                    "DDD": "71",
+                    "FONE": "22230750",
+                    "FONE1": "7122230750",
+                    "FONE2": "7140420348",
+                    "FAX": "",
+                    "HORARIO_ATENDIMENTO": "Seg -Sexta: 8h às 19h / Sábado: 8h às 19h /Domingos e Feriados: 9h às 17h",
+                    "EMAIL": "joaosilva@movida.com.br",
+                    "LATITUDE": "-12,9393817438091",
+                    "LONGITUDE": "-38,4101390018476",
+                    "LOCALIDADE": "SEMINOVOS",
+                    "REFERENCIAS": "",
+                    "MAPA": "https://www.google.com/maps/place/Seminovos+Movida/@-12.9395961,-38.4122526,17z/data=!3m1!4b1!4m5!3m4!1s0x7161b607ec73897:0x23fb7753a8f9d2ff!8m2!3d-12.939582!4d-38.4099739",
+                    "TEXTOCIDADE": "",
+                    "TAGS": "",
+                    "MOBIAUTOID": 19021,
+                    "StatusID": 1,
+                    "img": "https://content.seminovosmovida.com.br/filiais/c4cf5fbbfa58aee669f37fdda048e57f18a91c66a029d05e3359598abc8285ad.webp"
+                }
+            },
+            {
+                "ano_fabricacao": 2023,
+                "caracteristicas": [
+                    "Travas elétricas",
+                    "Airbags frontais",
+                    "Banco do motorista com ajuste de altura",
+                    "Conexão USB",
+                    "Freios ABS",
+                    "Airbag para motorista",
+                    "Volante com ajuste de altura",
+                    "Airbags laterais",
+                    "Controle elétrico do vidros dianteiros",
+                    "Ar condicionado",
+                    "Conexão Bluetooth",
+                    "Volante multifuncional",
+                    "Ar quente",
+                    "Rádio"
+                ],
+                "cidade": "Suzano",
+                "estado": "São Paulo",
+                "tem_fotos": true,
+                "img": "https://content.seminovosmovida.com.br/veiculos/970426_2213b6ba4a4c935436cd1034b71b4e50.jpeg",
+                "portas": 4,
+                "cor": "Branco",
+                "loja": "Suzano",
+                "codigo_fipe": "025266-2",
+                "marca_modelo": "Renault Kwid",
+                "marca_modelo_versao": "Renault Kwid ZEN 1.0 FLEX 12V 5P MEC.",
+                "id_marca": 48,
+                "preco": 47500,
+                "marca": "Renault",
+                "uf": "SP",
+                "grupo_id": "AX",
+                "id": 970426,
+                "complemento_opcional": "",
+                "id_loja": 1428,
+                "preco_0km": 54769,
+                "disponivel_assinatura": false,
+                "combustivel": "Flex",
+                "promocoes": [],
+                "itens_especiais": [],
+                "selos": [],
+                "localizacao": {
+                    "type": "Point",
+                    "coordinates": [
+                        -46.301759562252,
+                        -23.535995079829
+                    ]
+                },
+                "financiamento": {
+                    "parcelas": 60,
+                    "valor_entrada": 28500,
+                    "valor_parcela": 703.27,
+                    "coeficiente": "0.037014",
+                    "porcentagem_entrada": 60
+                },
+                "incentivos": [
+                    {
+                        "incentivo": "12x sem juros",
+                        "img": "https://static.seminovosmovida.com.br/storage_dev/12x_sem_juros_sf.png"
+                    }
+                ],
+                "quantidade_visualizacoes": 0,
+                "modelo_versao": "Kwid ZEN 1.0 FLEX 12V 5P MEC.",
+                "categoria": "Hatch",
+                "subcategoria": "Hatch Compacto",
+                "final_placa": "3",
+                "modelo": "Kwid",
+                "id_vetor": 970426,
+                "especial_ecommerce": 37937,
+                "baixo_km": false,
+                "preco_anterior": 47500,
+                "ano_modelo": 2024,
+                "quilometragem": 81959,
+                "transmissao": "Manual",
+                "versao": "ZEN 1.0 FLEX 12V 5P MEC.",
+                "fotos": [
+                    "https://content.seminovosmovida.com.br/veiculos/970426_2213b6ba4a4c935436cd1034b71b4e50.jpeg",
+                    "https://content.seminovosmovida.com.br/veiculos/970426_5f0570c4b01932280de7cb02fb612764.jpeg",
+                    "https://content.seminovosmovida.com.br/veiculos/970426_874af15fcb0e6d442f1829eaaf7588c4.jpeg",
+                    "https://content.seminovosmovida.com.br/veiculos/970426_b359b8967f3c13cd99f44f0f878cd6ea.jpeg",
+                    "https://content.seminovosmovida.com.br/veiculos/970426_9344746f1ba24a31518345496a1cec83.jpeg",
+                    "https://content.seminovosmovida.com.br/veiculos/970426_c20113e754fdf53db0a293bdea690004.jpeg",
+                    "https://content.seminovosmovida.com.br/veiculos/970426_680057ef8859f6437bb4e1b99d25982f.jpeg",
+                    "https://content.seminovosmovida.com.br/veiculos/970426_a6e9736036d9c12bf568ea686ff1f2a8.jpeg",
+                    "https://content.seminovosmovida.com.br/veiculos/970426_1d1f85a31ea3477de7296eabc4c47ff0.jpeg"
+                ],
+                "loja_info": {
+                    "FILIALID": 1428,
+                    "CNPJ": "21.314.559/0294-90",
+                    "IATA": "",
+                    "EXTCODE": "",
+                    "AIRPORT": 0,
+                    "NOME": "Suzano",
+                    "ENDERECO": "Rua Prudente de Moraes",
+                    "NUMERO": 1103,
+                    "COMPLEMENTO": "",
+                    "UF": "SP",
+                    "ESTADO": "São Paulo",
+                    "CIDADE": "Suzano",
+                    "BAIRRO": "Vila Amorim",
+                    "IBGE": 3552502,
+                    "CEP": "08610-005",
+                    "DDI": "55",
+                    "DDD": "11",
+                    "FONE": "23290650",
+                    "FONE1": "1123290650",
+                    "FONE2": "8005911610",
+                    "FAX": "",
+                    "HORARIO_ATENDIMENTO": "Seg -Sexta: 8h às 19h / Sábado: 8h às 19h /Domingos e Feriados: 9h às 17h",
+                    "EMAIL": "",
+                    "LATITUDE": "-23.535995079829434",
+                    "LONGITUDE": "-46.30175956225219",
+                    "LOCALIDADE": "SEMINOVOS",
+                    "REFERENCIAS": "",
+                    "MAPA": "",
+                    "TEXTOCIDADE": "",
+                    "TAGS": "",
+                    "MOBIAUTOID": 31411,
+                    "StatusID": 1,
+                    "img": "https://content.seminovosmovida.com.br/filiais/0f80441d1049638258db72acd45dfbb383d62e7a313642e51679e9a2c7ea9e9f.webp"
+                }
+            },
+            {
+                "ano_fabricacao": 2023,
+                "caracteristicas": [
+                    "Travas elétricas",
+                    "Airbags frontais",
+                    "Banco do motorista com ajuste de altura",
+                    "Conexão USB",
+                    "Freios ABS",
+                    "Airbag para motorista",
+                    "Volante com ajuste de altura",
+                    "Airbags laterais",
+                    "Controle elétrico do vidros dianteiros",
+                    "Ar condicionado",
+                    "Conexão Bluetooth",
+                    "Volante multifuncional",
+                    "Ar quente",
+                    "Rádio"
+                ],
+                "cidade": "Suzano",
+                "estado": "São Paulo",
+                "tem_fotos": true,
+                "img": "https://content.seminovosmovida.com.br/veiculos/999050_3495028c7c58a7bd68c1ec62e74b907f.jpeg",
+                "portas": 4,
+                "cor": "Branco",
+                "loja": "Suzano",
+                "codigo_fipe": "025266-2",
+                "marca_modelo": "Renault Kwid",
+                "marca_modelo_versao": "Renault Kwid ZEN 1.0 FLEX 12V 5P MEC.",
+                "id_marca": 48,
+                "preco": 47500,
+                "marca": "Renault",
+                "uf": "SP",
+                "grupo_id": "AX",
+                "id": 999050,
+                "complemento_opcional": "",
+                "id_loja": 1428,
+                "preco_0km": 54769,
+                "disponivel_assinatura": false,
+                "combustivel": "Flex",
+                "promocoes": [],
+                "itens_especiais": [],
+                "selos": [],
+                "localizacao": {
+                    "type": "Point",
+                    "coordinates": [
+                        -46.301759562252,
+                        -23.535995079829
+                    ]
+                },
+                "financiamento": {
+                    "parcelas": 60,
+                    "valor_entrada": 28500,
+                    "valor_parcela": 703.27,
+                    "coeficiente": "0.037014",
+                    "porcentagem_entrada": 60
+                },
+                "incentivos": [
+                    {
+                        "incentivo": "12x sem juros",
+                        "img": "https://static.seminovosmovida.com.br/storage_dev/12x_sem_juros_sf.png"
+                    }
+                ],
+                "quantidade_visualizacoes": 0,
+                "modelo_versao": "Kwid ZEN 1.0 FLEX 12V 5P MEC.",
+                "categoria": "Hatch",
+                "subcategoria": "Hatch Compacto",
+                "final_placa": "1",
+                "modelo": "Kwid",
+                "id_vetor": 999050,
+                "especial_ecommerce": 37937,
+                "baixo_km": false,
+                "preco_anterior": 47500,
+                "ano_modelo": 2024,
+                "quilometragem": 81379,
+                "transmissao": "Manual",
+                "versao": "ZEN 1.0 FLEX 12V 5P MEC.",
+                "fotos": [
+                    "https://content.seminovosmovida.com.br/veiculos/999050_3495028c7c58a7bd68c1ec62e74b907f.jpeg",
+                    "https://content.seminovosmovida.com.br/veiculos/999050_bb387afb530375097fb477c298aae7e3.jpeg",
+                    "https://content.seminovosmovida.com.br/veiculos/999050_975910a05fae468243eb5ceb47892571.jpeg",
+                    "https://content.seminovosmovida.com.br/veiculos/999050_2aea6cacba18b9ca862b92e76a4d4ff5.jpeg",
+                    "https://content.seminovosmovida.com.br/veiculos/999050_14e266f75753b7390ed350d18bfda92d.jpeg",
+                    "https://content.seminovosmovida.com.br/veiculos/999050_5fbeece9b07d7c6bac707f3a5d083d51.jpeg",
+                    "https://content.seminovosmovida.com.br/veiculos/999050_aa660954a44f2b3de10a3f2db3f9563b.jpeg",
+                    "https://content.seminovosmovida.com.br/veiculos/999050_599b6f7190528fc63cbbd1687f6a1c52.jpeg",
+                    "https://content.seminovosmovida.com.br/veiculos/999050_a9c6016a83e2d0281b7b5d198375363b.jpeg"
+                ],
+                "loja_info": {
+                    "FILIALID": 1428,
+                    "CNPJ": "21.314.559/0294-90",
+                    "IATA": "",
+                    "EXTCODE": "",
+                    "AIRPORT": 0,
+                    "NOME": "Suzano",
+                    "ENDERECO": "Rua Prudente de Moraes",
+                    "NUMERO": 1103,
+                    "COMPLEMENTO": "",
+                    "UF": "SP",
+                    "ESTADO": "São Paulo",
+                    "CIDADE": "Suzano",
+                    "BAIRRO": "Vila Amorim",
+                    "IBGE": 3552502,
+                    "CEP": "08610-005",
+                    "DDI": "55",
+                    "DDD": "11",
+                    "FONE": "23290650",
+                    "FONE1": "1123290650",
+                    "FONE2": "8005911610",
+                    "FAX": "",
+                    "HORARIO_ATENDIMENTO": "Seg -Sexta: 8h às 19h / Sábado: 8h às 19h /Domingos e Feriados: 9h às 17h",
+                    "EMAIL": "",
+                    "LATITUDE": "-23.535995079829434",
+                    "LONGITUDE": "-46.30175956225219",
+                    "LOCALIDADE": "SEMINOVOS",
+                    "REFERENCIAS": "",
+                    "MAPA": "",
+                    "TEXTOCIDADE": "",
+                    "TAGS": "",
+                    "MOBIAUTOID": 31411,
+                    "StatusID": 1,
+                    "img": "https://content.seminovosmovida.com.br/filiais/0f80441d1049638258db72acd45dfbb383d62e7a313642e51679e9a2c7ea9e9f.webp"
+                }
+            },
+            {
+                "ano_fabricacao": 2024,
+                "caracteristicas": [
+                    "Travas elétricas",
+                    "Airbags frontais",
+                    "Banco do motorista com ajuste de altura",
+                    "Conexão USB",
+                    "Freios ABS",
+                    "Airbag para motorista",
+                    "Volante com ajuste de altura",
+                    "Airbags laterais",
+                    "Controle elétrico do vidros dianteiros",
+                    "Ar condicionado",
+                    "Conexão Bluetooth",
+                    "Volante multifuncional",
+                    "Ar quente",
+                    "Rádio"
+                ],
+                "cidade": "São José dos Pinhais",
+                "estado": "Paraná",
+                "tem_fotos": true,
+                "img": "https://content.seminovosmovida.com.br/veiculos/1092116_210055b78d00613b90c0dce093d98c00.png",
+                "portas": 4,
+                "cor": "Branco",
+                "loja": "São José dos Pinhais",
+                "codigo_fipe": "025266-2",
+                "marca_modelo": "Renault Kwid",
+                "marca_modelo_versao": "Renault Kwid ZEN 1.0 FLEX 12V 5P MEC.",
+                "id_marca": 48,
+                "preco": 47600,
+                "marca": "Renault",
+                "uf": "PR",
+                "grupo_id": "AX",
+                "id": 1092116,
+                "complemento_opcional": "",
+                "id_loja": 1374,
+                "preco_0km": 59918.1,
+                "disponivel_assinatura": false,
+                "combustivel": "Flex",
+                "promocoes": [],
+                "itens_especiais": [],
+                "selos": [],
+                "localizacao": {
+                    "type": "Point",
+                    "coordinates": [
+                        -49.19202,
+                        -25.54249
+                    ]
+                },
+                "financiamento": {
+                    "parcelas": 60,
+                    "valor_entrada": 28560,
+                    "valor_parcela": 704.75,
+                    "coeficiente": "0.037014",
+                    "porcentagem_entrada": 60
+                },
+                "incentivos": [
+                    {
+                        "incentivo": "12x sem juros",
+                        "img": "https://static.seminovosmovida.com.br/storage_dev/12x_sem_juros_sf.png"
+                    }
+                ],
+                "quantidade_visualizacoes": 0,
+                "modelo_versao": "Kwid ZEN 1.0 FLEX 12V 5P MEC.",
+                "categoria": "Hatch",
+                "subcategoria": "Hatch Compacto",
+                "final_placa": "0",
+                "modelo": "Kwid",
+                "id_vetor": 1092116,
+                "especial_ecommerce": 38059,
+                "baixo_km": false,
+                "preco_anterior": 47600,
+                "ano_modelo": 2025,
+                "quilometragem": 81420,
+                "transmissao": "Manual",
+                "versao": "ZEN 1.0 FLEX 12V 5P MEC.",
+                "fotos": [
+                    "https://content.seminovosmovida.com.br/veiculos/1092116_210055b78d00613b90c0dce093d98c00.png",
+                    "https://content.seminovosmovida.com.br/veiculos/1092116_4a36e2abe21da364bc52f014d1e09531.png",
+                    "https://content.seminovosmovida.com.br/veiculos/1092116_0c2b3686b70f22ae76e97f81ed258983.png",
+                    "https://content.seminovosmovida.com.br/veiculos/1092116_ec15e62ebc9ed20197540fe0cd2bcc83.png",
+                    "https://content.seminovosmovida.com.br/veiculos/1092116_2b462c18724a99a776e530478c9e8e4a.png"
+                ],
+                "loja_info": {
+                    "FILIALID": 1374,
+                    "CNPJ": "21.314.559/0268-07",
+                    "IATA": "",
+                    "EXTCODE": "",
+                    "AIRPORT": 0,
+                    "NOME": "São José dos Pinhais",
+                    "ENDERECO": "Avenida das Torres",
+                    "NUMERO": 1860,
+                    "COMPLEMENTO": "",
+                    "UF": "PR",
+                    "ESTADO": "Paraná",
+                    "CIDADE": "São José dos Pinhais",
+                    "BAIRRO": "São Pedro",
+                    "IBGE": 4125506,
+                    "CEP": "83005-450",
+                    "DDI": "55",
+                    "DDD": "41",
+                    "FONE": "20940221",
+                    "FONE1": "4120940221",
+                    "FONE2": "8005911610",
+                    "FAX": "",
+                    "HORARIO_ATENDIMENTO": "Seg -Sexta: 8h às 19h / Sábado: 8h às 19h /Domingos e Feriados: 9h às 17h",
+                    "EMAIL": "",
+                    "LATITUDE": "-25.54249",
+                    "LONGITUDE": "-49.19202",
+                    "LOCALIDADE": "SEMINOVOS",
+                    "REFERENCIAS": "",
+                    "MAPA": "",
+                    "TEXTOCIDADE": "",
+                    "TAGS": "",
+                    "MOBIAUTOID": 98092,
+                    "StatusID": 1,
+                    "img": "https://content.seminovosmovida.com.br/filiais/22d14d9a63d90fe9deab99d603129b1ebff1fb4d063a102ff047b53fc4df0027.webp"
+                }
+            },
+            {
+                "ano_fabricacao": 2023,
+                "caracteristicas": [
+                    "Travas elétricas",
+                    "Airbags frontais",
+                    "Banco do motorista com ajuste de altura",
+                    "Conexão USB",
+                    "Freios ABS",
+                    "Airbag para motorista",
+                    "Volante com ajuste de altura",
+                    "Airbags laterais",
+                    "Controle elétrico do vidros dianteiros",
+                    "Ar condicionado",
+                    "Conexão Bluetooth",
+                    "Volante multifuncional",
+                    "Ar quente",
+                    "Rádio"
+                ],
+                "cidade": "Salvador",
+                "estado": "Bahia",
+                "tem_fotos": false,
+                "img": null,
+                "portas": 4,
+                "cor": "Branco",
+                "loja": "Salvador Paralela",
+                "codigo_fipe": "025266-2",
+                "marca_modelo": "Renault Kwid",
+                "marca_modelo_versao": "Renault Kwid ZEN 1.0 FLEX 12V 5P MEC.",
+                "id_marca": 48,
+                "preco": 47900,
+                "marca": "Renault",
+                "uf": "BA",
+                "grupo_id": "GT",
+                "id": 970977,
+                "complemento_opcional": "",
+                "id_loja": 478,
+                "preco_0km": 54769,
+                "disponivel_assinatura": false,
+                "combustivel": "Flex",
+                "promocoes": [],
+                "itens_especiais": [],
+                "selos": [],
+                "localizacao": {
+                    "type": "Point",
+                    "coordinates": [
+                        -38.410139001848,
+                        -12.939381743809
+                    ]
+                },
+                "financiamento": {
+                    "parcelas": 60,
+                    "valor_entrada": 28740,
+                    "valor_parcela": 709.19,
+                    "coeficiente": "0.037014",
+                    "porcentagem_entrada": 60
+                },
+                "incentivos": [
+                    {
+                        "incentivo": "12x sem juros",
+                        "img": "https://static.seminovosmovida.com.br/storage_dev/12x_sem_juros_sf.png"
+                    }
+                ],
+                "quantidade_visualizacoes": 0,
+                "modelo_versao": "Kwid ZEN 1.0 FLEX 12V 5P MEC.",
+                "categoria": "Hatch",
+                "subcategoria": "Hatch Compacto",
+                "final_placa": "4",
+                "modelo": "Kwid",
+                "id_vetor": 970977,
+                "especial_ecommerce": 38246,
+                "baixo_km": false,
+                "preco_anterior": 47900,
+                "ano_modelo": 2024,
+                "quilometragem": 88341,
+                "transmissao": "Manual",
+                "versao": "ZEN 1.0 FLEX 12V 5P MEC.",
+                "fotos": [],
+                "loja_info": {
+                    "FILIALID": 478,
+                    "CNPJ": "21.314.559/0234-50",
+                    "IATA": "SSP",
+                    "EXTCODE": "",
+                    "AIRPORT": 0,
+                    "NOME": "Salvador Paralela",
+                    "ENDERECO": "Avenida Avenida Luís Viana Filho",
+                    "NUMERO": 6650,
+                    "COMPLEMENTO": "LOJA TERREO",
+                    "UF": "BA",
+                    "ESTADO": "Bahia",
+                    "CIDADE": "Salvador",
+                    "BAIRRO": "Paralela",
+                    "IBGE": 2927408,
+                    "CEP": "41730-101",
+                    "DDI": "55",
+                    "DDD": "71",
+                    "FONE": "22230750",
+                    "FONE1": "7122230750",
+                    "FONE2": "7140420348",
+                    "FAX": "",
+                    "HORARIO_ATENDIMENTO": "Seg -Sexta: 8h às 19h / Sábado: 8h às 19h /Domingos e Feriados: 9h às 17h",
+                    "EMAIL": "joaosilva@movida.com.br",
+                    "LATITUDE": "-12,9393817438091",
+                    "LONGITUDE": "-38,4101390018476",
+                    "LOCALIDADE": "SEMINOVOS",
+                    "REFERENCIAS": "",
+                    "MAPA": "https://www.google.com/maps/place/Seminovos+Movida/@-12.9395961,-38.4122526,17z/data=!3m1!4b1!4m5!3m4!1s0x7161b607ec73897:0x23fb7753a8f9d2ff!8m2!3d-12.939582!4d-38.4099739",
+                    "TEXTOCIDADE": "",
+                    "TAGS": "",
+                    "MOBIAUTOID": 19021,
+                    "StatusID": 1,
+                    "img": "https://content.seminovosmovida.com.br/filiais/c4cf5fbbfa58aee669f37fdda048e57f18a91c66a029d05e3359598abc8285ad.webp"
+                }
+            },
+            {
+                "ano_fabricacao": 2023,
+                "caracteristicas": [
+                    "Travas elétricas",
+                    "Airbags frontais",
+                    "Banco do motorista com ajuste de altura",
+                    "Conexão USB",
+                    "Freios ABS",
+                    "Airbag para motorista",
+                    "Volante com ajuste de altura",
+                    "Airbags laterais",
+                    "Controle elétrico do vidros dianteiros",
+                    "Ar condicionado",
+                    "Conexão Bluetooth",
+                    "Volante multifuncional",
+                    "Ar quente",
+                    "Rádio"
+                ],
+                "cidade": "São Paulo",
+                "estado": "São Paulo",
+                "tem_fotos": true,
+                "img": "https://content.seminovosmovida.com.br/veiculos/969929_0b400d51baee17458c23261095941031vmob.webp",
+                "portas": 4,
+                "cor": "Branco",
+                "loja": "São Paulo Aricanduva",
+                "codigo_fipe": "025266-2",
+                "marca_modelo": "Renault Kwid",
+                "marca_modelo_versao": "Renault Kwid ZEN 1.0 FLEX 12V 5P MEC.",
+                "id_marca": 48,
+                "preco": 48400,
+                "marca": "Renault",
+                "uf": "SP",
+                "grupo_id": "GT",
+                "id": 969929,
+                "complemento_opcional": "",
+                "id_loja": 434,
+                "preco_0km": 54769,
+                "disponivel_assinatura": false,
+                "combustivel": "Flex",
+                "promocoes": [],
+                "itens_especiais": [],
+                "selos": [],
+                "localizacao": {
+                    "type": "Point",
+                    "coordinates": [
+                        -46.5057099,
+                        -23.56829957817
+                    ]
+                },
+                "financiamento": {
+                    "parcelas": 60,
+                    "valor_entrada": 29040,
+                    "valor_parcela": 716.59,
+                    "coeficiente": "0.037014",
+                    "porcentagem_entrada": 60
+                },
+                "incentivos": [
+                    {
+                        "incentivo": "12x sem juros",
+                        "img": "https://static.seminovosmovida.com.br/storage_dev/12x_sem_juros_sf.png"
+                    }
+                ],
+                "quantidade_visualizacoes": 0,
+                "modelo_versao": "Kwid ZEN 1.0 FLEX 12V 5P MEC.",
+                "categoria": "Hatch",
+                "subcategoria": "Hatch Compacto",
+                "final_placa": "2",
+                "modelo": "Kwid",
+                "id_vetor": 969929,
+                "especial_ecommerce": 38712,
+                "baixo_km": false,
+                "preco_anterior": 48400,
+                "ano_modelo": 2024,
+                "quilometragem": 82148,
+                "transmissao": "Manual",
+                "versao": "ZEN 1.0 FLEX 12V 5P MEC.",
+                "fotos": [
+                    "https://content.seminovosmovida.com.br/veiculos/969929_0b400d51baee17458c23261095941031vmob.webp",
+                    "https://content.seminovosmovida.com.br/veiculos/969929_b67cad47ebd4bd581a8c23353c09b170vmob.webp",
+                    "https://content.seminovosmovida.com.br/veiculos/969929_23cafee6a76fac34a94cb0b8de018b9dvmob.webp",
+                    "https://content.seminovosmovida.com.br/veiculos/969929_5c9c5621ebd1c6b06b406a8ebfc97a03vmob.webp",
+                    "https://content.seminovosmovida.com.br/veiculos/969929_a36e3f65ebd1e61ab7255785f9e06489vmob.webp",
+                    "https://content.seminovosmovida.com.br/veiculos/969929_9833450eea8b66633dbf24469699cd28vmob.webp",
+                    "https://content.seminovosmovida.com.br/veiculos/969929_245980f1db645e4877254173bed1a8f4vmob.webp",
+                    "https://content.seminovosmovida.com.br/veiculos/969929_93c71b17e9f3e61fc4947520fdc191d9vmob.webp"
+                ],
+                "loja_info": {
+                    "FILIALID": 434,
+                    "CNPJ": "21.314.559/0042-34",
+                    "IATA": "432",
+                    "EXTCODE": "432",
+                    "AIRPORT": 0,
+                    "NOME": "São Paulo Aricanduva",
+                    "ENDERECO": "Avenida Aricanduva",
+                    "NUMERO": 5500,
+                    "COMPLEMENTO": "",
+                    "UF": "SP",
+                    "ESTADO": "São Paulo",
+                    "CIDADE": "São Paulo",
+                    "BAIRRO": "Vila Califórnia",
+                    "IBGE": 3550308,
+                    "CEP": "03490-000",
+                    "DDI": "55",
+                    "DDD": "11",
+                    "FONE": "23401303",
+                    "FONE1": "1123401303",
+                    "FONE2": "1145607868",
+                    "FAX": "",
+                    "HORARIO_ATENDIMENTO": "Seg -Sexta: 8h às 19h / Sábado: 8h às 19h /Domingos e Feriados: 9h às 17h",
+                    "EMAIL": "",
+                    "LATITUDE": "-23,5682995781705",
+                    "LONGITUDE": "-46,5057099",
+                    "LOCALIDADE": "SEMINOVOS",
+                    "REFERENCIAS": "",
+                    "MAPA": "https://www.google.com/maps/place/Seminovos+Movida/@-23.5683525,-46.5078576,17z/data=!3m1!4b1!4m5!3m4!1s0x94ce67ad2fbfde99:0x78cf763d44719bed!8m2!3d-23.5683574!4d-46.5056689",
+                    "TEXTOCIDADE": "",
+                    "TAGS": "",
+                    "MOBIAUTOID": 33670,
+                    "StatusID": 1,
+                    "img": "https://content.seminovosmovida.com.br/filiais/1836975bc49758e4722a66d6b7d4c66bfd9c9926c66c4b4c0f80c698b0a6401e.webp"
+                }
+            },
+            {
+                "ano_fabricacao": 2023,
+                "caracteristicas": [
+                    "Travas elétricas",
+                    "Airbags frontais",
+                    "Banco do motorista com ajuste de altura",
+                    "Conexão USB",
+                    "Freios ABS",
+                    "Airbag para motorista",
+                    "Volante com ajuste de altura",
+                    "Airbags laterais",
+                    "Controle elétrico do vidros dianteiros",
+                    "Ar condicionado",
+                    "Conexão Bluetooth",
+                    "Volante multifuncional",
+                    "Ar quente",
+                    "Rádio"
+                ],
+                "cidade": "São Paulo",
+                "estado": "São Paulo",
+                "tem_fotos": true,
+                "img": "https://content.seminovosmovida.com.br/veiculos/1028703_88f8a278cceff6798a7b251d623f629dvmob.webp",
+                "portas": 4,
+                "cor": "Branco",
+                "loja": "São Paulo Aricanduva",
+                "codigo_fipe": "025266-2",
+                "marca_modelo": "Renault Kwid",
+                "marca_modelo_versao": "Renault Kwid ZEN 1.0 FLEX 12V 5P MEC.",
+                "id_marca": 48,
+                "preco": 48400,
+                "marca": "Renault",
+                "uf": "SP",
+                "grupo_id": "AX",
+                "id": 1028703,
+                "complemento_opcional": "",
+                "id_loja": 434,
+                "preco_0km": 54769,
+                "disponivel_assinatura": false,
+                "combustivel": "Flex",
+                "promocoes": [],
+                "itens_especiais": [],
+                "selos": [],
+                "localizacao": {
+                    "type": "Point",
+                    "coordinates": [
+                        -46.5057099,
+                        -23.56829957817
+                    ]
+                },
+                "financiamento": {
+                    "parcelas": 60,
+                    "valor_entrada": 29040,
+                    "valor_parcela": 716.59,
+                    "coeficiente": "0.037014",
+                    "porcentagem_entrada": 60
+                },
+                "incentivos": [
+                    {
+                        "incentivo": "12x sem juros",
+                        "img": "https://static.seminovosmovida.com.br/storage_dev/12x_sem_juros_sf.png"
+                    }
+                ],
+                "quantidade_visualizacoes": 0,
+                "modelo_versao": "Kwid ZEN 1.0 FLEX 12V 5P MEC.",
+                "categoria": "Hatch",
+                "subcategoria": "Hatch Compacto",
+                "final_placa": "4",
+                "modelo": "Kwid",
+                "id_vetor": 1028703,
+                "especial_ecommerce": 38712,
+                "baixo_km": false,
+                "preco_anterior": 48400,
+                "ano_modelo": 2024,
+                "quilometragem": 89961,
+                "transmissao": "Manual",
+                "versao": "ZEN 1.0 FLEX 12V 5P MEC.",
+                "fotos": [
+                    "https://content.seminovosmovida.com.br/veiculos/1028703_88f8a278cceff6798a7b251d623f629dvmob.webp",
+                    "https://content.seminovosmovida.com.br/veiculos/1028703_9569f7e5ddc3ace7a682c1f2941213a3vmob.webp",
+                    "https://content.seminovosmovida.com.br/veiculos/1028703_6ac4bf22729f308111dfe27015e26fe5vmob.webp",
+                    "https://content.seminovosmovida.com.br/veiculos/1028703_0343691bb501f581ab42c07c1f9471ffvmob.webp",
+                    "https://content.seminovosmovida.com.br/veiculos/1028703_da4ad3a779d4a7006ad65faecd4cfd9evmob.webp",
+                    "https://content.seminovosmovida.com.br/veiculos/1028703_cedc53b79ed709affda14f316143a794vmob.webp",
+                    "https://content.seminovosmovida.com.br/veiculos/1028703_b6473d32d1ad05c72b85bbb31909bdb0vmob.webp",
+                    "https://content.seminovosmovida.com.br/veiculos/1028703_ebb753894504ded5c76539acb364c6advmob.webp"
+                ],
+                "loja_info": {
+                    "FILIALID": 434,
+                    "CNPJ": "21.314.559/0042-34",
+                    "IATA": "432",
+                    "EXTCODE": "432",
+                    "AIRPORT": 0,
+                    "NOME": "São Paulo Aricanduva",
+                    "ENDERECO": "Avenida Aricanduva",
+                    "NUMERO": 5500,
+                    "COMPLEMENTO": "",
+                    "UF": "SP",
+                    "ESTADO": "São Paulo",
+                    "CIDADE": "São Paulo",
+                    "BAIRRO": "Vila Califórnia",
+                    "IBGE": 3550308,
+                    "CEP": "03490-000",
+                    "DDI": "55",
+                    "DDD": "11",
+                    "FONE": "23401303",
+                    "FONE1": "1123401303",
+                    "FONE2": "1145607868",
+                    "FAX": "",
+                    "HORARIO_ATENDIMENTO": "Seg -Sexta: 8h às 19h / Sábado: 8h às 19h /Domingos e Feriados: 9h às 17h",
+                    "EMAIL": "",
+                    "LATITUDE": "-23,5682995781705",
+                    "LONGITUDE": "-46,5057099",
+                    "LOCALIDADE": "SEMINOVOS",
+                    "REFERENCIAS": "",
+                    "MAPA": "https://www.google.com/maps/place/Seminovos+Movida/@-23.5683525,-46.5078576,17z/data=!3m1!4b1!4m5!3m4!1s0x94ce67ad2fbfde99:0x78cf763d44719bed!8m2!3d-23.5683574!4d-46.5056689",
+                    "TEXTOCIDADE": "",
+                    "TAGS": "",
+                    "MOBIAUTOID": 33670,
+                    "StatusID": 1,
+                    "img": "https://content.seminovosmovida.com.br/filiais/1836975bc49758e4722a66d6b7d4c66bfd9c9926c66c4b4c0f80c698b0a6401e.webp"
+                }
+            },
+            {
+                "ano_fabricacao": 2023,
+                "caracteristicas": [
+                    "Travas elétricas",
+                    "Airbags frontais",
+                    "Banco do motorista com ajuste de altura",
+                    "Conexão USB",
+                    "Freios ABS",
+                    "Airbag para motorista",
+                    "Volante com ajuste de altura",
+                    "Airbags laterais",
+                    "Controle elétrico do vidros dianteiros",
+                    "Ar condicionado",
+                    "Conexão Bluetooth",
+                    "Volante multifuncional",
+                    "Ar quente",
+                    "Rádio"
+                ],
+                "cidade": "São Paulo",
+                "estado": "São Paulo",
+                "tem_fotos": false,
+                "img": null,
+                "portas": 4,
+                "cor": "Branco",
+                "loja": "São Paulo Vila Ema",
+                "codigo_fipe": "025266-2",
+                "marca_modelo": "Renault Kwid",
+                "marca_modelo_versao": "Renault Kwid ZEN 1.0 FLEX 12V 5P MEC.",
+                "id_marca": 48,
+                "preco": 48400,
+                "marca": "Renault",
+                "uf": "SP",
+                "grupo_id": "AX",
+                "id": 1029718,
+                "complemento_opcional": "",
+                "id_loja": 87,
+                "preco_0km": 54769,
+                "disponivel_assinatura": false,
+                "combustivel": "Flex",
+                "promocoes": [],
+                "itens_especiais": [],
+                "selos": [],
+                "localizacao": {
+                    "type": "Point",
+                    "coordinates": [
+                        -46.558138826988,
+                        -23.581213560954
+                    ]
+                },
+                "financiamento": {
+                    "parcelas": 60,
+                    "valor_entrada": 29040,
+                    "valor_parcela": 716.59,
+                    "coeficiente": "0.037014",
+                    "porcentagem_entrada": 60
+                },
+                "incentivos": [
+                    {
+                        "incentivo": "12x sem juros",
+                        "img": "https://static.seminovosmovida.com.br/storage_dev/12x_sem_juros_sf.png"
+                    }
+                ],
+                "quantidade_visualizacoes": 0,
+                "modelo_versao": "Kwid ZEN 1.0 FLEX 12V 5P MEC.",
+                "categoria": "Hatch",
+                "subcategoria": "Hatch Compacto",
+                "final_placa": "5",
+                "modelo": "Kwid",
+                "id_vetor": 1029718,
+                "especial_ecommerce": 38712,
+                "baixo_km": false,
+                "preco_anterior": 48400,
+                "ano_modelo": 2024,
+                "quilometragem": 80468,
+                "transmissao": "Manual",
+                "versao": "ZEN 1.0 FLEX 12V 5P MEC.",
+                "fotos": [],
+                "loja_info": {
+                    "FILIALID": 87,
+                    "CNPJ": "21.314.559/0096-27",
+                    "IATA": "LJ02",
+                    "EXTCODE": "",
+                    "AIRPORT": 0,
+                    "NOME": "São Paulo Vila Ema",
+                    "ENDERECO": "Avenida Prof. Luiz Ignácio Anhaia Mello",
+                    "NUMERO": 3713,
+                    "COMPLEMENTO": "",
+                    "UF": "SP",
+                    "ESTADO": "São Paulo",
+                    "CIDADE": "São Paulo",
+                    "BAIRRO": "Jardim Independência",
+                    "IBGE": 3550308,
+                    "CEP": "03294-100",
+                    "DDI": "55",
+                    "DDD": "11",
+                    "FONE": "23401311",
+                    "FONE1": "1123401311",
+                    "FONE2": "1149501083",
+                    "FAX": "",
+                    "HORARIO_ATENDIMENTO": "Seg -Sexta: 8h às 19h / Sábado: 8h às 19h /Domingos e Feriados: 9h às 17h",
+                    "EMAIL": "",
+                    "LATITUDE": "-23.5812135609545",
+                    "LONGITUDE": "-46.5581388269877",
+                    "LOCALIDADE": "SEMINOVOS",
+                    "REFERENCIAS": "",
+                    "MAPA": "https://www.google.com/maps/place/Seminovos+Movida+-/@-23.5813642,-46.5603519,17z/data=!3m1!4b1!4m5!3m4!1s0x94ce5c4a52090ed5:0xcef54c257d6f3e9b!8m2!3d-23.5813691!4d-46.5581632",
+                    "TEXTOCIDADE": "",
+                    "TAGS": "",
+                    "MOBIAUTOID": 19035,
+                    "StatusID": 1,
+                    "img": "https://content.seminovosmovida.com.br/filiais/062edcb6ceaaf22fdb97e80540ce9ad457ae930c4812cf68fcdc725cb727f303.webp"
+                }
+            },
+            {
+                "ano_fabricacao": 2022,
+                "caracteristicas": [
+                    "Travas elétricas",
+                    "Airbags frontais",
+                    "Banco do motorista com ajuste de altura",
+                    "Conexão USB",
+                    "Freios ABS",
+                    "Airbag para motorista",
+                    "Volante com ajuste de altura",
+                    "Airbags laterais",
+                    "Controle elétrico do vidros dianteiros",
+                    "Ar condicionado",
+                    "Conexão Bluetooth",
+                    "Volante multifuncional",
+                    "Ar quente",
+                    "Rádio"
+                ],
+                "cidade": "São Paulo",
+                "estado": "São Paulo",
+                "tem_fotos": true,
+                "img": "https://content.seminovosmovida.com.br/veiculos/906204_113374ade9f090b998a3799e271aecf6.jpeg",
+                "portas": 4,
+                "cor": "Branco",
+                "loja": "Auto Shopping Bandeirantes",
+                "codigo_fipe": "025266-2",
+                "marca_modelo": "Renault Kwid",
+                "marca_modelo_versao": "Renault Kwid ZEN 1.0 FLEX 12V 5P MEC.",
+                "id_marca": 48,
+                "preco": 48500,
+                "marca": "Renault",
+                "uf": "SP",
+                "grupo_id": "GT",
+                "id": 906204,
+                "complemento_opcional": "",
+                "id_loja": 1496,
+                "preco_0km": 50980.6,
+                "disponivel_assinatura": false,
+                "combustivel": "Flex",
+                "promocoes": [],
+                "itens_especiais": [],
+                "selos": [],
+                "localizacao": {
+                    "type": "Point",
+                    "coordinates": [
+                        -46.60757,
+                        -23.60972
+                    ]
+                },
+                "financiamento": {
+                    "parcelas": 60,
+                    "valor_entrada": 29100,
+                    "valor_parcela": 718.07,
+                    "coeficiente": "0.037014",
+                    "porcentagem_entrada": 60
+                },
+                "incentivos": [
+                    {
+                        "incentivo": "12x sem juros",
+                        "img": "https://static.seminovosmovida.com.br/storage_dev/12x_sem_juros_sf.png"
+                    }
+                ],
+                "quantidade_visualizacoes": 0,
+                "modelo_versao": "Kwid ZEN 1.0 FLEX 12V 5P MEC.",
+                "categoria": "Hatch",
+                "subcategoria": "Hatch Compacto",
+                "final_placa": "1",
+                "modelo": "Kwid",
+                "id_vetor": 906204,
+                "especial_ecommerce": 38748,
+                "baixo_km": false,
+                "preco_anterior": 48500,
+                "ano_modelo": 2023,
+                "quilometragem": 61748,
+                "transmissao": "Manual",
+                "versao": "ZEN 1.0 FLEX 12V 5P MEC.",
+                "fotos": [
+                    "https://content.seminovosmovida.com.br/veiculos/906204_113374ade9f090b998a3799e271aecf6.jpeg",
+                    "https://content.seminovosmovida.com.br/veiculos/906204_276da35b20567fc43a19dee6f126b9b3.jpeg",
+                    "https://content.seminovosmovida.com.br/veiculos/906204_ddbda31d2e59ef471585d488aec086bb.jpeg",
+                    "https://content.seminovosmovida.com.br/veiculos/906204_30101a382a3be3750f4217407d4dfdb9.jpeg",
+                    "https://content.seminovosmovida.com.br/veiculos/906204_442ca3dc2ec19feec005f3ddc0346508.jpeg",
+                    "https://content.seminovosmovida.com.br/veiculos/906204_caa72567fc050cebe3c40fc2a0416985.jpeg",
+                    "https://content.seminovosmovida.com.br/veiculos/906204_7256ed48e1fbd23baf5a64ab525f2f10.jpeg",
+                    "https://content.seminovosmovida.com.br/veiculos/906204_473d836c7f602e977fa31e93460fef3a.jpeg"
+                ],
+                "loja_info": {
+                    "FILIALID": 1496,
+                    "CNPJ": "21.314.559/0312-07",
+                    "IATA": "",
+                    "EXTCODE": "***",
+                    "AIRPORT": 0,
+                    "NOME": "Auto Shopping Bandeirantes",
+                    "ENDERECO": "Avenida Presidente Tancredo Neves",
+                    "NUMERO": 600,
+                    "COMPLEMENTO": "",
+                    "UF": "SP",
+                    "ESTADO": "São Paulo",
+                    "CIDADE": "São Paulo",
+                    "BAIRRO": "Vila Nancy",
+                    "IBGE": 3550308,
+                    "CEP": "04287-010",
+                    "DDI": "55",
+                    "DDD": "",
+                    "FONE": "",
+                    "FONE1": "",
+                    "FONE2": "8005911610",
+                    "FAX": "",
+                    "HORARIO_ATENDIMENTO": "Seg -Sexta: 10h às 19h / Sábado: 10h às 19h /Domingos e Feriados: 10h às 16h",
+                    "EMAIL": "",
+                    "LATITUDE": "-23.60972",
+                    "LONGITUDE": "-46.60757",
+                    "LOCALIDADE": "SEMINOVOS",
+                    "REFERENCIAS": "",
+                    "MAPA": "https://www.google.com/maps/place/Seminovos+Movida/@-23.6093295,-46.6076526,17z/data=!3m1!4b1!4m6!3m5!1s0x94ce5b28e5f70e77:0x802e982c0e6949d8!8m2!3d-23.6093295!4d-46.6076526!16s%2Fg%2F11yq1nqjts?entry=ttu&g_ep=EgoyMDI2MDEyOC4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+                    "TEXTOCIDADE": "",
+                    "TAGS": "",
+                    "MOBIAUTOID": 105988,
+                    "StatusID": 1,
+                    "img": "https://content.seminovosmovida.com.br/filiais/f74ce804a135160147cab2da84bae42fe8d99f0092b1ed35cd2236463f373497.webp"
+                }
+            }
+        ],
+        "total": {
+            "value": 5910,
+            "relation": "eq"
+        },
+        "links": {
+            "next_page": "10"
+        },
+        "filters": [
+            {
+                "meta": {
+                    "field": "tem_fotos",
+                    "label": "Apenas veículos com foto",
+                    "type": "boolean",
+                    "name": "tem_fotos",
+                    "request_field": "tem_fotos",
+                    "front_visible": true
+                },
+                "items": []
+            },
+            {
+                "meta": {
+                    "label": "Promoções",
+                    "field": "promocoes",
+                    "type": "many_options",
+                    "name": "promocoes_aggregation",
+                    "request_field": "promocoes",
+                    "front_visible": true
+                },
+                "items": []
+            },
+            {
+                "meta": {
+                    "label": "Itens especiais",
+                    "field": "itens_especiais",
+                    "type": "many_options",
+                    "name": "itens_especiais_aggregation",
+                    "request_field": "itens_especiais",
+                    "front_visible": true
+                },
+                "items": [
+                    {
+                        "key": "BLINDADO",
+                        "doc_count": 18,
+                        "field_value": false
+                    }
+                ]
+            },
+            {
+                "meta": {
+                    "field": "localizacao",
+                    "label": "Localização",
+                    "type": "geo",
+                    "name": "localizacao",
+                    "request_field": "localizacao",
+                    "front_visible": true
+                },
+                "items": []
+            },
+            {
+                "meta": {
+                    "field": "distancia",
+                    "label": "Distância (km)",
+                    "type": "integer",
+                    "name": "distancia",
+                    "request_field": "distancia",
+                    "front_visible": true
+                },
+                "items": []
+            },
+            {
+                "meta": {
+                    "label": "Lojas",
+                    "field": "loja",
+                    "type": "many_options",
+                    "name": "loja_aggregation",
+                    "request_field": "loja",
+                    "front_visible": true
+                },
+                "items": [
+                    {
+                        "key": "Fortaleza",
+                        "doc_count": 161,
+                        "field_value": false,
+                        "cityState": "Fortaleza, CE",
+                        "latitude": -3.8010524845716,
+                        "longitude": -38.479117698152
+                    },
+                    {
+                        "key": "Goiânia Mutirão",
+                        "doc_count": 120,
+                        "field_value": false,
+                        "cityState": "Goiânia, GO",
+                        "latitude": -16.696879338019,
+                        "longitude": -49.270411226988
+                    },
+                    {
+                        "key": "Salvador Paralela",
+                        "doc_count": 97,
+                        "field_value": false,
+                        "cityState": "Salvador, BA",
+                        "latitude": -12.939381743809,
+                        "longitude": -38.410139001848
+                    },
+                    {
+                        "key": "Brasília SIA",
+                        "doc_count": 97,
+                        "field_value": false,
+                        "cityState": "Brasília, DF",
+                        "latitude": -15.806009160385,
+                        "longitude": -47.956639331588
+                    },
+                    {
+                        "key": "Nova Iguaçu",
+                        "doc_count": 97,
+                        "field_value": false,
+                        "cityState": "Nova Iguaçu, RJ",
+                        "latitude": -22.745321121892,
+                        "longitude": -43.445886092049
+                    },
+                    {
+                        "key": "Aparecida de Goiânia",
+                        "doc_count": 86,
+                        "field_value": false,
+                        "cityState": "Aparecida de Goiânia, GO",
+                        "latitude": -16.745093120465,
+                        "longitude": -49.282348213494
+                    },
+                    {
+                        "key": "São Paulo Itaim Paulista",
+                        "doc_count": 83,
+                        "field_value": false,
+                        "cityState": "São Paulo, SP",
+                        "latitude": -23.49480805683,
+                        "longitude": -46.406544540482
+                    },
+                    {
+                        "key": "Contagem Babita Camargo",
+                        "doc_count": 81,
+                        "field_value": false,
+                        "cityState": "Contagem, MG",
+                        "latitude": -19.950374827937,
+                        "longitude": -44.0263124
+                    },
+                    {
+                        "key": "Osasco",
+                        "doc_count": 81,
+                        "field_value": false,
+                        "cityState": "Osasco, SP",
+                        "latitude": -23.53902804879,
+                        "longitude": -46.7701637
+                    },
+                    {
+                        "key": "São Paulo Miguel Estefano",
+                        "doc_count": 80,
+                        "field_value": false,
+                        "cityState": "São Paulo, SP",
+                        "latitude": -23.625134604929,
+                        "longitude": -46.629428577033
+                    },
+                    {
+                        "key": "Campinas Amoreiras",
+                        "doc_count": 80,
+                        "field_value": false,
+                        "cityState": "Campinas, SP",
+                        "latitude": -22.93266,
+                        "longitude": -47.09005
+                    },
+                    {
+                        "key": "São Paulo Nações Unidas",
+                        "doc_count": 78,
+                        "field_value": false,
+                        "cityState": "São Paulo, SP",
+                        "latitude": -23.680266211594,
+                        "longitude": -46.693928692609
+                    },
+                    {
+                        "key": "Várzea Grande",
+                        "doc_count": 78,
+                        "field_value": false,
+                        "cityState": "Várzea Grande, MT",
+                        "latitude": -15.630440560427,
+                        "longitude": -56.116503313494
+                    },
+                    {
+                        "key": "Fortaleza Av. Santos Dumont",
+                        "doc_count": 76,
+                        "field_value": false,
+                        "cityState": "Fortaleza, CE",
+                        "latitude": -3.7430877745566,
+                        "longitude": -38.476274626988
+                    },
+                    {
+                        "key": "Belém Senador",
+                        "doc_count": 76,
+                        "field_value": false,
+                        "cityState": "Belém, PA",
+                        "latitude": -1.4225024969042,
+                        "longitude": -48.482759269317
+                    },
+                    {
+                        "key": "Maceió",
+                        "doc_count": 74,
+                        "field_value": false,
+                        "cityState": "Maceió, AL",
+                        "latitude": -9.6211602200771,
+                        "longitude": -35.739488206498
+                    },
+                    {
+                        "key": "Manaus",
+                        "doc_count": 73,
+                        "field_value": false,
+                        "cityState": "Manaus, AM",
+                        "latitude": -3.0640312868064,
+                        "longitude": -60.024858530683
+                    },
+                    {
+                        "key": "Rio de Janeiro Vila Valqueire",
+                        "doc_count": 73,
+                        "field_value": false,
+                        "cityState": "Rio de Janeiro, RJ",
+                        "latitude": -22.878768820161,
+                        "longitude": -43.356432365222
+                    },
+                    {
+                        "key": "Rio de Janeiro Campo Grande",
+                        "doc_count": 72,
+                        "field_value": false,
+                        "cityState": "Rio de Janeiro, RJ",
+                        "latitude": -22.922940825288,
+                        "longitude": -43.567409677942
+                    },
+                    {
+                        "key": "Campinas Orosimbo",
+                        "doc_count": 72,
+                        "field_value": false,
+                        "cityState": "Campinas, SP",
+                        "latitude": -22.88772131814,
+                        "longitude": -47.050189257671
+                    },
+                    {
+                        "key": "Curitiba Floriano",
+                        "doc_count": 71,
+                        "field_value": false,
+                        "cityState": "Curitiba, PR",
+                        "latitude": -25.462546332448,
+                        "longitude": -49.256017231245
+                    },
+                    {
+                        "key": "João Pessoa Brisamar",
+                        "doc_count": 71,
+                        "field_value": false,
+                        "cityState": "João Pessoa, PB",
+                        "latitude": -7.1042479620339,
+                        "longitude": -34.845437965081
+                    },
+                    {
+                        "key": "Lauro de Freitas",
+                        "doc_count": 68,
+                        "field_value": false,
+                        "cityState": "Lauro de Freitas, BA",
+                        "latitude": -12.901101910953,
+                        "longitude": -38.33382052514
+                    },
+                    {
+                        "key": "São Paulo Vila Ema",
+                        "doc_count": 68,
+                        "field_value": false,
+                        "cityState": "São Paulo, SP",
+                        "latitude": -23.581213560954,
+                        "longitude": -46.558138826988
+                    },
+                    {
+                        "key": "Joinville",
+                        "doc_count": 68,
+                        "field_value": false,
+                        "cityState": "Joinville, SC",
+                        "latitude": -26.286659845207,
+                        "longitude": -48.848457742329
+                    },
+                    {
+                        "key": "Curitiba Mario Tourinho",
+                        "doc_count": 67,
+                        "field_value": false,
+                        "cityState": "Curitiba, PR",
+                        "latitude": -25.444125297697,
+                        "longitude": -49.304301526988
+                    },
+                    {
+                        "key": "Teresina",
+                        "doc_count": 65,
+                        "field_value": false,
+                        "cityState": "Teresina, PI",
+                        "latitude": -5.0798630763995,
+                        "longitude": -42.785883428835
+                    },
+                    {
+                        "key": "Belém Marco",
+                        "doc_count": 64,
+                        "field_value": false,
+                        "cityState": "Belém, PA",
+                        "latitude": -1.4295068662404,
+                        "longitude": -48.460154675815
+                    },
+                    {
+                        "key": "São Luís",
+                        "doc_count": 62,
+                        "field_value": false,
+                        "cityState": "São Luís, MA",
+                        "latitude": -2.487401523298,
+                        "longitude": -44.260577547128
+                    },
+                    {
+                        "key": "Betim",
+                        "doc_count": 62,
+                        "field_value": false,
+                        "cityState": "Betim, MG",
+                        "latitude": -19.964003571278,
+                        "longitude": -44.190171382811
+                    },
+                    {
+                        "key": "Guarulhos Timoteo Penteado",
+                        "doc_count": 61,
+                        "field_value": false,
+                        "cityState": "Guarulhos, SP",
+                        "latitude": -23.455003505125,
+                        "longitude": -46.556910477662
+                    },
+                    {
+                        "key": "Maringá",
+                        "doc_count": 60,
+                        "field_value": false,
+                        "cityState": "Maringá, PR",
+                        "latitude": -23.418895310445,
+                        "longitude": -51.907333201681
+                    },
+                    {
+                        "key": "Porto Alegre Sarandi",
+                        "doc_count": 59,
+                        "field_value": false,
+                        "cityState": "Porto Alegre, RS",
+                        "latitude": -29.997237078707,
+                        "longitude": -51.136739040482
+                    },
+                    {
+                        "key": "Taguatinga",
+                        "doc_count": 59,
+                        "field_value": false,
+                        "cityState": "Brasília, DF",
+                        "latitude": -15.838996159956,
+                        "longitude": -48.047557142329
+                    },
+                    {
+                        "key": "São Paulo Aricanduva",
+                        "doc_count": 59,
+                        "field_value": false,
+                        "cityState": "São Paulo, SP",
+                        "latitude": -23.56829957817,
+                        "longitude": -46.5057099
+                    },
+                    {
+                        "key": "Rio de Janeiro Duque de Caxias",
+                        "doc_count": 57,
+                        "field_value": false,
+                        "cityState": "Duque de Caxias, RJ",
+                        "latitude": -22.797065530875,
+                        "longitude": -43.294739059518
+                    },
+                    {
+                        "key": "Natal",
+                        "doc_count": 57,
+                        "field_value": false,
+                        "cityState": "Natal, RN",
+                        "latitude": -5.8527464054049,
+                        "longitude": -35.202041317189
+                    },
+                    {
+                        "key": "Vila Velha",
+                        "doc_count": 56,
+                        "field_value": false,
+                        "cityState": "Vila Velha, ES",
+                        "latitude": -20.357409596341,
+                        "longitude": -40.29391578466
+                    },
+                    {
+                        "key": "Cuiabá",
+                        "doc_count": 56,
+                        "field_value": false,
+                        "cityState": "Cuiabá, MT",
+                        "latitude": -15.617294987998,
+                        "longitude": -56.070069086506
+                    },
+                    {
+                        "key": "São Paulo São Miguel",
+                        "doc_count": 56,
+                        "field_value": false,
+                        "cityState": "São Paulo, SP",
+                        "latitude": -23.495625678755,
+                        "longitude": -46.453448661366
+                    },
+                    {
+                        "key": "Jundiaí",
+                        "doc_count": 55,
+                        "field_value": false,
+                        "cityState": "Jundiaí, SP",
+                        "latitude": -23.215108207833,
+                        "longitude": -46.879459701846
+                    },
+                    {
+                        "key": "São Paulo Ermano Marchetti",
+                        "doc_count": 54,
+                        "field_value": false,
+                        "cityState": "São Paulo, SP",
+                        "latitude": -23.514575120194,
+                        "longitude": -46.697771835333
+                    },
+                    {
+                        "key": "São Paulo Radial Leste",
+                        "doc_count": 53,
+                        "field_value": false,
+                        "cityState": "São Paulo, SP",
+                        "latitude": -23.533963663531,
+                        "longitude": -46.594105296669
+                    },
+                    {
+                        "key": "São Bernardo Pereira Barreto",
+                        "doc_count": 53,
+                        "field_value": false,
+                        "cityState": "São Bernardo do Campo, SP",
+                        "latitude": -23.686775263153,
+                        "longitude": -46.548032955823
+                    },
+                    {
+                        "key": "Serra",
+                        "doc_count": 53,
+                        "field_value": false,
+                        "cityState": "Serra, ES",
+                        "latitude": -20.195055272835,
+                        "longitude": -40.268695542329
+                    },
+                    {
+                        "key": "Rio de Janeiro Barra da Tijuca",
+                        "doc_count": 52,
+                        "field_value": false,
+                        "cityState": "Rio de Janeiro, RJ",
+                        "latitude": -22.96665655286,
+                        "longitude": -43.360820730242
+                    },
+                    {
+                        "key": "São José dos Campos",
+                        "doc_count": 51,
+                        "field_value": false,
+                        "cityState": "São José dos Campos, SP",
+                        "latitude": -23.198768445417,
+                        "longitude": -45.878754026988
+                    },
+                    {
+                        "key": "Limeira",
+                        "doc_count": 51,
+                        "field_value": false,
+                        "cityState": "Limeira, SP",
+                        "latitude": -22.552427786515,
+                        "longitude": -47.379178252522
+                    },
+                    {
+                        "key": "Recife Espinheiro",
+                        "doc_count": 50,
+                        "field_value": false,
+                        "cityState": "Recife, PE",
+                        "latitude": -8.0402297542474,
+                        "longitude": -34.891450999395
+                    },
+                    {
+                        "key": "São Paulo Penha",
+                        "doc_count": 49,
+                        "field_value": false,
+                        "cityState": "São Paulo, SP",
+                        "latitude": -23.512483696115,
+                        "longitude": -46.523686150675
+                    },
+                    {
+                        "key": "Londrina",
+                        "doc_count": 49,
+                        "field_value": false,
+                        "cityState": "Londrina, PR",
+                        "latitude": -23.29732755409,
+                        "longitude": -51.202403440482
+                    },
+                    {
+                        "key": "São Paulo Gastão Vidigal",
+                        "doc_count": 49,
+                        "field_value": false,
+                        "cityState": "São Paulo, SP",
+                        "latitude": -23.527904827309,
+                        "longitude": -46.738856884659
+                    },
+                    {
+                        "key": "São Bernardo do Campo",
+                        "doc_count": 49,
+                        "field_value": false,
+                        "cityState": "São Bernardo do Campo, SP",
+                        "latitude": -23.716636220342,
+                        "longitude": -46.5520668
+                    },
+                    {
+                        "key": "Feira de Santana",
+                        "doc_count": 48,
+                        "field_value": false,
+                        "cityState": "Feira de Santana, BA",
+                        "latitude": -12.267777400448,
+                        "longitude": -38.940339326988
+                    },
+                    {
+                        "key": "Itajaí",
+                        "doc_count": 48,
+                        "field_value": false,
+                        "cityState": "Itajaí, SC",
+                        "latitude": -26.926630709444,
+                        "longitude": -48.64623245767
+                    },
+                    {
+                        "key": "Ribeirão Preto",
+                        "doc_count": 47,
+                        "field_value": false,
+                        "cityState": "Ribeirão Preto, SP",
+                        "latitude": -21.202089083065,
+                        "longitude": -47.768174228835
+                    },
+                    {
+                        "key": "Campinas Shopping Dom Pedro",
+                        "doc_count": 47,
+                        "field_value": false,
+                        "cityState": "Campinas, SP",
+                        "latitude": -22.848839708638,
+                        "longitude": -47.061658186506
+                    },
+                    {
+                        "key": "Rio de Janeiro Intendente Magalhães",
+                        "doc_count": 47,
+                        "field_value": false,
+                        "cityState": "Rio de Janeiro, RJ",
+                        "latitude": -22.88152,
+                        "longitude": -43.34924
+                    },
+                    {
+                        "key": "São José",
+                        "doc_count": 46,
+                        "field_value": false,
+                        "cityState": "São José, SC",
+                        "latitude": -27.599517490214,
+                        "longitude": -48.605072113494
+                    },
+                    {
+                        "key": "Rio de Janeiro Tijuca",
+                        "doc_count": 46,
+                        "field_value": false,
+                        "cityState": "Rio de Janeiro, RJ",
+                        "latitude": -22.924942089305,
+                        "longitude": -43.246373373012
+                    },
+                    {
+                        "key": "Campo Grande",
+                        "doc_count": 46,
+                        "field_value": false,
+                        "cityState": "Campo Grande, MS",
+                        "latitude": -20.46716674637,
+                        "longitude": -54.590140113494
+                    },
+                    {
+                        "key": "Rio de Janeiro Recreio dos Bandeirantes",
+                        "doc_count": 45,
+                        "field_value": false,
+                        "cityState": "Rio de Janeiro, RJ",
+                        "latitude": -23.015305158388,
+                        "longitude": -43.4733942907
+                    },
+                    {
+                        "key": "Mogi das Cruzes",
+                        "doc_count": 45,
+                        "field_value": false,
+                        "cityState": "Mogi das Cruzes, SP",
+                        "latitude": -23.527630712352,
+                        "longitude": -46.205204171165
+                    },
+                    {
+                        "key": "Recife Caxangá",
+                        "doc_count": 44,
+                        "field_value": false,
+                        "cityState": "Recife, PE",
+                        "latitude": -8.04290504854,
+                        "longitude": -34.9341511
+                    },
+                    {
+                        "key": "Auto Shopping Bandeirantes",
+                        "doc_count": 44,
+                        "field_value": false,
+                        "cityState": "São Paulo, SP",
+                        "latitude": -23.60972,
+                        "longitude": -46.60757
+                    },
+                    {
+                        "key": "Piracicaba",
+                        "doc_count": 42,
+                        "field_value": false,
+                        "cityState": "Piracicaba, SP",
+                        "latitude": -22.727489461322,
+                        "longitude": -47.619065260245
+                    },
+                    {
+                        "key": "Praia Grande",
+                        "doc_count": 42,
+                        "field_value": false,
+                        "cityState": "Praia Grande, SP",
+                        "latitude": -24.004225,
+                        "longitude": -46.444747
+                    },
+                    {
+                        "key": "São Paulo Santana",
+                        "doc_count": 42,
+                        "field_value": false,
+                        "cityState": "São Paulo, SP",
+                        "latitude": -23.506864449889,
+                        "longitude": -46.627739728835
+                    },
+                    {
+                        "key": "Recife Imbiribeira",
+                        "doc_count": 41,
+                        "field_value": false,
+                        "cityState": "Recife, PE",
+                        "latitude": -8.1090822658297,
+                        "longitude": -34.9121535
+                    },
+                    {
+                        "key": "Campinas Itapura",
+                        "doc_count": 41,
+                        "field_value": false,
+                        "cityState": "Campinas, SP",
+                        "latitude": -22.884463139117,
+                        "longitude": -47.058159884658
+                    },
+                    {
+                        "key": "São Paulo Vila Guilherme",
+                        "doc_count": 40,
+                        "field_value": false,
+                        "cityState": "São Paulo, SP",
+                        "latitude": -23.513433693691,
+                        "longitude": -46.607427115341
+                    },
+                    {
+                        "key": "Caxias do Sul",
+                        "doc_count": 40,
+                        "field_value": false,
+                        "cityState": "Caxias do Sul, RS",
+                        "latitude": -29.149741644653,
+                        "longitude": -51.184512186506
+                    },
+                    {
+                        "key": "São José do Rio Preto",
+                        "doc_count": 39,
+                        "field_value": false,
+                        "cityState": "São José do Rio Preto, SP",
+                        "latitude": -20.828292459807,
+                        "longitude": -49.404950498152
+                    },
+                    {
+                        "key": "Vitória",
+                        "doc_count": 39,
+                        "field_value": false,
+                        "cityState": "Vitória, ES",
+                        "latitude": -20.310558433846,
+                        "longitude": -40.312221426988
+                    },
+                    {
+                        "key": "São José dos Pinhais",
+                        "doc_count": 39,
+                        "field_value": false,
+                        "cityState": "São José dos Pinhais, PR",
+                        "latitude": -25.54249,
+                        "longitude": -49.19202
+                    },
+                    {
+                        "key": "Taubaté",
+                        "doc_count": 39,
+                        "field_value": false,
+                        "cityState": "Taubaté, SP",
+                        "latitude": -23.025976470653,
+                        "longitude": -45.580712733555
+                    },
+                    {
+                        "key": "Rio de Janeiro Av. das Américas",
+                        "doc_count": 39,
+                        "field_value": false,
+                        "cityState": "Rio de Janeiro, RJ",
+                        "latitude": -23.000472320005,
+                        "longitude": -43.405303332489
+                    },
+                    {
+                        "key": "Santo André",
+                        "doc_count": 38,
+                        "field_value": false,
+                        "cityState": "Santo André, SP",
+                        "latitude": -23.663705359226,
+                        "longitude": -46.530146347187
+                    },
+                    {
+                        "key": "Blumenau",
+                        "doc_count": 38,
+                        "field_value": false,
+                        "cityState": "Blumenau, SC",
+                        "latitude": -26.895222185589,
+                        "longitude": -49.069708286506
+                    },
+                    {
+                        "key": "Santos",
+                        "doc_count": 37,
+                        "field_value": false,
+                        "cityState": "Santos, SP",
+                        "latitude": -23.956455189656,
+                        "longitude": -46.331797199439
+                    },
+                    {
+                        "key": "Belo Horizonte Antonio Carlos",
+                        "doc_count": 37,
+                        "field_value": false,
+                        "cityState": "Belo Horizonte, MG",
+                        "latitude": -19.903454586242,
+                        "longitude": -43.965802756217
+                    },
+                    {
+                        "key": "Porto Alegre Ipiranga",
+                        "doc_count": 37,
+                        "field_value": false,
+                        "cityState": "Porto Alegre, RS",
+                        "latitude": -30.045827452198,
+                        "longitude": -51.211269344177
+                    },
+                    {
+                        "key": "Uberlândia",
+                        "doc_count": 37,
+                        "field_value": false,
+                        "cityState": "Uberlândia, MG",
+                        "latitude": -18.926738347831,
+                        "longitude": -48.254890355825
+                    },
+                    {
+                        "key": "Sorocaba Dom Aguirre",
+                        "doc_count": 36,
+                        "field_value": false,
+                        "cityState": "Sorocaba, SP",
+                        "latitude": -23.481627037561,
+                        "longitude": -47.439461469319
+                    },
+                    {
+                        "key": "São Leopoldo",
+                        "doc_count": 36,
+                        "field_value": false,
+                        "cityState": "São Leopoldo, RS",
+                        "latitude": -29.778759709302,
+                        "longitude": -51.156082705046
+                    },
+                    {
+                        "key": "Indaiatuba",
+                        "doc_count": 36,
+                        "field_value": false,
+                        "cityState": "Indaiatuba, SP",
+                        "latitude": -23.085181674421,
+                        "longitude": -47.184119657671
+                    },
+                    {
+                        "key": "São Paulo Vila Carrão",
+                        "doc_count": 36,
+                        "field_value": false,
+                        "cityState": "São Paulo, SP",
+                        "latitude": -23.549958383185,
+                        "longitude": -46.534480459518
+                    },
+                    {
+                        "key": "Sorocaba",
+                        "doc_count": 36,
+                        "field_value": false,
+                        "cityState": "Sorocaba, SP",
+                        "latitude": -23.488136600321,
+                        "longitude": -47.474320028835
+                    },
+                    {
+                        "key": "Niterói",
+                        "doc_count": 36,
+                        "field_value": false,
+                        "cityState": "Niterói, RJ",
+                        "latitude": -22.888858845039,
+                        "longitude": -43.114243930683
+                    },
+                    {
+                        "key": "Auto Shopping Passeio das Águas",
+                        "doc_count": 35,
+                        "field_value": false,
+                        "cityState": "Goiânia, GO",
+                        "latitude": -16.63573,
+                        "longitude": -49.28354
+                    },
+                    {
+                        "key": "Auto Shopping Fortaleza",
+                        "doc_count": 35,
+                        "field_value": false,
+                        "cityState": "Fortaleza, CE",
+                        "latitude": -3.75726,
+                        "longitude": -38.5592
+                    },
+                    {
+                        "key": "Auto Shopping Lauro de Freitas",
+                        "doc_count": 34,
+                        "field_value": false,
+                        "cityState": "Lauro de Freitas, BA",
+                        "latitude": -12.88939,
+                        "longitude": -38.32043
+                    },
+                    {
+                        "key": "Canoas",
+                        "doc_count": 33,
+                        "field_value": false,
+                        "cityState": "Canoas, RS",
+                        "latitude": -29.929673989789,
+                        "longitude": -51.177299576707
+                    },
+                    {
+                        "key": "Juiz de Fora",
+                        "doc_count": 33,
+                        "field_value": false,
+                        "cityState": "Juiz de Fora, MG",
+                        "latitude": -21.803930377379,
+                        "longitude": -43.372257842329
+                    },
+                    {
+                        "key": "Suzano",
+                        "doc_count": 32,
+                        "field_value": false,
+                        "cityState": "Suzano, SP",
+                        "latitude": -23.535995079829,
+                        "longitude": -46.301759562252
+                    },
+                    {
+                        "key": "Bauru",
+                        "doc_count": 32,
+                        "field_value": false,
+                        "cityState": "Bauru, SP",
+                        "latitude": -22.320147537833,
+                        "longitude": -49.067921984658
+                    },
+                    {
+                        "key": "Belo Horizonte Carlos Luz",
+                        "doc_count": 32,
+                        "field_value": false,
+                        "cityState": "Belo Horizonte, MG",
+                        "latitude": -19.903421800315,
+                        "longitude": -43.965770571165
+                    },
+                    {
+                        "key": "Belo Horizonte Cristiano Machado",
+                        "doc_count": 32,
+                        "field_value": false,
+                        "cityState": "Belo Horizonte, MG",
+                        "latitude": -19.887364907773,
+                        "longitude": -43.929727355823
+                    },
+                    {
+                        "key": "Rio Claro",
+                        "doc_count": 30,
+                        "field_value": false,
+                        "cityState": "Rio Claro, SP",
+                        "latitude": -22.415,
+                        "longitude": -47.572
+                    },
+                    {
+                        "key": "São Paulo Eliseu de Almeida",
+                        "doc_count": 30,
+                        "field_value": false,
+                        "cityState": "São Paulo, SP",
+                        "latitude": -23.573029868178,
+                        "longitude": -46.718060792255
+                    },
+                    {
+                        "key": "Americana",
+                        "doc_count": 28,
+                        "field_value": false,
+                        "cityState": "Americana, SP",
+                        "latitude": -22.748374131398,
+                        "longitude": -47.30399658705
+                    },
+                    {
+                        "key": "Belo Horizonte Raja",
+                        "doc_count": 28,
+                        "field_value": false,
+                        "cityState": "Belo Horizonte, MG",
+                        "latitude": -19.963392339261,
+                        "longitude": -43.956414907391
+                    },
+                    {
+                        "key": "Auto Shopping Natal",
+                        "doc_count": 27,
+                        "field_value": false,
+                        "cityState": "Natal, RN",
+                        "latitude": -5.86717,
+                        "longitude": -35.21874
+                    },
+                    {
+                        "key": "Auto Shopping Autonomistas",
+                        "doc_count": 27,
+                        "field_value": false,
+                        "cityState": "Osasco, SP",
+                        "latitude": -23.54309,
+                        "longitude": -46.76305
+                    },
+                    {
+                        "key": "São Carlos",
+                        "doc_count": 26,
+                        "field_value": false,
+                        "cityState": "São Carlos, SP",
+                        "latitude": -22.034409822781,
+                        "longitude": -47.874755069961
+                    },
+                    {
+                        "key": "Auto Shopping Mundo Car",
+                        "doc_count": 25,
+                        "field_value": false,
+                        "cityState": "São José, SC",
+                        "latitude": -27.59812,
+                        "longitude": -48.61998
+                    },
+                    {
+                        "key": "Auto Shopping Rodrigues",
+                        "doc_count": 25,
+                        "field_value": false,
+                        "cityState": "Salvador, BA",
+                        "latitude": -12.95784,
+                        "longitude": -38.50248
+                    },
+                    {
+                        "key": "Auto Shopping Tamboré",
+                        "doc_count": 24,
+                        "field_value": false,
+                        "cityState": "Barueri, SP",
+                        "latitude": -23.50393,
+                        "longitude": -46.83201
+                    },
+                    {
+                        "key": "Auto Shopping Fórmula",
+                        "doc_count": 23,
+                        "field_value": false,
+                        "cityState": "Várzea Grande, MT",
+                        "latitude": -15.63477,
+                        "longitude": -56.11814
+                    },
+                    {
+                        "key": "Auto Shopping Blumenau",
+                        "doc_count": 22,
+                        "field_value": false,
+                        "cityState": "Blumenau, SC",
+                        "latitude": -26.86349,
+                        "longitude": -49.08572
+                    },
+                    {
+                        "key": "Auto Shopping Raposo",
+                        "doc_count": 22,
+                        "field_value": false,
+                        "cityState": "São Paulo, SP",
+                        "latitude": -23.6038,
+                        "longitude": -46.7694
+                    },
+                    {
+                        "key": "Auto Shopping São Gonçalo",
+                        "doc_count": 20,
+                        "field_value": false,
+                        "cityState": "São Gonçalo, RJ",
+                        "latitude": -22.82059,
+                        "longitude": -43.04025
+                    },
+                    {
+                        "key": "Auto Shopping Show Auto Mall",
+                        "doc_count": 19,
+                        "field_value": false,
+                        "cityState": "Belo Horizonte, MG",
+                        "latitude": -19.95746,
+                        "longitude": -43.95783
+                    },
+                    {
+                        "key": "Auto Shopping Campina",
+                        "doc_count": 18,
+                        "field_value": false,
+                        "cityState": "Campina Grande, PB",
+                        "latitude": -7.23201,
+                        "longitude": -35.87071
+                    },
+                    {
+                        "key": "Goiânia 2 (Cs)",
+                        "doc_count": 17,
+                        "field_value": false,
+                        "cityState": "Goiânia, GO",
+                        "latitude": 0,
+                        "longitude": 0
+                    },
+                    {
+                        "key": "Auto Shopping Arena Motors",
+                        "doc_count": 17,
+                        "field_value": false,
+                        "cityState": "São Paulo, SP",
+                        "latitude": -23.58212,
+                        "longitude": -46.55697
+                    },
+                    {
+                        "key": "Auto Shopping Taubaté",
+                        "doc_count": 17,
+                        "field_value": false,
+                        "cityState": "Taubaté, SP",
+                        "latitude": -23.02256,
+                        "longitude": -45.5818
+                    },
+                    {
+                        "key": "Auto Shopping Portal",
+                        "doc_count": 16,
+                        "field_value": false,
+                        "cityState": "Belo Horizonte, MG",
+                        "latitude": -19.90664,
+                        "longitude": -43.9579
+                    },
+                    {
+                        "key": "Auto Shopping Itajaí",
+                        "doc_count": 14,
+                        "field_value": false,
+                        "cityState": "Itajaí, SC",
+                        "latitude": -26.92539,
+                        "longitude": -48.6484
+                    },
+                    {
+                        "key": "Rj Intendente Magalhães 2 (Cs)",
+                        "doc_count": 6,
+                        "field_value": false,
+                        "cityState": "Rio de Janeiro, RJ",
+                        "latitude": 0,
+                        "longitude": 0
+                    },
+                    {
+                        "key": "Rio de Janeiro Ramos",
+                        "doc_count": 6,
+                        "field_value": false,
+                        "cityState": "Rio de Janeiro, RJ",
+                        "latitude": 0,
+                        "longitude": 0
+                    }
+                ]
+            },
+            {
+                "meta": {
+                    "field": "preco",
+                    "label": "Preço",
+                    "type": "single_option",
+                    "name": "preco",
+                    "front_visible": true
+                },
+                "items": [
+                    {
+                        "meta": {
+                            "field": "preco",
+                            "sub_request_field": "inicial",
+                            "name": "preco_inicio",
+                            "label": "Mínimo",
+                            "type": "single_option",
+                            "request_field": "preco",
+                            "group": "preco"
+                        },
+                        "value": 47000,
+                        "field_value": ""
+                    },
+                    {
+                        "meta": {
+                            "field": "preco",
+                            "sub_request_field": "final",
+                            "name": "preco_fim",
+                            "label": "Máximo",
+                            "type": "single_option",
+                            "request_field": "preco",
+                            "group": "preco"
+                        },
+                        "value": 277500,
+                        "field_value": ""
+                    }
+                ]
+            },
+            {
+                "meta": {
+                    "label": "Categorias",
+                    "field": "categoria",
+                    "type": "many_options",
+                    "name": "categoria_aggregation",
+                    "request_field": "categoria",
+                    "front_visible": true
+                },
+                "items": [
+                    {
+                        "key": "Hatch",
+                        "doc_count": 2726,
+                        "field_value": false,
+                        "url_img_categoria": "https://asset-dev.movida.com.br/78x44/e3f8feff48/hatch-filter.webp"
+                    },
+                    {
+                        "key": "SUV",
+                        "doc_count": 1600,
+                        "field_value": false,
+                        "url_img_categoria": "https://a.storyblok.com/f/241093/750x423/4e86e6182e/suv.webp"
+                    },
+                    {
+                        "key": "Sedan",
+                        "doc_count": 1084,
+                        "field_value": false,
+                        "url_img_categoria": "https://a.storyblok.com/f/241093/750x423/6dd25a3d9d/sedan.webp"
+                    },
+                    {
+                        "key": "Pickup",
+                        "doc_count": 385,
+                        "field_value": false,
+                        "url_img_categoria": "https://a.storyblok.com/f/241093/750x423/64ce901fa6/picape.webp"
+                    },
+                    {
+                        "key": "Minivan",
+                        "doc_count": 72,
+                        "field_value": false,
+                        "url_img_categoria": "https://a.storyblok.com/f/332390/390x220/062c0a52f5/miniature-minivan.png"
+                    },
+                    {
+                        "key": "Utilitario",
+                        "doc_count": 38,
+                        "field_value": false,
+                        "url_img_categoria": "https://a.storyblok.com/f/332390/390x220/f9044e4a01/fiorino-miniature.png"
+                    },
+                    {
+                        "key": "Especial",
+                        "doc_count": 5,
+                        "field_value": false,
+                        "url_img_categoria": "https://a.storyblok.com/f/241093/750x423/eb8aa43ef5/premium.webp"
+                    }
+                ]
+            },
+            {
+                "meta": {
+                    "label": "Subcategoria",
+                    "field": "subcategoria",
+                    "type": "many_options",
+                    "name": "subcategoria_aggregation",
+                    "request_field": "subcategoria",
+                    "front_visible": false
+                },
+                "items": [
+                    {
+                        "key": "Hatch Compacto",
+                        "doc_count": 2725,
+                        "field_value": false
+                    },
+                    {
+                        "key": "SUV Compacto",
+                        "doc_count": 1386,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Sedan Compacto",
+                        "doc_count": 1032,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Pickup Pequena",
+                        "doc_count": 324,
+                        "field_value": false
+                    },
+                    {
+                        "key": "SUV Médio",
+                        "doc_count": 154,
+                        "field_value": false
+                    },
+                    {
+                        "key": "VAN 7 Lugares",
+                        "doc_count": 72,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Pickup Média",
+                        "doc_count": 61,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Premium",
+                        "doc_count": 57,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Sedan Médio",
+                        "doc_count": 49,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Furgão",
+                        "doc_count": 38,
+                        "field_value": false
+                    },
+                    {
+                        "key": "SUV 7 Lugares",
+                        "doc_count": 7,
+                        "field_value": false
+                    },
+                    {
+                        "key": "",
+                        "doc_count": 5,
+                        "field_value": false
+                    }
+                ]
+            },
+            {
+                "meta": {
+                    "label": "Marcas",
+                    "field": "marca",
+                    "type": "many_options",
+                    "name": "marca_aggregation",
+                    "request_field": "marca",
+                    "front_visible": true
+                },
+                "items": [
+                    {
+                        "key": "Volkswagen",
+                        "doc_count": 1812,
+                        "field_value": false,
+                        "url_img_marca": "https://www.seminovosmovida.com.br/assets/img/vehicles/brands/brand-volkswagen.webp"
+                    },
+                    {
+                        "key": "Fiat",
+                        "doc_count": 1373,
+                        "field_value": false,
+                        "url_img_marca": "https://www.seminovosmovida.com.br/assets/img/vehicles/brands/brand-fiat.webp"
+                    },
+                    {
+                        "key": "Renault",
+                        "doc_count": 1138,
+                        "field_value": false,
+                        "url_img_marca": "https://www.seminovosmovida.com.br/assets/img/vehicles/brands/brand-renault.webp"
+                    },
+                    {
+                        "key": "Hyundai",
+                        "doc_count": 822,
+                        "field_value": false,
+                        "url_img_marca": "https://www.seminovosmovida.com.br/assets/img/vehicles/brands/brand-hyundai.webp"
+                    },
+                    {
+                        "key": "Nissan",
+                        "doc_count": 186,
+                        "field_value": false,
+                        "url_img_marca": "https://www.seminovosmovida.com.br/assets/img/vehicles/brands/brand-nissan.webp"
+                    },
+                    {
+                        "key": "Chevrolet",
+                        "doc_count": 163,
+                        "field_value": false,
+                        "url_img_marca": "https://www.seminovosmovida.com.br/assets/img/vehicles/brands/brand-chevrolet.webp"
+                    },
+                    {
+                        "key": "Toyota",
+                        "doc_count": 158,
+                        "field_value": false,
+                        "url_img_marca": "https://www.seminovosmovida.com.br/assets/img/vehicles/brands/brand-toyota.webp"
+                    },
+                    {
+                        "key": "Jeep",
+                        "doc_count": 140,
+                        "field_value": false,
+                        "url_img_marca": "https://www.seminovosmovida.com.br/assets/img/vehicles/brands/brand-jeep.webp"
+                    },
+                    {
+                        "key": "Citroen",
+                        "doc_count": 51,
+                        "field_value": false,
+                        "url_img_marca": "https://www.seminovosmovida.com.br/assets/img/vehicles/brands/brand-citroen.webp"
+                    },
+                    {
+                        "key": "Ford",
+                        "doc_count": 22,
+                        "field_value": false,
+                        "url_img_marca": "https://www.seminovosmovida.com.br/assets/img/vehicles/brands/brand-ford.webp"
+                    },
+                    {
+                        "key": "Peugeot",
+                        "doc_count": 14,
+                        "field_value": false,
+                        "url_img_marca": "https://www.seminovosmovida.com.br/assets/img/vehicles/brands/brand-peugeot.webp"
+                    },
+                    {
+                        "key": "Caoa Chery",
+                        "doc_count": 10,
+                        "field_value": false,
+                        "url_img_marca": "https://www.seminovosmovida.com.br/assets/img/vehicles/brands/brand-chery.webp"
+                    },
+                    {
+                        "key": "GWM",
+                        "doc_count": 8,
+                        "field_value": false,
+                        "url_img_marca": "https://www.seminovosmovida.com.br/assets/img/vehicles/brands/brand-gwm.svg"
+                    },
+                    {
+                        "key": "Audi",
+                        "doc_count": 6,
+                        "field_value": false,
+                        "url_img_marca": "https://www.seminovosmovida.com.br/assets/img/vehicles/brands/brand-audi.webp"
+                    },
+                    {
+                        "key": "Mitsubishi",
+                        "doc_count": 2,
+                        "field_value": false,
+                        "url_img_marca": "https://www.seminovosmovida.com.br/assets/img/vehicles/brands/brand-mitsubishi.webp"
+                    },
+                    {
+                        "key": "BMW",
+                        "doc_count": 2,
+                        "field_value": false,
+                        "url_img_marca": "https://www.seminovosmovida.com.br/assets/img/vehicles/brands/brand-bmw.webp"
+                    },
+                    {
+                        "key": "MINI",
+                        "doc_count": 1,
+                        "field_value": false,
+                        "url_img_marca": "https://www.seminovosmovida.com.br/assets/img/vehicles/brands/brand-mini.webp"
+                    },
+                    {
+                        "key": "Volvo",
+                        "doc_count": 1,
+                        "field_value": false,
+                        "url_img_marca": "https://www.seminovosmovida.com.br/assets/img/vehicles/brands/brand-volvo.webp"
+                    },
+                    {
+                        "key": "Land Rover",
+                        "doc_count": 1,
+                        "field_value": false,
+                        "url_img_marca": "https://a.storyblok.com/f/332390/80x43/58533ed365/logo_landrover.svg"
+                    }
+                ]
+            },
+            {
+                "meta": {
+                    "label": "Modelo",
+                    "field": "modelo",
+                    "type": "many_options",
+                    "name": "modelo_aggregation",
+                    "request_field": "modelo",
+                    "front_visible": true
+                },
+                "items": [
+                    {
+                        "key": "Kwid",
+                        "doc_count": 691,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Polo",
+                        "doc_count": 659,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Argo",
+                        "doc_count": 520,
+                        "field_value": false
+                    },
+                    {
+                        "key": "T-Cross",
+                        "doc_count": 380,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Mobi",
+                        "doc_count": 372,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Hb20",
+                        "doc_count": 366,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Hb20S",
+                        "doc_count": 363,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Virtus",
+                        "doc_count": 239,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Nivus",
+                        "doc_count": 236,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Logan",
+                        "doc_count": 203,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Cronos",
+                        "doc_count": 190,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Kicks",
+                        "doc_count": 163,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Saveiro",
+                        "doc_count": 140,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Strada",
+                        "doc_count": 138,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Kardian",
+                        "doc_count": 124,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Pulse",
+                        "doc_count": 97,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Duster",
+                        "doc_count": 97,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Tera",
+                        "doc_count": 96,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Creta",
+                        "doc_count": 92,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Compass",
+                        "doc_count": 81,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Spin",
+                        "doc_count": 72,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Corolla Cross",
+                        "doc_count": 63,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Taos",
+                        "doc_count": 61,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Corolla",
+                        "doc_count": 47,
+                        "field_value": false
+                    },
+                    {
+                        "key": "C3",
+                        "doc_count": 38,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Yaris",
+                        "doc_count": 36,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Renegade",
+                        "doc_count": 34,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Onix",
+                        "doc_count": 33,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Toro",
+                        "doc_count": 32,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Commander",
+                        "doc_count": 25,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Kangoo",
+                        "doc_count": 22,
+                        "field_value": false
+                    },
+                    {
+                        "key": "S10",
+                        "doc_count": 22,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Ranger",
+                        "doc_count": 22,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Versa",
+                        "doc_count": 21,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Montana",
+                        "doc_count": 15,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Fiorino",
+                        "doc_count": 15,
+                        "field_value": false
+                    },
+                    {
+                        "key": "208",
+                        "doc_count": 14,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Hilux",
+                        "doc_count": 12,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Onix Plus",
+                        "doc_count": 11,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Tracker",
+                        "doc_count": 10,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Tiggo 8",
+                        "doc_count": 10,
+                        "field_value": false
+                    },
+                    {
+                        "key": "C3 Aircross",
+                        "doc_count": 9,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Haval",
+                        "doc_count": 8,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Fastback",
+                        "doc_count": 7,
+                        "field_value": false
+                    },
+                    {
+                        "key": "C4",
+                        "doc_count": 3,
+                        "field_value": false
+                    },
+                    {
+                        "key": "L200",
+                        "doc_count": 2,
+                        "field_value": false
+                    },
+                    {
+                        "key": "A4",
+                        "doc_count": 2,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Q5",
+                        "doc_count": 2,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Q3",
+                        "doc_count": 2,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Xc 60",
+                        "doc_count": 1,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Sentra",
+                        "doc_count": 1,
+                        "field_value": false
+                    },
+                    {
+                        "key": "X1",
+                        "doc_count": 1,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Oroch",
+                        "doc_count": 1,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Frontier",
+                        "doc_count": 1,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Basalt",
+                        "doc_count": 1,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Cooper Countryman",
+                        "doc_count": 1,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Hb20X",
+                        "doc_count": 1,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Titano",
+                        "doc_count": 1,
+                        "field_value": false
+                    },
+                    {
+                        "key": "540I",
+                        "doc_count": 1,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Discovery",
+                        "doc_count": 1,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Ducato",
+                        "doc_count": 1,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Jetta",
+                        "doc_count": 1,
+                        "field_value": false
+                    }
+                ]
+            },
+            {
+                "meta": {
+                    "field": "quilometragem",
+                    "label": "Quilometragem",
+                    "type": "single_option",
+                    "name": "quilometragem",
+                    "front_visible": true
+                },
+                "items": [
+                    {
+                        "meta": {
+                            "field": "quilometragem",
+                            "sub_request_field": "inicial",
+                            "name": "quilometragem_inicio",
+                            "label": "Mínimo",
+                            "type": "single_option",
+                            "request_field": "quilometragem",
+                            "group": "quilometragem"
+                        },
+                        "value": 1,
+                        "field_value": ""
+                    },
+                    {
+                        "meta": {
+                            "field": "quilometragem",
+                            "sub_request_field": "final",
+                            "name": "quilometragem_fim",
+                            "label": "Máximo",
+                            "type": "single_option",
+                            "request_field": "quilometragem",
+                            "group": "quilometragem"
+                        },
+                        "value": 322945,
+                        "field_value": ""
+                    }
+                ]
+            },
+            {
+                "meta": {
+                    "field": "ano",
+                    "label": "Ano",
+                    "type": "single_option",
+                    "name": "ano",
+                    "front_visible": true
+                },
+                "items": [
+                    {
+                        "meta": {
+                            "field": "ano_modelo",
+                            "sub_request_field": "inicial",
+                            "name": "ano_fabricacao",
+                            "label": "Menor Ano",
+                            "type": "single_option",
+                            "request_field": "ano",
+                            "group": "ano"
+                        },
+                        "value": 2020,
+                        "field_value": ""
+                    },
+                    {
+                        "meta": {
+                            "field": "ano_modelo",
+                            "sub_request_field": "final",
+                            "name": "ano_modelo",
+                            "label": "Maior Ano",
+                            "type": "single_option",
+                            "request_field": "ano",
+                            "group": "ano"
+                        },
+                        "value": 2026,
+                        "field_value": ""
+                    }
+                ]
+            },
+            {
+                "meta": {
+                    "label": "Transmissão",
+                    "field": "transmissao",
+                    "type": "many_options",
+                    "name": "transmissao_aggregation",
+                    "request_field": "transmissao",
+                    "front_visible": true
+                },
+                "items": [
+                    {
+                        "key": "Manual",
+                        "doc_count": 3453,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Automático",
+                        "doc_count": 2457,
+                        "field_value": false
+                    }
+                ]
+            },
+            {
+                "meta": {
+                    "label": "Cor",
+                    "field": "cor",
+                    "type": "many_options",
+                    "name": "cor_aggregation",
+                    "request_field": "cor",
+                    "front_visible": true
+                },
+                "items": [
+                    {
+                        "key": "Branco",
+                        "doc_count": 2086,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Prata",
+                        "doc_count": 1494,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Cinza",
+                        "doc_count": 1053,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Preto",
+                        "doc_count": 994,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Azul",
+                        "doc_count": 182,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Vermelho",
+                        "doc_count": 78,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Pint",
+                        "doc_count": 19,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Orange",
+                        "doc_count": 2,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Dourado",
+                        "doc_count": 1,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Laranja",
+                        "doc_count": 1,
+                        "field_value": false
+                    }
+                ]
+            },
+            {
+                "meta": {
+                    "label": "Final da Placa",
+                    "field": "final_placa",
+                    "type": "many_options",
+                    "name": "final_placa_aggregation",
+                    "request_field": "final_placa",
+                    "front_visible": true
+                },
+                "items": [
+                    {
+                        "key": "1",
+                        "doc_count": 903,
+                        "field_value": false
+                    },
+                    {
+                        "key": "3",
+                        "doc_count": 743,
+                        "field_value": false
+                    },
+                    {
+                        "key": "2",
+                        "doc_count": 703,
+                        "field_value": false
+                    },
+                    {
+                        "key": "5",
+                        "doc_count": 656,
+                        "field_value": false
+                    },
+                    {
+                        "key": "4",
+                        "doc_count": 607,
+                        "field_value": false
+                    },
+                    {
+                        "key": "6",
+                        "doc_count": 521,
+                        "field_value": false
+                    },
+                    {
+                        "key": "7",
+                        "doc_count": 518,
+                        "field_value": false
+                    },
+                    {
+                        "key": "0",
+                        "doc_count": 433,
+                        "field_value": false
+                    },
+                    {
+                        "key": "8",
+                        "doc_count": 424,
+                        "field_value": false
+                    },
+                    {
+                        "key": "9",
+                        "doc_count": 402,
+                        "field_value": false
+                    }
+                ]
+            },
+            {
+                "meta": {
+                    "label": "Características",
+                    "field": "caracteristicas",
+                    "type": "many_options",
+                    "name": "caracteristicas_aggregation",
+                    "request_field": "caracteristicas",
+                    "front_visible": true
+                },
+                "items": [
+                    {
+                        "key": "Travas elétricas",
+                        "doc_count": 5828,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Freios ABS",
+                        "doc_count": 5823,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Ar condicionado",
+                        "doc_count": 4959,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Controle elétrico do vidros dianteiros",
+                        "doc_count": 4951,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Airbags frontais",
+                        "doc_count": 4848,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Ar quente",
+                        "doc_count": 4723,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Airbag para motorista",
+                        "doc_count": 4633,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Conexão USB",
+                        "doc_count": 4260,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Volante com ajuste de altura",
+                        "doc_count": 4193,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Conexão Bluetooth",
+                        "doc_count": 4170,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Computador de bordo",
+                        "doc_count": 4036,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Banco do motorista com ajuste de altura",
+                        "doc_count": 3803,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Alarme",
+                        "doc_count": 3705,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Desembaçador do vidro traseiro",
+                        "doc_count": 3640,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Volante multifuncional",
+                        "doc_count": 3640,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Controle elétrico do vidros traseiros",
+                        "doc_count": 3495,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Airbags laterais",
+                        "doc_count": 3415,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Rádio",
+                        "doc_count": 3394,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Limpador do vidro traseiro",
+                        "doc_count": 2872,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Controle de tração",
+                        "doc_count": 2850,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Piloto automático adaptativo",
+                        "doc_count": 2090,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Rodas de liga leve",
+                        "doc_count": 1935,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Sensores de estacionamento traseiro",
+                        "doc_count": 1888,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Câmbio Automático",
+                        "doc_count": 1773,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Central multimídia",
+                        "doc_count": 1710,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Acendimento automático dos faróis",
+                        "doc_count": 1650,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Sensores de estacionamento dianteiro",
+                        "doc_count": 1325,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Faróis de neblina",
+                        "doc_count": 1323,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Câmera de ré",
+                        "doc_count": 1027,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Controle de Estabilidade",
+                        "doc_count": 951,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Porta Objetos",
+                        "doc_count": 951,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Computador de Bordo",
+                        "doc_count": 951,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Iluminação interna",
+                        "doc_count": 951,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Tomada 12V",
+                        "doc_count": 951,
+                        "field_value": false
+                    },
+                    {
+                        "key": "AirBag Duplo",
+                        "doc_count": 951,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Brake light",
+                        "doc_count": 951,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Luzes de rodagem diurna",
+                        "doc_count": 951,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Isofix",
+                        "doc_count": 951,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Ar Condicionado",
+                        "doc_count": 951,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Entrada USB",
+                        "doc_count": 951,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Vidros Elétricos",
+                        "doc_count": 951,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Cintos de segurança de 3 pontos",
+                        "doc_count": 951,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Direção Elétrica",
+                        "doc_count": 951,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Bancos revestidos de couro",
+                        "doc_count": 794,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Ajuste elétrico dos retrovisores",
+                        "doc_count": 729,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Navegador GPS",
+                        "doc_count": 515,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Vwplay",
+                        "doc_count": 466,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Volante com ajuste de profundidade",
+                        "doc_count": 444,
+                        "field_value": false
+                    },
+                    {
+                        "key": "CD Player",
+                        "doc_count": 424,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Cintos de três pontos para todos os ocupantes",
+                        "doc_count": 399,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Assistente de partida em rampa",
+                        "doc_count": 373,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Encosto de cabeça para todos os ocupantes",
+                        "doc_count": 371,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Airbags de cortina",
+                        "doc_count": 337,
+                        "field_value": false
+                    },
+                    {
+                        "key": "ISOFIX para fixação de cadeira infantil",
+                        "doc_count": 321,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Controle eletrônico de estabilidade",
+                        "doc_count": 321,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Banco traseiro rebatível",
+                        "doc_count": 318,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Banco traseiro bipartido",
+                        "doc_count": 300,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Luz no porta-malas",
+                        "doc_count": 289,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Espelhamento da tela do celular",
+                        "doc_count": 284,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Limitador de velocidade",
+                        "doc_count": 252,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Luz no porta-luvas",
+                        "doc_count": 212,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Faróis de LED",
+                        "doc_count": 211,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Luz de condução diurna",
+                        "doc_count": 200,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Sistema Start-Stop",
+                        "doc_count": 127,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Retrovisores rebatíveis eletricamente",
+                        "doc_count": 105,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Apoio de braço para o motorista",
+                        "doc_count": 97,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Alças de segurança no teto",
+                        "doc_count": 79,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Alerta de ponto cego",
+                        "doc_count": 79,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Seta no retrovisor",
+                        "doc_count": 78,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Android Auto",
+                        "doc_count": 78,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Retrovisores elétricos",
+                        "doc_count": 78,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Apple CarPlay",
+                        "doc_count": 78,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Alerta de cinto para condutor",
+                        "doc_count": 78,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Estepe temporário",
+                        "doc_count": 78,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Vidros elétricos dianteiros one touch",
+                        "doc_count": 78,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Direção elétrica",
+                        "doc_count": 78,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Airbag",
+                        "doc_count": 78,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Vidros elétricos traseiros one touch",
+                        "doc_count": 78,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Chave canivete",
+                        "doc_count": 78,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Saídas de ar condicionado na segunda fileira",
+                        "doc_count": 73,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Alerta de colisão frontal",
+                        "doc_count": 73,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Câmera 360°",
+                        "doc_count": 73,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Lanternas traseiras de LED",
+                        "doc_count": 72,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Tração dianteira",
+                        "doc_count": 72,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Sensor de farol",
+                        "doc_count": 72,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Brake Light",
+                        "doc_count": 72,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Ar condicionado digital de 2 zonas",
+                        "doc_count": 72,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Computador de bordo digital",
+                        "doc_count": 72,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Porta-copos",
+                        "doc_count": 72,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Teto solar",
+                        "doc_count": 72,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Faróis com projetor",
+                        "doc_count": 72,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Vidros elétricos traseiros antiesmagamento",
+                        "doc_count": 72,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Apoio de cabeça para passageiros da segunda fileira",
+                        "doc_count": 72,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Chave presencial",
+                        "doc_count": 51,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Sensor de estacionamento lateral",
+                        "doc_count": 47,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Vidros elétricos dianteiros antiesmagamento",
+                        "doc_count": 47,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Farol alto automático",
+                        "doc_count": 47,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Terceira fileira de bancos",
+                        "doc_count": 37,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Frenagem autônoma de emergência",
+                        "doc_count": 36,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Retrovisor interno fotocrômico",
+                        "doc_count": 33,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Alerta de mudança de faixa",
+                        "doc_count": 28,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Assistente de permanência em faixa",
+                        "doc_count": 27,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Sistema de conectividade veicular",
+                        "doc_count": 26,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Roteador Wi-Fi",
+                        "doc_count": 26,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Rodas de aço com calotas",
+                        "doc_count": 25,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Midia",
+                        "doc_count": 24,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Blindado",
+                        "doc_count": 18,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Controle automático de descida",
+                        "doc_count": 10,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Carregador de celular por indução",
+                        "doc_count": 10,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Teto panorâmico",
+                        "doc_count": 6,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Para-choque na cor do veículo",
+                        "doc_count": 6,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Trio elétrico",
+                        "doc_count": 6,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Pacint",
+                        "doc_count": 4,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Capota",
+                        "doc_count": 3,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Top",
+                        "doc_count": 3,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Teto",
+                        "doc_count": 2,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Banco do motorista com ajuste elétrico",
+                        "doc_count": 2,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Banco do passageiro com ajuste elétrico",
+                        "doc_count": 1,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Reconhecimento de placas de trânsito",
+                        "doc_count": 1,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Monitoramento de pressão dos pneus",
+                        "doc_count": 1,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Retrovisor externo fotocrômico",
+                        "doc_count": 1,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Banco do motorista com aquecimento",
+                        "doc_count": 1,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Capota marítima",
+                        "doc_count": 1,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Head-up display",
+                        "doc_count": 1,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Apoio de braço no banco traseiro",
+                        "doc_count": 1,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Acionamento remoto do motor",
+                        "doc_count": 1,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Park Assist",
+                        "doc_count": 1,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Troca de marchas no volante",
+                        "doc_count": 1,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Faróis com ajuste de altura",
+                        "doc_count": 1,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Alerta de tráfego traseiro cruzado",
+                        "doc_count": 1,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Auto Hold",
+                        "doc_count": 1,
+                        "field_value": false
+                    }
+                ]
+            },
+            {
+                "meta": {
+                    "label": "Combustível",
+                    "field": "combustivel",
+                    "type": "many_options",
+                    "name": "combustivel_aggregation",
+                    "request_field": "combustivel",
+                    "front_visible": true
+                },
+                "items": [
+                    {
+                        "key": "Flex",
+                        "doc_count": 5811,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Diesel",
+                        "doc_count": 63,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Gasolina",
+                        "doc_count": 31,
+                        "field_value": false
+                    },
+                    {
+                        "key": "Híbrido",
+                        "doc_count": 5,
+                        "field_value": false
+                    }
+                ]
+            }
+        ],
+        "performance": {
+            "executionTime": 278,
+            "resultCount": 10,
+            "totalCount": 5910
+        },
+        "nearestStore": null,
+        "not_found_by_state": false,
+        "selected_filters": {
+            "localizacao": {
+                "latitude": 0,
+                "longitude": 0
+            }
+        }
+    }
+}

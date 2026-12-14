@@ -1,0 +1,2 @@
+Para pesquisar:
+Biblioteca: Polars ne pyo3

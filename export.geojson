@@ -1,0 +1,575 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-14T19:03:26Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "way/303772789",
+      "properties": {
+        "@id": "way/303772789",
+        "brand": "Honda",
+        "brand:wikidata": "Q9584",
+        "name": "Honda Trivel",
+        "shop": "car",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.2659902,
+          -18.901532
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/637490432",
+      "properties": {
+        "@id": "way/637490432",
+        "building": "yes",
+        "name": "Aucar.com Veículos",
+        "shop": "car",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.2472995,
+          -18.919092
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/647041865",
+      "properties": {
+        "@id": "way/647041865",
+        "area": "yes",
+        "name": "Alan Veículos",
+        "second_hand": "only",
+        "shop": "car",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.2481076,
+          -18.9188694
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/654182873",
+      "properties": {
+        "@id": "way/654182873",
+        "area": "yes",
+        "brand": "Chevrolet",
+        "brand:wikidata": "Q29570",
+        "name": "Autus",
+        "shop": "car",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.277302,
+          -18.929119
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/667563990",
+      "properties": {
+        "@id": "way/667563990",
+        "brand": "Jaguar",
+        "brand:wikidata": "Q21170490",
+        "building": "yes",
+        "name": "Jaguar",
+        "shop": "car",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.2768045,
+          -18.9514413
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/669370191",
+      "properties": {
+        "@id": "way/669370191",
+        "addr:city": "Uberlândia",
+        "addr:housenumber": "1670",
+        "addr:postcode": "38408-343",
+        "addr:street": "Avenida Governador Rondon Pacheco",
+        "addr:suburb": "Vigilato Pereira",
+        "brand": "Multimarcas",
+        "building": "commercial",
+        "name": "Attra Veículos Premium",
+        "opening_hours": "Mo-Fr 09:00-18:00, Sa 09:00-12:00",
+        "phone": "+55 34 3014 3232",
+        "second_hand": "yes",
+        "service:vehicle:car_sales": "yes",
+        "service:vehicle:new_car_sales": "yes",
+        "service:vehicle:used_car_sales": "yes",
+        "shop": "car",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.2765228,
+          -18.9294237
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1429562588",
+      "properties": {
+        "@id": "way/1429562588",
+        "building": "yes",
+        "layer": "-1",
+        "name": "Movida",
+        "shop": "car",
+        "website": "https://pt.wikipedia.org/wiki/Movida",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.231033,
+          -18.8879552
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1454925875",
+      "properties": {
+        "@id": "way/1454925875",
+        "brand": "Mercedes-Benz",
+        "brand:wikidata": "Q36008",
+        "building": "yes",
+        "name": "Tecar Concessionária Mercedes-Benz Automóveis",
+        "operator": "Tecar",
+        "operator:type": "private",
+        "second_hand": "yes",
+        "shop": "car",
+        "wikidata": "Q23041421",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.242173,
+          -18.9290549
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1459611040",
+      "properties": {
+        "@id": "way/1459611040",
+        "addr:city": "Uberlândia",
+        "addr:country": "BR",
+        "addr:housenumber": "4660",
+        "addr:postcode": "38405-142",
+        "addr:state": "MG",
+        "addr:street": "Avenida Rondon Pacheco",
+        "brand": "Fiat",
+        "brand:wikidata": "Q27597",
+        "building": "yes",
+        "layer": "-1",
+        "location": "surface",
+        "name": "Curinga",
+        "opening_hours": "Mo-Fr 08:00-18:00; Sa 08:00-12:00",
+        "operator": "Curinga Veículos",
+        "phone": "+55 34 3239 1800",
+        "shop": "car",
+        "website": "http://www.curinga.com.br/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.2609881,
+          -18.907708
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1510375434",
+      "properties": {
+        "@id": "way/1510375434",
+        "brand": "BYD",
+        "brand:wikidata": "Q27423",
+        "name": "BYD",
+        "shop": "car",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.2518137,
+          -18.9270783
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1510375435",
+      "properties": {
+        "@id": "way/1510375435",
+        "brand": "Hyundai",
+        "brand:wikidata": "Q55931",
+        "building": "yes",
+        "name": "Hyundai",
+        "shop": "car",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.250086,
+          -18.927615
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1510375437",
+      "properties": {
+        "@id": "way/1510375437",
+        "brand": "Chevrolet",
+        "brand:wikidata": "Q29570",
+        "name": "Chevrolet",
+        "shop": "car",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.2478141,
+          -18.9279342
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1510375438",
+      "properties": {
+        "@id": "way/1510375438",
+        "brand": "Volvo",
+        "brand:wikidata": "Q215293",
+        "name": "Volvo",
+        "shop": "car",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.2436563,
+          -18.928906
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1563659922",
+      "properties": {
+        "@id": "way/1563659922",
+        "building": "yes",
+        "shop": "car",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.2395887,
+          -18.9310214
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1563659923",
+      "properties": {
+        "@id": "way/1563659923",
+        "building": "yes",
+        "shop": "car",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.2390528,
+          -18.9312281
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1588295908",
+      "properties": {
+        "@id": "way/1588295908",
+        "brand": "Mitsubishi",
+        "brand:wikidata": "Q36033",
+        "building": "yes",
+        "name": "Mitsubishi",
+        "shop": "car",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.2613408,
+          -18.9246992
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4012858210",
+      "properties": {
+        "@id": "node/4012858210",
+        "brand": "Volkswagen Commercial Vehicles",
+        "brand:wikidata": "Q699709",
+        "name": "Volkswagen Commercial Vehicles",
+        "shop": "car"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.2596714,
+          -18.9258063
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4012858211",
+      "properties": {
+        "@id": "node/4012858211",
+        "brand": "Citroën",
+        "brand:wikidata": "Q6746",
+        "name": "Citroën",
+        "shop": "car"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.2598653,
+          -18.9258651
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4012858212",
+      "properties": {
+        "@id": "node/4012858212",
+        "brand": "Jeep",
+        "brand:wikidata": "Q30113",
+        "name": "Jeep",
+        "shop": "car"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.2606379,
+          -18.9254401
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4012858213",
+      "properties": {
+        "@id": "node/4012858213",
+        "name": "Off Road e Náutica",
+        "shop": "car"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.2609765,
+          -18.9251175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4012858261",
+      "properties": {
+        "@id": "node/4012858261",
+        "name": "Alan Veículos",
+        "shop": "car"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.2414176,
+          -18.9194504
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4540012990",
+      "properties": {
+        "@id": "node/4540012990",
+        "addr:housenumber": "3230",
+        "addr:street": "Avenida João Pinheiro",
+        "name": "Supervisão Uberlândia MG",
+        "name:pt": "Supervisão Uberlândia MG",
+        "opening_hours": "Su-Fr 09:00-06:00; Sa 09:00-12:00",
+        "shop": "car"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.2631096,
+          -18.8962252
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4547174289",
+      "properties": {
+        "@id": "node/4547174289",
+        "addr:housenumber": "km 612",
+        "addr:street": "BR-365",
+        "check_date": "2026-11-02",
+        "name": "Leilao Brasil",
+        "name:pt": "Leilao Brasil",
+        "shop": "car"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.1846187,
+          -18.9234553
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6245836263",
+      "properties": {
+        "@id": "node/6245836263",
+        "brand": "Nissan",
+        "brand:wikidata": "Q20165",
+        "name": "Nissan",
+        "shop": "car"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.2508561,
+          -18.927557
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13806990819",
+      "properties": {
+        "@id": "node/13806990819",
+        "brand": "GWM",
+        "brand:wikidata": "Q1117001",
+        "name": "GWM",
+        "official_name": "Great Wall Motor",
+        "shop": "car"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.2603796,
+          -18.9262479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14086679053",
+      "properties": {
+        "@id": "node/14086679053",
+        "brand": "Land Rover",
+        "brand:wikidata": "Q26777551",
+        "name": "Land Rover",
+        "shop": "car"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.2766139,
+          -18.9514813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14443101294",
+      "properties": {
+        "@id": "node/14443101294",
+        "brand": "Ram",
+        "brand:wikidata": "Q165708",
+        "name": "Ram",
+        "shop": "car"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.2603792,
+          -18.9256241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14443101295",
+      "properties": {
+        "@id": "node/14443101295",
+        "brand": "Peugeot",
+        "brand:wikidata": "Q6742",
+        "name": "Peugeot",
+        "shop": "car"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.2601224,
+          -18.9257344
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14473550936",
+      "properties": {
+        "@id": "node/14473550936",
+        "name": "DR Veículos",
+        "second_hand": "only",
+        "shop": "car"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.192643,
+          -18.9111474
+        ]
+      }
+    }
+  ]
+}

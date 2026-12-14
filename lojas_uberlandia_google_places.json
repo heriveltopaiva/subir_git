@@ -1,0 +1,4850 @@
+[
+  {
+    "nome": "3M PRIME Veículos",
+    "endereco": "Avenida João Pinheiro, 1400A",
+    "bairro": "Centro",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 99650-1621"
+    ],
+    "site": null
+  },
+  {
+    "nome": "3𝑴 𝑷𝒓𝒊𝒎𝒆",
+    "endereco": "Avenida João Pinheiro, 1400",
+    "bairro": "Centro",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 98831-2481"
+    ],
+    "site": null
+  },
+  {
+    "nome": "A W Comércio de Veículos",
+    "endereco": "Rua Paraíba, 2530",
+    "bairro": "Umuarama",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3212-4344"
+    ],
+    "site": null
+  },
+  {
+    "nome": "A1 MOTORS",
+    "endereco": "Rua Montreal, 317",
+    "bairro": "Tibery",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 22,
+    "horariosDeFuncionamento": "Seg: 09:00 – 18:00 | Ter: 09:00 – 18:00 | Qua: 09:00 – 18:00 | Qui: 09:00 – 18:00 | Sex: 09:00 – 18:00 | Sáb: 09:00 – 13:00",
+    "telefones": [
+      "(34) 99967-2650"
+    ],
+    "site": null
+  },
+  {
+    "nome": "ABC Multimarcas",
+    "endereco": "Rua Doutor Manoel Tomás Teixeira de Souza, 513",
+    "bairro": "Tocantins",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.7,
+    "totalAvaliacoes": 65,
+    "horariosDeFuncionamento": "Seg: 08:00 – 19:00 | Ter: 08:00 – 19:00 | Qua: 08:00 – 19:00 | Qui: 08:00 – 19:00 | Sex: 08:00 – 19:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 3226-3500"
+    ],
+    "site": "http://www.abcmultimarcasudi.com.br/"
+  },
+  {
+    "nome": "Abcar Veículos",
+    "endereco": "Avenida Brasil, 2332",
+    "bairro": "Centro",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 3226-0542"
+    ],
+    "site": null
+  },
+  {
+    "nome": "AC Motors",
+    "endereco": "Rua Benjamin Constant, 1117",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.7,
+    "totalAvaliacoes": 6,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:30",
+    "telefones": [
+      "(34) 99669-5060"
+    ],
+    "site": "http://www.acmotorsudi.com.br/"
+  },
+  {
+    "nome": "Acar Veiculos Udi",
+    "endereco": "Avenida Seme Simão, 1730",
+    "bairro": "Granada",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 20,
+    "horariosDeFuncionamento": "Seg: 09:30 – 17:30 | Ter: 09:30 – 17:30 | Qua: 09:30 – 17:30 | Qui: 09:30 – 17:00 | Sex: 09:30 – 17:30 | Sáb: 09:30 – 12:30",
+    "telefones": [
+      "(34) 99708-4620"
+    ],
+    "site": "https://acarudiveiculos.com.br/"
+  },
+  {
+    "nome": "Adventure Car",
+    "endereco": "Avenida João Pinheiro, 2119",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.4,
+    "totalAvaliacoes": 7,
+    "horariosDeFuncionamento": "Seg: 09:00 – 17:00 | Ter: 09:00 – 17:00 | Qua: 09:00 – 17:00 | Qui: 09:00 – 17:00 | Sex: 09:00 – 17:00 | Sáb: 09:00 – 12:00",
+    "telefones": [
+      "(34) 99184-1613"
+    ],
+    "site": "https://adventurecar130580492.wordpress.com/"
+  },
+  {
+    "nome": "AFP Caminhões",
+    "endereco": "Rua Amâncio Jorge Monteiro, 2260",
+    "bairro": "Segismundo Pereira",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 7,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 99971-2423"
+    ],
+    "site": "http://www.afpcaminhoes.com.br/"
+  },
+  {
+    "nome": "Aguirre Motors - Carros em Uberlândia",
+    "endereco": "Avenida João Pinheiro, 2864",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 153,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 99134-6970"
+    ],
+    "site": "https://www.instagram.com/aguirremotorsudi"
+  },
+  {
+    "nome": "ALEMAO motors",
+    "endereco": "Avenida Sílvio Rugani, 990",
+    "bairro": "Tubalina",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 99782-2543"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Alfa Motos",
+    "endereco": "Avenida João Pinheiro, 2246",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.7,
+    "totalAvaliacoes": 151,
+    "horariosDeFuncionamento": "Seg: 08:30 – 18:00 | Ter: 08:30 – 18:00 | Qua: 08:30 – 18:00 | Qui: 08:30 – 18:00 | Sex: 08:30 – 18:00 | Sáb: 08:30 – 12:30",
+    "telefones": [
+      "(34) 99105-1158"
+    ],
+    "site": "http://www.alfamotosudi.com.br/"
+  },
+  {
+    "nome": "Alliance Multimarcas",
+    "endereco": "Avenida Seme Simão, 2230",
+    "bairro": "Jardim Botânico",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 10,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 99723-0466"
+    ],
+    "site": "http://www.alliancemultimarcasudi.com.br/"
+  },
+  {
+    "nome": "Andrezza Consultora de Vendas",
+    "endereco": "Avenida João Naves de Ávila, 3601",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 4,
+    "horariosDeFuncionamento": "Seg: 08:30 – 18:30 | Ter: 08:30 – 18:00 | Qua: 08:30 – 18:00 | Qui: 08:30 – 18:00 | Sex: 08:30 – 18:00 | Sáb: 08:30 – 12:00",
+    "telefones": [
+      "(34) 99100-0413"
+    ],
+    "site": "https://www.google.com/search?q=geely+uberlandia&oq=&gs_lcrp=EgZjaHJvbWUqBggAEEUYOzIGCAAQRRg7MhUIARAuGCcYrwEYxwEYgAQYigUYjgUyFQgCEC4YFBjHARiHAhixAxjRAxiABDIMCAMQIxgnGIAEGIoFMgYIBBBFGDwyBggFEEUYPDIGCAYQRRg8MgYIBxBFGDzSAQgyNTM3ajBqN6gCALACAA&sourceid=chrome&ie=UTF-8"
+  },
+  {
+    "nome": "Anri Motors",
+    "endereco": "Avenida João Pinheiro, 1828",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.5,
+    "totalAvaliacoes": 179,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3231-2828"
+    ],
+    "site": "http://www.anrimotors.com.br"
+  },
+  {
+    "nome": "AR Comércio de Veículos",
+    "endereco": "Avenida João Pinheiro, 2112",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 3,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 99106-4243"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Araújo Motors",
+    "endereco": "Praça São Francisco de Paula, 200",
+    "bairro": "Tubalina",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 3,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 99683-7226"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Arena Motors",
+    "endereco": "Avenida João Pinheiro, 1400",
+    "bairro": "Centro",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": "Seg: 08:30 – 18:00 | Ter: 08:30 – 18:00 | Qua: 08:30 – 18:00 | Qui: 08:30 – 18:00 | Sex: 08:30 – 18:00 | Sáb: 08:30 – 12:00",
+    "telefones": [
+      "(34) 99680-4812"
+    ],
+    "site": "http://www.arenamotors.udi.br/"
+  },
+  {
+    "nome": "ARMAC SEMINOVOS UBERLÂNDIA",
+    "endereco": "Avenida Professora Minervina Candida Oliveira, 201",
+    "bairro": "Bom Jesus",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 17:00",
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Arnon Veículos",
+    "endereco": "Avenida João Pinheiro, 2266",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 1,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "ASSOCIACAO DE CAMINHÕES",
+    "endereco": "Avenida Monsenhor Eduardo, 216",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 3.7,
+    "totalAvaliacoes": 20,
+    "horariosDeFuncionamento": "Seg: 08:30 – 17:30 | Ter: 08:30 – 17:30 | Qua: 08:30 – 17:30 | Qui: 08:30 – 17:30 | Sex: 08:30 – 17:30",
+    "telefones": [
+      "(34) 99260-6125"
+    ],
+    "site": null
+  },
+  {
+    "nome": "AthaCar Centro Automotivo",
+    "endereco": "Avenida Indaiá, 485",
+    "bairro": "Planalto",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.8,
+    "totalAvaliacoes": 83,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00",
+    "telefones": [
+      "(34) 3219-2628"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Attra Veículos",
+    "endereco": "Avenida Rondon Pacheco, 1670",
+    "bairro": "Vigilato Pereira",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 99,
+    "horariosDeFuncionamento": "Seg: 08:30 – 18:00 | Ter: 08:30 – 18:00 | Qua: 08:30 – 18:00 | Qui: 08:30 – 18:00 | Sex: 08:30 – 18:00 | Sáb: 09:00 – 12:30",
+    "telefones": [
+      "(34) 3014-3232"
+    ],
+    "site": "https://attraveiculos.com.br/"
+  },
+  {
+    "nome": "Aucar Veículos | Garagem em Uberlândia | Vendas | Compra | Troca | Novos e Semi Novos",
+    "endereco": "Avenida Segismundo Pereira, 1226",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 75,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3224-1777"
+    ],
+    "site": "https://www.aucar.com.br/"
+  },
+  {
+    "nome": "Audi Center Uberlândia",
+    "endereco": "Avenida Afonso Pena, 2601",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.7,
+    "totalAvaliacoes": 42,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3016-8300"
+    ],
+    "site": "http://audicenteruberlandia.com.br/"
+  },
+  {
+    "nome": "Auto Motors - Concessionária de Veículos",
+    "endereco": "Avenida Brasil, 2900",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 863,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 98851-9572"
+    ],
+    "site": "http://instagram.com/automotorsudi2"
+  },
+  {
+    "nome": "Auto Motors - Concessionária Multimarcas",
+    "endereco": "Avenida João Pinheiro, 3488",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 990,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:30 | Ter: 08:00 – 18:30 | Qua: 08:00 – 18:30 | Qui: 08:00 – 18:30 | Sex: 08:00 – 18:30 | Sáb: 08:00 – 18:00",
+    "telefones": [
+      "(34) 99128-7833"
+    ],
+    "site": "https://www.instagram.com/automotorsudi/"
+  },
+  {
+    "nome": "Auto Nunes Veículos",
+    "endereco": "Avenida João Pinheiro, 2794",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 190,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 99917-6161"
+    ],
+    "site": "https://www.instagram.com/autonunesveiculos/"
+  },
+  {
+    "nome": "AUTO REPASSE VEICULOS",
+    "endereco": "Avenida José Fonseca e Sílva, 650",
+    "bairro": "Jardim Patricia",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.4,
+    "totalAvaliacoes": 5,
+    "horariosDeFuncionamento": "Seg: 08:30 – 17:30 | Ter: 08:30 – 17:30 | Qua: 08:30 – 17:30 | Qui: 08:30 – 17:30 | Sex: 08:30 – 17:30 | Sáb: 08:30 – 12:00",
+    "telefones": [
+      "(34) 99167-4909"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Auto Rover",
+    "endereco": "Avenida Floriano Peixoto, 1245",
+    "bairro": "Centro",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 3265-9865"
+    ],
+    "site": null
+  },
+  {
+    "nome": "AUTO VOLKS PAULISTA",
+    "endereco": "Rua Natal, 813",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Autus Chevrolet - Balcão de Peças",
+    "endereco": "Rua José Rezende dos Santos, 530",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 3,
+    "totalAvaliacoes": 4,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3230-8000"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Avant Motors",
+    "endereco": "Avenida Brasil, 2794",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.7,
+    "totalAvaliacoes": 25,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 99279-0555"
+    ],
+    "site": "http://www.avantmotorsudi.com.br/"
+  },
+  {
+    "nome": "B & M VEICULOS",
+    "endereco": "Avenida Jerônimo José Alves, 1977",
+    "bairro": "Morumbi",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Bacana Veículos",
+    "endereco": "Rua Arlindo Massaro, 155",
+    "bairro": "Umuarama",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 1,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3232-8763"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Bad Boy Veiculos",
+    "endereco": "Taiaman, Uberlândia",
+    "bairro": "Taiaman",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 1,
+    "horariosDeFuncionamento": "Seg: 08:30 – 18:30 | Ter: 08:30 – 18:30 | Qua: 08:30 – 18:30 | Qui: 08:30 – 18:30 | Sex: 08:30 – 18:30 | Sáb: 08:30 – 18:30",
+    "telefones": [
+      "(34) 99185-0333"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Bamaq Máquinas - Filial Uberlândia",
+    "endereco": "Rua Bernardo Sayão, 225",
+    "bairro": "Custódio Pereira",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.6,
+    "totalAvaliacoes": 85,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00",
+    "telefones": [
+      "(34) 3301-7500"
+    ],
+    "site": "http://www.bamaqmaquinas.com.br/"
+  },
+  {
+    "nome": "BCLV Comércio de Veículos",
+    "endereco": "Avenida Francisco Galassi, 990",
+    "bairro": "Morada da Colina",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 3234-0104"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Becar Motors - Garagem - concessionária de semi-novos em Uberlândia",
+    "endereco": "Avenida Brasil, 2760",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.3,
+    "totalAvaliacoes": 84,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 99165-3152"
+    ],
+    "site": null
+  },
+  {
+    "nome": "BERTHO MOTORS",
+    "endereco": "Avenida Sílvio Rugani, 695",
+    "bairro": "Tubalina",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 1,
+    "totalAvaliacoes": 1,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Betel Veículos",
+    "endereco": "Rua Paraíba, 2418",
+    "bairro": "Nossa Senhora das Graças",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 3232-0033"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Bigode Automóveis",
+    "endereco": "Avenida João Pinheiro, 2205",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 2,
+    "horariosDeFuncionamento": "Seg: 07:00 – 19:00 | Ter: 07:00 – 19:00 | Qua: 07:00 – 19:00 | Qui: 07:00 – 19:00 | Sex: 07:00 – 19:00 | Sáb: 07:00 – 14:00",
+    "telefones": [
+      "(34) 3211-4989"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Bola Veículos",
+    "endereco": "Avenida dos Eucaliptos, 444",
+    "bairro": "Jardim Patricia",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 2.3,
+    "totalAvaliacoes": 3,
+    "horariosDeFuncionamento": "Seg: 08:30 – 18:00 | Ter: 08:30 – 18:00 | Qua: 08:30 – 18:00 | Qui: 08:30 – 18:00 | Sex: 08:30 – 18:00 | Sáb: 08:30 – 12:00",
+    "telefones": [
+      "(34) 99931-9601"
+    ],
+    "site": "http://www.bolaveiculosudi.com.br/"
+  },
+  {
+    "nome": "Bom Car Veículos",
+    "endereco": "Avenida João Pinheiro, 1209",
+    "bairro": "Centro",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Bouwman Tecnologia Agropecuária",
+    "endereco": "Avenida Professora Minervina Cândida de Oliveira, 4816",
+    "bairro": "Umuarama",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 5,
+    "horariosDeFuncionamento": "Seg: 07:30 – 17:00 | Ter: 07:30 – 17:00 | Qua: 07:30 – 17:00 | Qui: 07:30 – 17:00 | Sex: 07:30 – 17:00 | Sáb: 07:30 – 11:30",
+    "telefones": [
+      "(42) 3234-1108"
+    ],
+    "site": "https://www.bouwman.com.br/"
+  },
+  {
+    "nome": "Brasil Motors",
+    "endereco": "Avenida Brasil, 1355",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.6,
+    "totalAvaliacoes": 21,
+    "horariosDeFuncionamento": "Seg: 08:30 – 18:00 | Ter: 08:30 – 18:00 | Qua: 08:30 – 18:00 | Qui: 08:30 – 18:00 | Sex: 08:30 – 18:00 | Sáb: 08:30 – 12:30",
+    "telefones": [
+      "(34) 99655-8113"
+    ],
+    "site": "http://www.brasilmotorsudi.com.br/"
+  },
+  {
+    "nome": "Bremse Motors",
+    "endereco": "Avenida dos Vinhedos, 70",
+    "bairro": "Cidade Jardim",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 5,
+    "horariosDeFuncionamento": "Seg: 09:00 – 18:00 | Ter: 09:00 – 18:00 | Qua: 09:00 – 18:00 | Qui: 09:00 – 18:00 | Sex: 09:00 – 18:00",
+    "telefones": [
+      "(34) 98433-0967"
+    ],
+    "site": "https://www.bremsemotors.com.br/"
+  },
+  {
+    "nome": "ByCar Regional Triângulo Mineiro",
+    "endereco": "Avenida Doutor Munir Tannús Abdalla, 201",
+    "bairro": "Shopping Park",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": "Seg: Atendimento 24 horas | Ter: Atendimento 24 horas | Qua: Atendimento 24 horas | Qui: Atendimento 24 horas | Sex: Atendimento 24 horas | Sáb: Atendimento 24 horas",
+    "telefones": [
+      "(34) 99826-2009"
+    ],
+    "site": null
+  },
+  {
+    "nome": "BYD Vitória Motors Uberlândia - Carros",
+    "endereco": "Avenida João Naves de Ávila, 4199",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 3.8,
+    "totalAvaliacoes": 356,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 3088-1800"
+    ],
+    "site": "https://vitoriamotorsbyd.com.br/"
+  },
+  {
+    "nome": "Cafu Automóveis",
+    "endereco": "Avenida Suíça, 780",
+    "bairro": "Tibery",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 3,
+    "totalAvaliacoes": 1,
+    "horariosDeFuncionamento": "Seg: 08:00 – 17:30 | Ter: 08:00 – 17:30 | Qua: 08:00 – 17:30 | Qui: 08:00 – 17:30 | Sex: 08:00 – 17:30 | Sáb: 09:00 – 12:00",
+    "telefones": [
+      "(34) 3227-8965"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Caixeta Veículos",
+    "endereco": "Avenida Alípio Abrão, 465",
+    "bairro": "Granada",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4,
+    "totalAvaliacoes": 5,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 99123-6992"
+    ],
+    "site": "https://caixetaveiculos.com.br/"
+  },
+  {
+    "nome": "CAOA Changan | A21 - Uberlandia",
+    "endereco": "udifhkndgklsas, Uberlândia",
+    "bairro": "udifhkndgklsas",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Carbel Omoda Jaecoo",
+    "endereco": "Avenida João Naves de Ávila, 5881",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.7,
+    "totalAvaliacoes": 68,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 09:00 – 14:00",
+    "telefones": [
+      "(34) 4000-2637"
+    ],
+    "site": "https://carbelomodajaecoo.com.br/"
+  },
+  {
+    "nome": "Carbig.com",
+    "endereco": "Avenida João Naves de Ávila, 5881",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.1,
+    "totalAvaliacoes": 123,
+    "horariosDeFuncionamento": "Seg: 09:00 – 18:00 | Ter: 09:00 – 18:00 | Qua: 09:00 – 18:00 | Qui: 09:00 – 18:00 | Sex: 09:00 – 18:00 | Sáb: 09:00 – 14:00",
+    "telefones": [
+      "(34) 2512-7400"
+    ],
+    "site": "https://carbig.com/"
+  },
+  {
+    "nome": "Cardoso Moto",
+    "endereco": "Avenida Imbaúba, 1676",
+    "bairro": "Planalto",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 1,
+    "horariosDeFuncionamento": "Seg: 09:00 – 20:00 | Ter: 09:00 – 20:00 | Qua: 09:00 – 20:00 | Qui: 09:00 – 20:00 | Sex: 09:00 – 20:00 | Sáb: 09:00 – 13:00",
+    "telefones": [
+      "(34) 3257-3705"
+    ],
+    "site": "https://cardosomoto.com.br/"
+  },
+  {
+    "nome": "Cardoso Moto",
+    "endereco": "Avenida João Pessoa, 321",
+    "bairro": "Martins",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.1,
+    "totalAvaliacoes": 655,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3233-4400"
+    ],
+    "site": "http://cardosomoto.com.br/"
+  },
+  {
+    "nome": "Carflix Uberlândia",
+    "endereco": "Avenida Rondon Pacheco, 1444",
+    "bairro": "Morada da Colina",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 14,
+    "horariosDeFuncionamento": "Seg: 09:00 – 18:00 | Ter: 09:00 – 18:00 | Qua: 09:00 – 18:00 | Qui: 09:00 – 18:00 | Sex: 09:00 – 18:00 | Sáb: 09:00 – 13:00",
+    "telefones": [],
+    "site": "https://carflix.com.br/franquia/uberlandia"
+  },
+  {
+    "nome": "CarPass",
+    "endereco": "Avenida João Mendes, 371",
+    "bairro": "Pampulha",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 44,
+    "horariosDeFuncionamento": "Seg: 09:00 – 18:00 | Ter: 09:00 – 18:00 | Qua: 09:00 – 18:00 | Qui: 09:00 – 18:00 | Sex: 09:00 – 18:00",
+    "telefones": [
+      "(34) 99339-0887"
+    ],
+    "site": "https://www.carpassveiculos.com.br/"
+  },
+  {
+    "nome": "CARRERA MOTORS",
+    "endereco": "Avenida João Pinheiro, 1451",
+    "bairro": "Centro",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Carrijo Veículos",
+    "endereco": "Avenida João Pinheiro, 1797",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.5,
+    "totalAvaliacoes": 88,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 98851-1592"
+    ],
+    "site": "http://www.carrijoveiculos.com.br/"
+  },
+  {
+    "nome": "Carros E Motos",
+    "endereco": "Rua Oscar Gomes de Moreira Júnior",
+    "bairro": "Tubalina",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.4,
+    "totalAvaliacoes": 8,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 98886-2050"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Casa Odair Dias",
+    "endereco": "Rua Dos Aracas, 590",
+    "bairro": "Residencial Integração",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": "Seg: 07:30 – 17:30 | Ter: 07:30 – 17:30 | Qua: 07:30 – 17:30 | Qui: 07:30 – 17:30 | Sex: 07:30 – 17:30 | Sáb: 07:30 – 17:30",
+    "telefones": [
+      "(34) 99782-2729"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Catalina Veículos",
+    "endereco": "Avenida Juscelino Kubitscheck, 2415",
+    "bairro": "Dona Zulmira",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 3238-9999"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Cebas Limit Car",
+    "endereco": "Avenida Rondon Pacheco, 4600",
+    "bairro": "Tibery",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 3,
+    "horariosDeFuncionamento": "Seg: 08:30 – 18:00 | Ter: 08:30 – 18:00 | Qua: 08:30 – 18:00 | Qui: 08:30 – 18:00 | Sex: 08:30 – 18:00 | Sáb: 08:30 – 12:00",
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "CEMITÉRIO DOS CARROS",
+    "endereco": "Rua dos Papagaios",
+    "bairro": "Morumbi",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "CFLY AUTO PARK",
+    "endereco": "Avenida Aniceto Maccheroni",
+    "bairro": "Aclimação",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 1,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Cherman Automóveis",
+    "endereco": "Jardim Canaã, Uberlândia",
+    "bairro": "Jardim Canaã",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4,
+    "totalAvaliacoes": 7,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Chevrolet Autus Afonso Pena",
+    "endereco": "Avenida Afonso Pena, 3980",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.2,
+    "totalAvaliacoes": 1485,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3230-8000"
+    ],
+    "site": "https://www.autus.com.br/?cid=meu_negocio-ddp-198182"
+  },
+  {
+    "nome": "CICOVEL VEÍCULOS",
+    "endereco": "Avenida Maria Silva Garcia, 287",
+    "bairro": "Granja Marileusa",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 23,
+    "horariosDeFuncionamento": "Seg: 08:00 – 17:30 | Ter: 08:00 – 17:30 | Qua: 08:00 – 17:30 | Qui: 08:00 – 17:30 | Sex: 08:00 – 17:30 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 99882-5997"
+    ],
+    "site": "http://www.cicovelveiculos.com.br/"
+  },
+  {
+    "nome": "Classic AUTOMOVEIS",
+    "endereco": "Jardim Patricia, Uberlândia",
+    "bairro": "Jardim Patricia",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Classicar Automóveis",
+    "endereco": "Avenida Brasil, 3655",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 60,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3045-5356"
+    ],
+    "site": "https://classicarautomoveis.com.br/"
+  },
+  {
+    "nome": "Clayton Car",
+    "endereco": "Avenida Continental, 394",
+    "bairro": "Laranjeiras",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Concept Motos",
+    "endereco": "Avenida João Pinheiro, 2132",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 46,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 99990-1919"
+    ],
+    "site": "https://www.conceptveiculos.udi.br/"
+  },
+  {
+    "nome": "Concessionária Fiat Curinga",
+    "endereco": "Avenida Rondon Pacheco, 4660",
+    "bairro": "Tibery",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.1,
+    "totalAvaliacoes": 1546,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3239-1800"
+    ],
+    "site": "http://www.curinga.com.br/"
+  },
+  {
+    "nome": "Concessionária Renault em Uberlândia: Venda, Carros, Novos, Seminovos, Consórcio, Peças MG",
+    "endereco": "Avenida João Naves de Ávila, 3330",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.6,
+    "totalAvaliacoes": 1093,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 2102-5000"
+    ],
+    "site": "https://www.urcarenault.com.br/"
+  },
+  {
+    "nome": "Confiautos Multimarcas",
+    "endereco": "Avenida João Pinheiro, 2030",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 18,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 99888-2031"
+    ],
+    "site": "http://www.confiautos.com.br/"
+  },
+  {
+    "nome": "Consorcio Nacional Chevrolet",
+    "endereco": "Avenida Afonso Pena, 3980",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 2.5,
+    "totalAvaliacoes": 4,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(19) 99658-1001"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Consórcio Nacional Volkswagen",
+    "endereco": "Avenida Floriano Peixoto, 615",
+    "bairro": "Centro",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 3,
+    "totalAvaliacoes": 2,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3214-8174"
+    ],
+    "site": null
+  },
+  {
+    "nome": "coordenador UDI",
+    "endereco": "Avenida Fernando Vilela",
+    "bairro": "Osvaldo Rezende",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 98418-9452"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Credcar veículos",
+    "endereco": "Avenida Professora Minervina Candida Oliveira, 4678",
+    "bairro": "Umuarama",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 2,
+    "totalAvaliacoes": 2,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 3211-4105"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Crosara Veículos",
+    "endereco": "Rua Estrela Dalva, 591",
+    "bairro": "Jardim Brasília",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 67,
+    "horariosDeFuncionamento": "Seg: 09:30 – 18:00 | Ter: 09:30 – 18:00 | Qua: 09:30 – 18:00 | Qui: 09:30 – 18:00 | Sex: 09:30 – 18:00 | Sáb: 09:30 – 12:00",
+    "telefones": [
+      "(34) 3219-0181"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Curinga Caminhões - IVECO",
+    "endereco": "BR-050, 6835",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.4,
+    "totalAvaliacoes": 255,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3256-7100"
+    ],
+    "site": "https://www.curingaiveco.com.br/"
+  },
+  {
+    "nome": "Curinga Seminovos",
+    "endereco": "Rua Niterói, 1663-1687",
+    "bairro": "Tibery",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4,
+    "totalAvaliacoes": 93,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 3239-1841"
+    ],
+    "site": "https://www.curinga.com.br/seminovos"
+  },
+  {
+    "nome": "Cyclone motors",
+    "endereco": "Avenida José Fonseca e Sílva, n240",
+    "bairro": "Luizote de Freitas",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.2,
+    "totalAvaliacoes": 11,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:30 – 13:00",
+    "telefones": [
+      "(34) 99910-5519"
+    ],
+    "site": null
+  },
+  {
+    "nome": "D Cannal Veículos",
+    "endereco": "Brasil, Uberlândia",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 3211-2222"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Dakar Motors",
+    "endereco": "Avenida João Pinheiro, 3520",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4,
+    "totalAvaliacoes": 75,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3213-9575"
+    ],
+    "site": "http://www.dakarmotors.com.br/"
+  },
+  {
+    "nome": "Dina Car Veículos",
+    "endereco": "Rua do Mecânico, 494",
+    "bairro": "Planalto",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.3,
+    "totalAvaliacoes": 4,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Dinato Motors Planalto",
+    "endereco": "Avenida Imbaúba, 1676",
+    "bairro": "Planalto",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": "Seg: 09:00 – 18:30 | Ter: 09:00 – 18:30 | Qua: 09:00 – 18:30 | Qui: 09:00 – 18:30 | Sex: 09:00 – 18:30 | Sáb: 09:00 – 13:00",
+    "telefones": [],
+    "site": "https://www.instagram.com/dinatomotors"
+  },
+  {
+    "nome": "Dione baterias",
+    "endereco": "Rua Paraiso, n°95",
+    "bairro": "Loteamento integração",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 3.5,
+    "totalAvaliacoes": 4,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Disvel Distribuidora Veiculos",
+    "endereco": "Avenida Marcos Borges de Miranda, 522",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 3,
+    "totalAvaliacoes": 2,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Dito Veiculos",
+    "endereco": "Avenida Segismundo Pereira, 2595",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 1,
+    "totalAvaliacoes": 1,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "3210-8841"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Domina Veículos - Concessionária Multimarcas",
+    "endereco": "Avenida Brasil, 3367",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 154,
+    "horariosDeFuncionamento": "Seg: 08:30 – 18:00 | Ter: 08:30 – 18:00 | Qua: 08:30 – 18:00 | Qui: 08:30 – 18:00 | Sex: 08:30 – 18:00 | Sáb: 09:00 – 12:00",
+    "telefones": [
+      "(34) 3224-8444"
+    ],
+    "site": "https://www.dominaveiculos.com.br/"
+  },
+  {
+    "nome": "DR VEICULOS",
+    "endereco": "Avenida Jerônimo José Alves, 2257",
+    "bairro": "Morumbi",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 2,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "DUE Consultoria de Veículos em Uberlândia",
+    "endereco": "Avenida Seme Simão, 1810",
+    "bairro": "Granada",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 475,
+    "horariosDeFuncionamento": "Seg: 08:30 – 18:00 | Ter: 08:30 – 18:00 | Qua: 08:30 – 18:00 | Qui: 08:30 – 18:00 | Sex: 08:30 – 18:00",
+    "telefones": [
+      "(34) 98409-4855"
+    ],
+    "site": "https://www.instagram.com/dueconsultoriaveicular"
+  },
+  {
+    "nome": "Duo Sports",
+    "endereco": "Avenida Nicomedes Alves dos Santos, 1945",
+    "bairro": "Jardim Karaíba",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 1,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 99204-0882"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Embrah Veículos",
+    "endereco": "Rua Joaquim Leal de Camargos, 450",
+    "bairro": "Chácaras Tubalina e Quartel",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 3.3,
+    "totalAvaliacoes": 3,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Endurance Motors",
+    "endereco": "Avenida João Pinheiro, 2388",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 32,
+    "horariosDeFuncionamento": "Seg: 08:30 – 18:00 | Ter: 08:30 – 18:00 | Qua: 08:30 – 18:00 | Qui: 08:30 – 18:00 | Sex: 08:30 – 18:00 | Sáb: 08:30 – 12:00",
+    "telefones": [
+      "(34) 98400-5761"
+    ],
+    "site": "http://www.endurancemotorsudi.com.br/"
+  },
+  {
+    "nome": "EP Veículos",
+    "endereco": "Avenida Floriano Peixoto, 1600",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3214-5366"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Escort Automóveis",
+    "endereco": "Rua Osório José da Cunha",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 1,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3232-6216"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Escritório da T&V",
+    "endereco": "Rua Santos Dumont",
+    "bairro": "Lídice",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 99800-4853"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Espaço Porsche Uberlândia",
+    "endereco": "Avenida Rondon Pacheco, 1320",
+    "bairro": "Altamira",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.6,
+    "totalAvaliacoes": 10,
+    "horariosDeFuncionamento": "Seg: 08:00 – 19:00 | Ter: 08:00 – 19:00 | Qua: 08:00 – 19:00 | Qui: 08:00 – 19:00 | Sex: 08:00 – 19:00 | Sáb: 09:00 – 13:00",
+    "telefones": [
+      "(34) 2028-1111"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Europacar",
+    "endereco": "Avenida dos Eucaliptos, 444",
+    "bairro": "Jardim Patricia",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 1,
+    "totalAvaliacoes": 1,
+    "horariosDeFuncionamento": "Seg: 09:00 – 18:00 | Ter: 09:00 – 18:00 | Qua: 09:00 – 18:00 | Qui: 09:00 – 18:00 | Sex: 09:00 – 18:00 | Sáb: 09:00 – 12:00",
+    "telefones": [
+      "(34) 98420-7089"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Euroville GWM",
+    "endereco": "Avenida João Naves de Ávila, 3280",
+    "bairro": "Saraiva",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.3,
+    "totalAvaliacoes": 68,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 09:00 – 13:00",
+    "telefones": [
+      "(34) 2512-4700"
+    ],
+    "site": "https://www.eurovillegwm.com.br/"
+  },
+  {
+    "nome": "Euroville MG Motor Uberlândia",
+    "endereco": "Avenida João Naves de Ávila, 1331",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 3,
+    "horariosDeFuncionamento": "Seg: 10:00 – 22:00 | Ter: 10:00 – 22:00 | Qua: 10:00 – 22:00 | Qui: 10:00 – 22:00 | Sex: 10:00 – 22:00 | Sáb: 10:00 – 22:00 | Dom: 14:00 – 20:00",
+    "telefones": [
+      "(31) 2116-2428"
+    ],
+    "site": "https://www.eurovillemgmotor.com.br/"
+  },
+  {
+    "nome": "Euroville Royal Enfield Uberlândia",
+    "endereco": "Avenida Rondon Pacheco, 1404",
+    "bairro": "Altamira",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.7,
+    "totalAvaliacoes": 133,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 2150-1000"
+    ],
+    "site": "https://www.eurovilleroyalenfield.com.br/"
+  },
+  {
+    "nome": "Euroville Uberlândia BMW - Mini",
+    "endereco": "Avenida João Naves de Ávila, 3370",
+    "bairro": "Saraiva",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.6,
+    "totalAvaliacoes": 340,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:30 | Ter: 08:00 – 18:30 | Qua: 08:00 – 18:30 | Qui: 08:00 – 18:30 | Sex: 08:00 – 18:30 | Sáb: 09:00 – 18:00",
+    "telefones": [
+      "(34) 3292-4100"
+    ],
+    "site": "http://www.eurovillebmw.com.br/"
+  },
+  {
+    "nome": "Eurípedes Veículos- Concessionária de automóveis",
+    "endereco": "Avenida Brasil, 3838",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 3.7,
+    "totalAvaliacoes": 35,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 99825-4099"
+    ],
+    "site": "https://www.euripedesveiculos.com.br/"
+  },
+  {
+    "nome": "EVOX",
+    "endereco": "Avenida Paulo Gracindo, 15",
+    "bairro": "Morada da Colina",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 6,
+    "horariosDeFuncionamento": "Seg: 10:00 – 22:00 | Ter: 10:00 – 22:00 | Qua: 10:00 – 22:00 | Qui: 10:00 – 22:00 | Sex: 10:00 – 22:00 | Sáb: 10:00 – 22:00 | Dom: 12:00 – 22:00",
+    "telefones": [
+      "(34) 99814-5243"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Exclusive Cars",
+    "endereco": "Avenida Seme Simão, 2230",
+    "bairro": "Granada",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 99897-9507"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Fagundes Multimarcas Vendas de Veículos",
+    "endereco": "Avenida Iraque, 534",
+    "bairro": "Laranjeiras",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.8,
+    "totalAvaliacoes": 15,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 99145-0158"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Family Motors",
+    "endereco": "Avenida João Pinheiro, 4023",
+    "bairro": "Umuarama",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Feira de carros e motos parque do sabiá",
+    "endereco": "Avenida José Roberto Migliorini, 1011",
+    "bairro": "Tibery",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Feirinha de Domingo Parque do Sabiá",
+    "endereco": "Avenida José Roberto Migliorini, 370-1204",
+    "bairro": "Tibery",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.3,
+    "totalAvaliacoes": 18,
+    "horariosDeFuncionamento": "Dom: 06:00 – 13:00",
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "FEIRÃO Saga Primeira Mão Limpa Pátio",
+    "endereco": "Avenida João Naves de Ávila, 4139",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": "Sex: 08:00 – 19:00 | Sáb: 08:00 – 19:00 | Dom: 08:30 – 14:00",
+    "telefones": [
+      "(34) 99778-8550"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Fenix automóveis batidos",
+    "endereco": "Avenida Marcos de Freitas Costa, 1961",
+    "bairro": "Daniel Fonseca",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": "Seg: 08:00 – 17:30 | Ter: 08:00 – 05:30 | Qua: 08:00 – 05:30 | Qui: 08:00 – 05:30 | Sex: 08:00 – 05:30 | Sáb: 08:00 – 12:00",
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Ferrari Veículos",
+    "endereco": "Avenida João Pinheiro, 1475",
+    "bairro": "Centro",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 1,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 99252-1000"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Ferreira Motors | Veículos Zero KM e Seminovos",
+    "endereco": "Avenida Brasil, 2362",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 31,
+    "horariosDeFuncionamento": "Seg: 08:00 – 19:00 | Ter: 08:00 – 19:00 | Qua: 08:00 – 19:00 | Qui: 08:00 – 19:00 | Sex: 08:00 – 19:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 99262-9401"
+    ],
+    "site": "https://ferreiramotorsudi.com.br/"
+  },
+  {
+    "nome": "Fiat dealership Curinga",
+    "endereco": "Rua Rotary Club, 101",
+    "bairro": "Tibery",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 3239-1800"
+    ],
+    "site": null
+  },
+  {
+    "nome": "FL Retomados",
+    "endereco": "BR-365, KM 612",
+    "bairro": "Morumbi",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4,
+    "totalAvaliacoes": 5,
+    "horariosDeFuncionamento": "Seg: 09:00 – 18:00 | Ter: 09:00 – 18:00 | Qua: 09:00 – 18:00 | Qui: 09:00 – 18:00 | Sex: 09:00 – 18:00",
+    "telefones": [
+      "(34) 99919-1509"
+    ],
+    "site": "https://flretomados.org/br/"
+  },
+  {
+    "nome": "Flip Motors",
+    "endereco": "Rua Pio Antônio de Oliveira",
+    "bairro": "Pacaembu",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 99204-9109"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Flip Motors",
+    "endereco": "Avenida Doutor Vicente Salles Guimarães, 2020",
+    "bairro": "Alto Umuarama",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": "Seg: 08:30 – 18:00 | Ter: 08:30 – 18:00 | Qua: 08:30 – 18:00 | Qui: 08:30 – 18:00 | Sex: 08:30 – 18:00 | Sáb: 08:30 – 12:00",
+    "telefones": [
+      "(34) 99204-9109"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Força P Caminhões e Ônibus - Grupo Pelegrini",
+    "endereco": "Rua Doutor Luiz Antônio Waack, 560",
+    "bairro": "Marta Helena",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 10,
+    "horariosDeFuncionamento": "Seg: 08:00 – 17:30 | Ter: 08:00 – 17:30 | Qua: 08:00 – 17:30 | Qui: 08:00 – 17:30 | Sex: 08:00 – 17:30 | Sáb: 08:00 – 11:30",
+    "telefones": [
+      "(34) 3291-8825"
+    ],
+    "site": "https://www.forcap.com.br/"
+  },
+  {
+    "nome": "Foton Diamantina",
+    "endereco": "Avenida José Andraus Gassani, 5655",
+    "bairro": "Distrito Industrial",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.5,
+    "totalAvaliacoes": 13,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 99736-7366"
+    ],
+    "site": "https://www.fotondiamantina.com.br/"
+  },
+  {
+    "nome": "Gabriel Fernandes",
+    "endereco": "Rua Bolívia, 63",
+    "bairro": "Tibery",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 99782-2070"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Gaplan Caminhões Uberlândia",
+    "endereco": "Avenida Aírton Borges da Silva, 1530",
+    "bairro": "Distrito Industrial",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.3,
+    "totalAvaliacoes": 205,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00",
+    "telefones": [
+      "(34) 2512-0202"
+    ],
+    "site": "https://gaplancaminhoes.com.br/"
+  },
+  {
+    "nome": "Garage do Brimo Lj17 e Lj19",
+    "endereco": "Avenida Rondon Pacheco, 2300",
+    "bairro": "Tabajaras",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 5,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 99913-7925"
+    ],
+    "site": "http://www.garagedobrimo.com.br/"
+  },
+  {
+    "nome": "GB LOCADORA",
+    "endereco": "Avenida Seme Simão, 1820",
+    "bairro": "Granada",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 99737-9665"
+    ],
+    "site": "https://www.gblocadoradeveiculos.com.br/"
+  },
+  {
+    "nome": "Geely Urca Uberlândia",
+    "endereco": "Avenida João Naves de Ávila, 3601",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.3,
+    "totalAvaliacoes": 57,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 2512-2100"
+    ],
+    "site": "https://www.geelybrasil.com.br/urcageely"
+  },
+  {
+    "nome": "GF VEÍCULOS",
+    "endereco": "Avenida João Naves de Ávila, 4154",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Giga motors",
+    "endereco": "Avenida Floriano Peixoto, 2975",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 1,
+    "horariosDeFuncionamento": "Seg: 08:30 – 18:00 | Ter: 08:30 – 18:00 | Qua: 08:30 – 18:00 | Qui: 08:30 – 18:00 | Sex: 08:30 – 18:00",
+    "telefones": [
+      "(34) 3222-2525"
+    ],
+    "site": "https://wa.me/5534999798168"
+  },
+  {
+    "nome": "Giiro Equipamentos | Assistência Especializada Thermo King, Carrier, Thermo Star, Frigo King, Rodofrio (Uberlândia)",
+    "endereco": "Rua Odorico Luiz de Oliveira, Nº: 325 Lt. 09 a 11 Qº 41",
+    "bairro": "Distrito Industrial",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.7,
+    "totalAvaliacoes": 70,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "0800 591 8081"
+    ],
+    "site": "http://www.giiro.com.br/"
+  },
+  {
+    "nome": "Gil Veículos",
+    "endereco": "Segismundo Pereira, Uberlândia",
+    "bairro": "Segismundo Pereira",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 1,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Giro Multimarcas",
+    "endereco": "Avenida João Pinheiro, 2199",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.3,
+    "totalAvaliacoes": 3,
+    "horariosDeFuncionamento": "Seg: 08:30 – 18:00 | Ter: 08:30 – 18:00 | Qua: 08:30 – 18:00 | Qui: 08:30 – 18:00 | Sex: 08:30 – 18:00 | Sáb: 08:30 – 12:00",
+    "telefones": [
+      "(34) 3226-1800"
+    ],
+    "site": "https://www.facebook.com/girozerokm/"
+  },
+  {
+    "nome": "GLOBAL REPASSES",
+    "endereco": "Rua Albatroz, 26",
+    "bairro": "Grand Ville",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "GOMES VEICULOS UDI",
+    "endereco": "Avenida José Fonseca e Sílva",
+    "bairro": "Jardim Europa",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 4,
+    "horariosDeFuncionamento": "Seg: 07:00 – 18:00 | Ter: 07:00 – 18:00 | Qua: 07:00 – 18:00 | Qui: 07:00 – 18:00 | Sex: 07:00 – 18:00 | Sáb: 07:00 – 13:00",
+    "telefones": [
+      "(34) 99966-3222"
+    ],
+    "site": null
+  },
+  {
+    "nome": "GP Veículos Uberlândia",
+    "endereco": "Avenida João Naves de Ávila, 4152",
+    "bairro": "Carajás",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 51,
+    "horariosDeFuncionamento": "Seg: 08:30 – 19:00 | Ter: 08:30 – 19:00 | Qua: 08:30 – 19:00 | Qui: 08:30 – 19:00 | Sex: 08:30 – 19:00",
+    "telefones": [
+      "(34) 3222-4832"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Grupo Inova Construção John Deere",
+    "endereco": "Avenida Cesário Crosara, 178",
+    "bairro": "Presidente Roosevelt",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.3,
+    "totalAvaliacoes": 25,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00",
+    "telefones": [
+      "0800 888 1717"
+    ],
+    "site": "http://www.inovamaquinas.com.br/"
+  },
+  {
+    "nome": "GT MOTORS - VEICULOS DE PROCEDENCIA EM UBERLANDIA",
+    "endereco": "Avenida Brasil, 2781",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 177,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 99634-2127"
+    ],
+    "site": "https://www.instagram.com/realveiculos2/"
+  },
+  {
+    "nome": "Guerra Náutica | Uberlândia",
+    "endereco": "Avenida João Naves de Ávila, 5555",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 19,
+    "horariosDeFuncionamento": "Seg: 08:00 – 17:30 | Ter: 08:00 – 17:30 | Qua: 08:00 – 17:30 | Qui: 08:00 – 17:30 | Sex: 08:00 – 17:30 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 99935-5325"
+    ],
+    "site": "http://guerranautica.com.br/"
+  },
+  {
+    "nome": "GVM Multimarcas | Revendedora de Carros Seminovos",
+    "endereco": "Avenida João Pinheiro, 3865",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.6,
+    "totalAvaliacoes": 29,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3210-3210"
+    ],
+    "site": "http://www.gvmmultimarcas.com.br/"
+  },
+  {
+    "nome": "HE veículos",
+    "endereco": "Avenida João Pinheiro, 2017",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Helvio Caminhões-Comercio de caminhões usados em Uberlandia MG",
+    "endereco": "Avenida Professora Minervina Cândida de Oliveira, 5200",
+    "bairro": "Umuarama",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.8,
+    "totalAvaliacoes": 34,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:30 – 12:00",
+    "telefones": [
+      "(34) 99198-6036"
+    ],
+    "site": "https://www.helviocaminhoes.com.br/"
+  },
+  {
+    "nome": "Hg Multimarcas",
+    "endereco": "Avenida João Pinheiro, 3885",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 3226-0000"
+    ],
+    "site": null
+  },
+  {
+    "nome": "HM MULTIMARCAS",
+    "endereco": "Laranjeiras, Uberlândia",
+    "bairro": "Laranjeiras",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 1,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Holanda veículos",
+    "endereco": "Avenida Paulo Firmino, 1121",
+    "bairro": "Jardim Holanda",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:30 | Ter: 08:00 – 18:30 | Qua: 08:00 – 18:30 | Qui: 08:00 – 18:30 | Sex: 08:00 – 18:30 | Sáb: 08:00 – 14:00",
+    "telefones": [
+      "(34) 98431-5270"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Honda Duas Rodas",
+    "endereco": "Avenida Floriano Peixoto, 3399",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.4,
+    "totalAvaliacoes": 1153,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3230-3500"
+    ],
+    "site": "http://www.duasrodasmotos.com.br/"
+  },
+  {
+    "nome": "Honda Trivel - Uberlândia",
+    "endereco": "Avenida Afonso Pena, 2699",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.5,
+    "totalAvaliacoes": 1083,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3256-7000"
+    ],
+    "site": "http://trivel.com.br/"
+  },
+  {
+    "nome": "Hyundai Urca Uberlândia",
+    "endereco": "Avenida João Naves de Ávila, 4205",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.1,
+    "totalAvaliacoes": 1308,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3291-2900"
+    ],
+    "site": "http://www.urcahyundai.com.br/"
+  },
+  {
+    "nome": "Inacio Motors",
+    "endereco": "Rua Cláudio Bernardes da Silva, 132",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.6,
+    "totalAvaliacoes": 62,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 99790-4069"
+    ],
+    "site": "https://inaciomotors.com.br/?fbclid=PAZXh0bgNhZW0CMTEAAaY_Xvp_4vkhfEoMScJWCKpBpCpjm9ipo3Dm3mAz90qwKberOiI3hCsS45I_aem_Afv-Asj0x5uhpuxrKKtARAv0k6fUa-4xc0GD3oCUxzQfeXwcBVnyO8O6Rbf_AH7M_Lr5LuvJnbcrEJLUO1Md_iKU"
+  },
+  {
+    "nome": "Itamarati Veículos",
+    "endereco": "Avenida João Naves de Ávila, 4022",
+    "bairro": "Carajás",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3211-9078"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Ivan Nunes Veículos",
+    "endereco": "Rua Oscar Gomes de Moreira Júnior, 1140",
+    "bairro": "Tubalina",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.4,
+    "totalAvaliacoes": 34,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 3217-3557"
+    ],
+    "site": null
+  },
+  {
+    "nome": "JACARE VEICULOS",
+    "endereco": "Avenida dos Eucaliptos, 630",
+    "bairro": "Jardim Patricia",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 1,
+    "totalAvaliacoes": 1,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "JC Caminhões & Carretas",
+    "endereco": "Rua Da Lavoura, 2701",
+    "bairro": "Minas Gerais",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 2,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00",
+    "telefones": [
+      "(34) 99202-7890"
+    ],
+    "site": "http://www.jccaminhoesecarretas.com.br/"
+  },
+  {
+    "nome": "JC Veiculos",
+    "endereco": "Avenida Austrália, 1180",
+    "bairro": "Tibery",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.2,
+    "totalAvaliacoes": 38,
+    "horariosDeFuncionamento": "Seg: 08:00 – 17:30 | Ter: 08:00 – 17:30 | Qua: 08:00 – 17:30 | Qui: 08:00 – 17:30 | Sex: 08:00 – 17:30 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 99340-9966"
+    ],
+    "site": "http://jcseminovo.com.br/#!/"
+  },
+  {
+    "nome": "Jetour Euroville Uberlândia",
+    "endereco": "Avenida dos Vinhedos, 90",
+    "bairro": "Morada da Colina",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.8,
+    "totalAvaliacoes": 19,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 09:00 – 13:00",
+    "telefones": [
+      "(34) 3213-4623"
+    ],
+    "site": "https://www.eurovillejetour.com.br/"
+  },
+  {
+    "nome": "Jorjão Veículos",
+    "endereco": "Avenida dos Eucaliptos, 445",
+    "bairro": "Jardim Patricia",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.2,
+    "totalAvaliacoes": 9,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 18:00",
+    "telefones": [
+      "(34) 99161-2800"
+    ],
+    "site": null
+  },
+  {
+    "nome": "JS Automoveis",
+    "endereco": "Rua Rio Grande do Sul, 1323",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.4,
+    "totalAvaliacoes": 10,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3226-7282"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Ka Motors - Carros em Uberlândia",
+    "endereco": "Avenida Seme Simão, 1820",
+    "bairro": "Granada",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 76,
+    "horariosDeFuncionamento": "Seg: 08:30 – 18:00 | Ter: 08:30 – 18:00 | Qua: 08:30 – 18:00 | Qui: 08:30 – 18:00 | Sex: 08:30 – 18:00 | Sáb: 08:30 – 12:00",
+    "telefones": [
+      "(34) 98409-4855"
+    ],
+    "site": "https://www.instagram.com/kamotorsuberlandia/"
+  },
+  {
+    "nome": "Kalunga Motors",
+    "endereco": "Avenida João Pinheiro, 1393",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.8,
+    "totalAvaliacoes": 52,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3236-7214"
+    ],
+    "site": "http://www.kalungamotors.com.br/"
+  },
+  {
+    "nome": "Kanelinha Veiculos",
+    "endereco": "Praça Paris",
+    "bairro": "Mansour",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Kanelinha Veículos",
+    "endereco": "Praça Clarinda de Freitas, 213",
+    "bairro": "Presidente Roosevelt",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.4,
+    "totalAvaliacoes": 36,
+    "horariosDeFuncionamento": "Seg: 08:00 – 17:30 | Ter: 08:00 – 17:30 | Qua: 08:00 – 17:30 | Qui: 08:00 – 17:30 | Sex: 08:00 – 17:30 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3214-2820"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Kdu Peças",
+    "endereco": "Avenida Rebelião Praieira, n532",
+    "bairro": "Nossa Senhora das Graças",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 66,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3218-4800"
+    ],
+    "site": "https://kdupecas.wixsite.com/kdupecas"
+  },
+  {
+    "nome": "Kinder Automóveis",
+    "endereco": "Avenida Itaipú, 1000",
+    "bairro": "Jardim Botânico",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 81,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 09:00 – 13:00",
+    "telefones": [
+      "(34) 99284-1967"
+    ],
+    "site": "http://kinderautomoveis.com.br/"
+  },
+  {
+    "nome": "LAGO AZUL O529",
+    "endereco": "Avenida Benedita Fagundes da Costa, 206",
+    "bairro": "Residencial Lago Azul",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4,
+    "totalAvaliacoes": 2,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Leapmotor - Uberlândia",
+    "endereco": "Avenida João Naves de Ávila, 3333",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.6,
+    "totalAvaliacoes": 40,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3225-9500"
+    ],
+    "site": "https://www.leapmotorsaga.com.br/"
+  },
+  {
+    "nome": "Lelian Automóveis",
+    "endereco": "Avenida Maranhão",
+    "bairro": "Umuarama",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:30",
+    "telefones": [
+      "(34) 3232-4114"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Lelian Caminhões",
+    "endereco": "Rua Maria Quitéria, 895",
+    "bairro": "Umuarama",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.7,
+    "totalAvaliacoes": 52,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00",
+    "telefones": [
+      "(34) 3232-4114"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Liderança",
+    "endereco": "Avenida Getúlio Vargas, 2880",
+    "bairro": "Jaraguá",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": "Seg: 08:00 – 19:00 | Ter: 08:00 – 19:00 | Qua: 08:00 – 19:00 | Qui: 08:00 – 19:00 | Sex: 08:00 – 19:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 3210-2460"
+    ],
+    "site": null
+  },
+  {
+    "nome": "LM Cars Marketplace",
+    "endereco": "Rua Carlito Coelho Dias, 88",
+    "bairro": "Jardim Brasília",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 98428-4911"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Locadora localiza",
+    "endereco": "Uberlândia, MG, 38400-340",
+    "bairro": "Centro",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Localiza Seminovos",
+    "endereco": "Avenida João Naves de Ávila, 4135",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.2,
+    "totalAvaliacoes": 651,
+    "horariosDeFuncionamento": "Seg: 08:00 – 19:00 | Ter: 08:00 – 19:00 | Qua: 08:00 – 19:00 | Qui: 08:00 – 19:00 | Sex: 08:00 – 19:00 | Sáb: 09:00 – 18:00 | Dom: 09:00 – 16:00",
+    "telefones": [
+      "(34) 3228-0600"
+    ],
+    "site": "https://seminovos.localiza.com/?utm_source=meu_negocio&utm_medium=organic&utm_campaign=MG&utm_term=Uberl%C3%A2ndia&utm_content=LJUDI"
+  },
+  {
+    "nome": "Localiza Seminovos",
+    "endereco": "Avenida João Pinheiro, 3492",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.1,
+    "totalAvaliacoes": 21,
+    "horariosDeFuncionamento": "Seg: 08:00 – 19:00 | Ter: 08:00 – 19:00 | Qua: 08:00 – 19:00 | Qui: 08:00 – 19:00 | Sex: 08:00 – 19:00 | Sáb: 09:00 – 18:00 | Dom: 09:00 – 16:00",
+    "telefones": [
+      "(34) 3224-2190"
+    ],
+    "site": "https://seminovos.localiza.com/"
+  },
+  {
+    "nome": "Loop Brasil - Unidade Uberlândia",
+    "endereco": "BR-365",
+    "bairro": "Morumbi",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 3.3,
+    "totalAvaliacoes": 132,
+    "horariosDeFuncionamento": "Seg: 09:00 – 17:00 | Ter: 09:00 – 17:00 | Qua: 09:00 – 17:00 | Qui: 09:00 – 17:00 | Sex: 09:00 – 17:00",
+    "telefones": [],
+    "site": "http://www.loopbrasil.com/"
+  },
+  {
+    "nome": "Loop Leilao",
+    "endereco": "Rodovia Anel Viário, Km 10",
+    "bairro": "Minas Gerais",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 3.8,
+    "totalAvaliacoes": 4,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 3199-0735"
+    ],
+    "site": null
+  },
+  {
+    "nome": "LPU Auto Repasse",
+    "endereco": "Avenida João Pinheiro, 3544",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.3,
+    "totalAvaliacoes": 23,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3253-0715"
+    ],
+    "site": "http://www.lpuautorepassemg.com.br/"
+  },
+  {
+    "nome": "Luan Automoveis",
+    "endereco": "Avenida João Pinheiro, 1318 B",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 1,
+    "totalAvaliacoes": 1,
+    "horariosDeFuncionamento": "Seg: Atendimento 24 horas",
+    "telefones": [
+      "(34) 3214-1188"
+    ],
+    "site": "http://www.luanautomoveis.com.br/mobile/contato"
+  },
+  {
+    "nome": "Luciano Auto Repasse",
+    "endereco": "Rua Doutor Luiz Antônio Waack, 480",
+    "bairro": "Marta Helena",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 20,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00",
+    "telefones": [
+      "(34) 98431-3062"
+    ],
+    "site": "https://lucianoautorepasse.com.br/"
+  },
+  {
+    "nome": "Luiz Automóveis",
+    "endereco": "Avenida Itaipú, 827",
+    "bairro": "Jardim Botânico",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 3,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 09:00 – 13:00",
+    "telefones": [
+      "(34) 99772-2840"
+    ],
+    "site": "https://chakkal6995.wixsite.com/luiz-automoveis"
+  },
+  {
+    "nome": "M MOTORS",
+    "endereco": "Avenida Dom Pedro II, 1287",
+    "bairro": "Custódio Pereira",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "M&E Veículos",
+    "endereco": "Rua Veridiano Teodoro dos Santos, 680",
+    "bairro": "Luizote de Freitas",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 4,
+    "horariosDeFuncionamento": "Seg: 09:00 – 18:00 | Ter: 09:00 – 18:00 | Qua: 09:00 – 18:00 | Qui: 09:00 – 18:00 | Sex: 09:00 – 18:00",
+    "telefones": [
+      "(34) 2589-5954"
+    ],
+    "site": "http://www.meveiculos.udi.br/"
+  },
+  {
+    "nome": "M&M Automóveis",
+    "endereco": "Avenida Seme Simão, 1810",
+    "bairro": "Granada",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 99632-9025"
+    ],
+    "site": null
+  },
+  {
+    "nome": "M&M Multimarcas",
+    "endereco": "Rua Ricardo Siquierolli Tucci, 2691",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.6,
+    "totalAvaliacoes": 80,
+    "horariosDeFuncionamento": "Seg: 08:30 – 18:30 | Ter: 08:30 – 18:30 | Qua: 08:30 – 18:30 | Qui: 08:30 – 18:30 | Sex: 08:30 – 18:30 | Sáb: 09:00 – 12:00",
+    "telefones": [
+      "(34) 99632-9025"
+    ],
+    "site": "https://memmultimarcasudi.com.br/"
+  },
+  {
+    "nome": "Machado Motors - Automóveis em Uberlândia",
+    "endereco": "Avenida João Pinheiro, 3048",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 130,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 3215-8423"
+    ],
+    "site": "http://instagram.com/machadomotorsudi"
+  },
+  {
+    "nome": "Mafra Car Veiculos - Garagem de veículos - Concessionária de veículos em Uberlândia",
+    "endereco": "Avenida Brasil, 2627",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.5,
+    "totalAvaliacoes": 38,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:30 – 12:00",
+    "telefones": [
+      "(34) 3226-7657"
+    ],
+    "site": "http://mafracarveiculos.com.br/"
+  },
+  {
+    "nome": "MAG CARRETAS",
+    "endereco": "Avenida José Andraus Gassani, 635",
+    "bairro": "Minas Gerais",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 2,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 99977-3295"
+    ],
+    "site": "https://www.magcarretas.com/"
+  },
+  {
+    "nome": "Maranatha Automóveis Mais",
+    "endereco": "Avenida João Pinheiro, 3500",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 204,
+    "horariosDeFuncionamento": "Seg: 08:30 – 18:00 | Ter: 08:30 – 18:00 | Qua: 08:30 – 18:00 | Qui: 08:30 – 18:00 | Sex: 08:30 – 18:00 | Sáb: 08:30 – 13:00",
+    "telefones": [
+      "(34) 99648-6098"
+    ],
+    "site": "http://www.maranathaautomoveis.com.br/"
+  },
+  {
+    "nome": "MarceloHenrique",
+    "endereco": "Rua Antilhas, 60",
+    "bairro": "Tibery",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 99125-2727"
+    ],
+    "site": null
+  },
+  {
+    "nome": "MARCIO CAR VEÍCULOS",
+    "endereco": "Avenida Jerusalém, 588",
+    "bairro": "Jardim Canaã",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "MARDEN VEÍCULOS",
+    "endereco": "Avenida Anselmo Alves dos Santos, 3928",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "MARIA EDUARDA - OFFROAD UBERLANDIA",
+    "endereco": "Avenida João Naves de Ávila",
+    "bairro": "Carajás",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 98413-7702"
+    ],
+    "site": "https://www.instagram.com/eduarda.silva.neves?igsh=MWR3ZG10ZG1tdnVqdw==&utm_source=qr"
+  },
+  {
+    "nome": "markinhosvendas",
+    "endereco": "Avenida Ipê, 461",
+    "bairro": "Jaraguá",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 99950-5273"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Martins Automóveis",
+    "endereco": "Rua Engenheiro Azeli, 1375",
+    "bairro": "Osvaldo Rezende",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.5,
+    "totalAvaliacoes": 17,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3231-9612"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Mathias Veículos",
+    "endereco": "Avenida Mato Grosso, 1049",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.7,
+    "totalAvaliacoes": 13,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3232-4040"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Maverick Multimarcas",
+    "endereco": "Rua Rotary Club, 125",
+    "bairro": "Tibery",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.4,
+    "totalAvaliacoes": 7,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 99209-3227"
+    ],
+    "site": null
+  },
+  {
+    "nome": "MCar Motors - Carros em Uberlândia",
+    "endereco": "Avenida Cesário Alvim, 3765",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 118,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 99954-7156"
+    ],
+    "site": "https://www.instagram.com/mcarmotorsuberlandia/"
+  },
+  {
+    "nome": "MEGA FEIRÃO SAGA",
+    "endereco": "Avenida Rondon Pacheco",
+    "bairro": "Lídice",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": "Sex: 08:00 – 19:00 | Sáb: 08:00 – 19:00 | Dom: 09:00 – 13:00",
+    "telefones": [
+      "(34) 99778-8550"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Megatec Uberlândia - Randon",
+    "endereco": "Avenida José Andraus Gassani, 5005",
+    "bairro": "Distrito Industrial",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.5,
+    "totalAvaliacoes": 202,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00",
+    "telefones": [
+      "(34) 3221-0200"
+    ],
+    "site": "http://www.megatec.com.br/"
+  },
+  {
+    "nome": "Meta Veículos - Uberlândia",
+    "endereco": "Avenida João Pinheiro, 1453",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 9,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 98872-2217"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Meu Veículo",
+    "endereco": "Avenida Anselmo Alves dos Santos, 1488",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.2,
+    "totalAvaliacoes": 13,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3083-8315"
+    ],
+    "site": "http://www.meuveiculo.com.br/"
+  },
+  {
+    "nome": "Milani Veículos",
+    "endereco": "Avenida João Pinheiro, 3885",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 1688,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 99303-0707"
+    ],
+    "site": "https://www.instagram.com/milaniveiculosmg"
+  },
+  {
+    "nome": "MM VEÍCULOS",
+    "endereco": "Avenida Seme Simão, 1265",
+    "bairro": "Zona Sul",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 1,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 99976-5684"
+    ],
+    "site": "https://www.instagram.com/mmveiculos.gmm"
+  },
+  {
+    "nome": "Momento Seminovos",
+    "endereco": "Avenida Iraque, 410",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 9,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 99838-1315"
+    ],
+    "site": "https://momentoseminovos.com.br/"
+  },
+  {
+    "nome": "Montana Veículos",
+    "endereco": "Avenida João Pinheiro, 3503",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.7,
+    "totalAvaliacoes": 144,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 99764-7755"
+    ],
+    "site": "http://montanaveiculosudi.com.br/"
+  },
+  {
+    "nome": "Montini Veículos",
+    "endereco": "Avenida João Pinheiro, 3051",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 252,
+    "horariosDeFuncionamento": "Seg: 08:00 – 17:30 | Ter: 08:00 – 17:30 | Qua: 08:00 – 17:30 | Qui: 08:00 – 17:30 | Sex: 08:00 – 17:30 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3238-9629"
+    ],
+    "site": "https://montiniveiculos.com.br/"
+  },
+  {
+    "nome": "Moove Veículos",
+    "endereco": "Avenida Brasil, 2720",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.8,
+    "totalAvaliacoes": 226,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 98402-9088"
+    ],
+    "site": "https://mooveveiculosmg.com.br/"
+  },
+  {
+    "nome": "Morumbas Negócios",
+    "endereco": "Morumbi, Uberlândia",
+    "bairro": "Morumbi",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Mota",
+    "endereco": "Avenida Floriano Peixoto, 623",
+    "bairro": "Centro",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "3253-6666"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Mota&Mota Soluções Financeiras",
+    "endereco": "Avenida Judéia, 695",
+    "bairro": "Jardim Canaã",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": "Seg: 08:30 – 18:00 | Ter: 08:30 – 18:00 | Qua: 08:30 – 18:00 | Qui: 08:30 – 18:00 | Sex: 08:30 – 18:00",
+    "telefones": [
+      "(34) 3222-4520"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Motorscar Premium",
+    "endereco": "Avenida Anselmo Alves dos Santos, 1065",
+    "bairro": "Tibery",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 9,
+    "horariosDeFuncionamento": "Seg: 09:00 – 19:00 | Ter: 09:00 – 19:00 | Qua: 09:00 – 19:00 | Qui: 09:00 – 19:00 | Sex: 09:00 – 19:00 | Sáb: 09:00 – 15:00",
+    "telefones": [
+      "(34) 99940-1165"
+    ],
+    "site": null
+  },
+  {
+    "nome": "MSM",
+    "endereco": "Umuarama, Uberlândia",
+    "bairro": "Umuarama",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "MyCar Broker",
+    "endereco": "Avenida Afonso Pena, 2810",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 172,
+    "horariosDeFuncionamento": "Seg: 08:00 – 17:30 | Ter: 08:00 – 17:30 | Qua: 08:00 – 17:30 | Qui: 08:00 – 17:30 | Sex: 08:00 – 17:30 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 99878-8896"
+    ],
+    "site": "http://www.mycarbroker.com.br/"
+  },
+  {
+    "nome": "Nacional Veículos",
+    "endereco": "Avenida Brasil, 2309",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 3,
+    "horariosDeFuncionamento": "Seg: 09:00 – 18:00 | Ter: 09:00 – 18:00 | Qua: 09:00 – 18:00 | Qui: 09:00 – 18:00 | Sex: 09:00 – 18:00",
+    "telefones": [
+      "(34) 99639-9999"
+    ],
+    "site": "https://nacionaludia.com.br/#/"
+  },
+  {
+    "nome": "Nenê repasse",
+    "endereco": "Rua Professor João Basílio",
+    "bairro": "Martins",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "New Car Veículos",
+    "endereco": "Avenida João Pinheiro, 3532",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.1,
+    "totalAvaliacoes": 108,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 09:00 – 14:00",
+    "telefones": [
+      "(34) 3232-4000"
+    ],
+    "site": "https://mechamenozap.com.br/new-car-veiculos/"
+  },
+  {
+    "nome": "Nissan Cical",
+    "endereco": "Avenida Floriano Peixoto, 3441",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.4,
+    "totalAvaliacoes": 558,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3233-7999"
+    ],
+    "site": "http://cicalnissan.com.br/"
+  },
+  {
+    "nome": "Niterói Veículos",
+    "endereco": "Avenida Brasil, 2295",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.2,
+    "totalAvaliacoes": 69,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 09:00 – 12:00",
+    "telefones": [],
+    "site": "http://www.niteroiveiculos.com.br/"
+  },
+  {
+    "nome": "Normândia Comércio Veículos e Peças",
+    "endereco": "Avenida Segismundo Pereira, 3270",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 1,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3234-1020"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Okar MOTORS",
+    "endereco": "Avenida Floriano Peixoto, 2695",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Okei Veículos",
+    "endereco": "Avenida João Pinheiro, 3600",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.6,
+    "totalAvaliacoes": 354,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3212-3333"
+    ],
+    "site": "https://www.okeiveiculos.com.br/"
+  },
+  {
+    "nome": "Omega Automóveis",
+    "endereco": "Avenida Brasil, 2500",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.4,
+    "totalAvaliacoes": 311,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3212-2821"
+    ],
+    "site": "http://www.omegaautomoveis.com.br/"
+  },
+  {
+    "nome": "Omega Motos",
+    "endereco": "Avenida João Pinheiro, 1570",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": "Seg: 09:00 – 18:00 | Ter: 09:00 – 18:00 | Qua: 09:00 – 18:00 | Qui: 09:00 – 18:00 | Sex: 09:00 – 18:00 | Sáb: 09:00 – 13:00",
+    "telefones": [
+      "(34) 99173-7385"
+    ],
+    "site": null
+  },
+  {
+    "nome": "OPEL MOTORS",
+    "endereco": "Avenida Sílvio Rugani, 990",
+    "bairro": "Tubalina",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Ortovel Ford Uberlândia",
+    "endereco": "Rua Arlindo Massaro, s/n",
+    "bairro": "Umuarama",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 3.8,
+    "totalAvaliacoes": 1376,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 3233-9800"
+    ],
+    "site": "https://uberlandia.ortovel.com.br/"
+  },
+  {
+    "nome": "Ortovel Veículos",
+    "endereco": "Rua Arlindo Massaro, s/n",
+    "bairro": "Umuarama",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.5,
+    "totalAvaliacoes": 2,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3233-9814"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Ortovel Veículos e Peças",
+    "endereco": "Avenida José Andraus Gassani, 10",
+    "bairro": "Minas Gerais",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 3.2,
+    "totalAvaliacoes": 12,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 09:00 – 12:00",
+    "telefones": [
+      "(34) 3233-5177"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Os Parças Veículos",
+    "endereco": "Avenida Francisco Ribeiro, 1047",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 35,
+    "horariosDeFuncionamento": "Seg: 08:30 – 17:30 | Ter: 08:30 – 17:30 | Qua: 08:30 – 17:30 | Qui: 08:30 – 17:30 | Sex: 08:30 – 17:30 | Sáb: 08:30 – 12:00",
+    "telefones": [
+      "(34) 99205-5305"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Osaka Av. João Naves de Ávila - Concessionária Toyota",
+    "endereco": "Avenida João Naves de Ávila, 5450",
+    "bairro": "Santa Luzia",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.1,
+    "totalAvaliacoes": 448,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 2101-9600"
+    ],
+    "site": "https://osakaveiculos.com.br/"
+  },
+  {
+    "nome": "Osaka Av. João Pinheiro - Concessionária Toyota",
+    "endereco": "Avenida João Pinheiro, 3783",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.3,
+    "totalAvaliacoes": 1086,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 2102-4900"
+    ],
+    "site": "https://osakaveiculos.com.br/"
+  },
+  {
+    "nome": "Palhares Veiculos",
+    "endereco": "Avenida Aspirante Mega, 3106",
+    "bairro": "Jardim Patricia",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.8,
+    "totalAvaliacoes": 23,
+    "horariosDeFuncionamento": "Seg: 08:30 – 18:00 | Ter: 08:30 – 18:00 | Qua: 08:30 – 18:00 | Qui: 08:30 – 18:00 | Sex: 08:30 – 18:00 | Sáb: 08:30 – 12:00",
+    "telefones": [
+      "(34) 3217-7724"
+    ],
+    "site": "http://www.palharesveiculos.com.br/"
+  },
+  {
+    "nome": "Particulares",
+    "endereco": "Avenida Nicomedes Alves dos Santos, 3600",
+    "bairro": "Gávea",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4,
+    "totalAvaliacoes": 8,
+    "horariosDeFuncionamento": "Seg: 09:00 – 18:00 | Ter: 09:00 – 18:00 | Qua: 09:00 – 18:00 | Qui: 09:00 – 18:00 | Sex: 09:00 – 18:00 | Sáb: 09:00 – 12:00",
+    "telefones": [
+      "(34) 3232-3001"
+    ],
+    "site": "http://www.particulares.com.br/"
+  },
+  {
+    "nome": "Pax Concept",
+    "endereco": "Avenida João Naves de Ávila, 3164",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.6,
+    "totalAvaliacoes": 99,
+    "horariosDeFuncionamento": "Seg: 09:00 – 18:00 | Ter: 09:00 – 18:00 | Qua: 09:00 – 18:00 | Qui: 09:00 – 18:00 | Sex: 09:00 – 18:00 | Sáb: 09:00 – 12:30",
+    "telefones": [
+      "(34) 3222-0330"
+    ],
+    "site": "https://paxconcept.com.br/"
+  },
+  {
+    "nome": "PEDROSA VEÍCULOS",
+    "endereco": "Avenida João Pinheiro, 1906",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Pegasus Motos",
+    "endereco": "Rua Oscar Gomes de Moreira Júnior, 1121",
+    "bairro": "Tubalina",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.8,
+    "totalAvaliacoes": 53,
+    "horariosDeFuncionamento": "Seg: 09:00 – 19:00 | Ter: 09:00 – 19:00 | Qua: 09:00 – 19:00 | Qui: 09:00 – 19:00 | Sex: 09:00 – 19:00 | Sáb: 09:00 – 15:00",
+    "telefones": [
+      "(34) 99863-8090"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Peugeot Saga France",
+    "endereco": "Avenida João Naves de Ávila, n° 3333",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 1,
+    "totalAvaliacoes": 1,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 3225-9522"
+    ],
+    "site": "http://carros.peugeot.com.br/localize-uma-concessionaria/"
+  },
+  {
+    "nome": "Pieton Concept - Concessionária Multimarcas",
+    "endereco": "Avenida Cesário Alvim, 3755",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.7,
+    "totalAvaliacoes": 79,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 99831-6980"
+    ],
+    "site": "https://pieton.com.br/"
+  },
+  {
+    "nome": "Playpro Bolsas",
+    "endereco": "Rua Pixinguinha",
+    "bairro": "Santa Rosa",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(84) 98781-3600"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Prado Motors - Concessionária Multimarcas",
+    "endereco": "Avenida Brasil, 2310",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.1,
+    "totalAvaliacoes": 37,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 3304-2020"
+    ],
+    "site": "https://www.instagram.com/pradomotors.mg"
+  },
+  {
+    "nome": "Pratinha veículos",
+    "endereco": "Avenida João Pinheiro, 3830",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.5,
+    "totalAvaliacoes": 227,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3232-3242"
+    ],
+    "site": "http://www.pratinhaautomoveis.com.br/"
+  },
+  {
+    "nome": "Premier Driver Transporte Executivo",
+    "endereco": "Praça José Alves dos Santos",
+    "bairro": "Jardim Ipanema",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 83,
+    "horariosDeFuncionamento": "Seg: Atendimento 24 horas | Ter: Atendimento 24 horas | Qua: Atendimento 24 horas | Qui: Atendimento 24 horas | Sex: Atendimento 24 horas | Sáb: Atendimento 24 horas | Dom: Atendimento 24 horas",
+    "telefones": [
+      "(34) 99630-0100"
+    ],
+    "site": "http://www.premierdriver.com.br/"
+  },
+  {
+    "nome": "Primeira Mão Pick-up",
+    "endereco": "Avenida João Naves de Ávila, 3333",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 5,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:01 | Ter: 08:00 – 18:01 | Qua: 08:00 – 18:01 | Qui: 08:00 – 18:01 | Sex: 08:00 – 18:01 | Sáb: 08:00 – 12:01",
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Primeira Mão Seminovos Afonso Pena",
+    "endereco": "Avenida Afonso Pena, 3939",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.5,
+    "totalAvaliacoes": 293,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3239-8684"
+    ],
+    "site": "https://www.primeiramaosaga.com.br/"
+  },
+  {
+    "nome": "Primeira Mão Seminovos Off-Road Uberlândia",
+    "endereco": "Avenida João Naves de Ávila, 3303",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.4,
+    "totalAvaliacoes": 170,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3230-9288"
+    ],
+    "site": "https://www.primeiramaosaga.com.br/"
+  },
+  {
+    "nome": "Primeira Mão Seminovos Saga",
+    "endereco": "Avenida João Naves de Ávila, 3333",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.5,
+    "totalAvaliacoes": 380,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3230-9261"
+    ],
+    "site": "https://www.primeiramaosaga.com.br/"
+  },
+  {
+    "nome": "Primeira Mão Uberlândia Shopping",
+    "endereco": "Avenida Paulo Gracindo, 15",
+    "bairro": "Gávea",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.7,
+    "totalAvaliacoes": 27,
+    "horariosDeFuncionamento": "Seg: 10:00 – 22:00 | Ter: 10:00 – 22:00 | Qua: 10:00 – 22:00 | Qui: 10:00 – 22:00 | Sex: 10:00 – 22:00 | Sáb: 10:00 – 22:00 | Dom: 14:00 – 20:00",
+    "telefones": [
+      "(34) 99936-4845"
+    ],
+    "site": "https://www.primeiramaosaga.com.br/"
+  },
+  {
+    "nome": "Promocar Veículos",
+    "endereco": "Avenida Brasil, 3900",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.8,
+    "totalAvaliacoes": 303,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00 | Dom: 09:00 – 12:00",
+    "telefones": [
+      "(34) 99961-3222"
+    ],
+    "site": "http://www.promocar.com.br/"
+  },
+  {
+    "nome": "Quitcar",
+    "endereco": "Avenida João Pinheiro, 2875",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.8,
+    "totalAvaliacoes": 1336,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 99888-4444"
+    ],
+    "site": "https://quitcar.com.br/"
+  },
+  {
+    "nome": "R & M Veiculos Multimarcar",
+    "endereco": "Avenida Jerônimo José Alves, 1977",
+    "bairro": "Morumbi",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "R1 tipster profissional em futebol",
+    "endereco": "Avenida João Pinheiro, 4000",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.3,
+    "totalAvaliacoes": 4,
+    "horariosDeFuncionamento": "Seg: 07:30 – 18:00 | Ter: 07:30 – 18:00 | Qua: 07:30 – 18:00 | Qui: 07:30 – 18:00 | Sex: 07:30 – 18:00",
+    "telefones": [
+      "(34) 99868-5455"
+    ],
+    "site": "https://www.youtube.com/@RodrigoR1"
+  },
+  {
+    "nome": "Raga Motors",
+    "endereco": "Avenida Brasil, 3603",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.8,
+    "totalAvaliacoes": 310,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 99726-9928"
+    ],
+    "site": "http://instagram.com/ragamotorsudi"
+  },
+  {
+    "nome": "RC caminhoes",
+    "endereco": "Rua Acre, 741",
+    "bairro": "Nossa Senhora das Graças",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 99861-1100"
+    ],
+    "site": "https://www.rccaminhoes.com/"
+  },
+  {
+    "nome": "Real Seminovos",
+    "endereco": "Avenida Doutor Arnaldo Godoy de Souza",
+    "bairro": "Tubalina",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4,
+    "totalAvaliacoes": 1,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Real veículos",
+    "endereco": "Avenida Brasil, 2497",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 3.8,
+    "totalAvaliacoes": 69,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3232-8871"
+    ],
+    "site": "http://realveiculosudi.com.br/"
+  },
+  {
+    "nome": "Renatim Automóveis",
+    "endereco": "Avenida João Pinheiro, 2971",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 384,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 99191-0727"
+    ],
+    "site": "https://instagram.com/renatimautomoveis"
+  },
+  {
+    "nome": "Rennova Veiculos",
+    "endereco": "Avenida João Pinheiro, 2215",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.7,
+    "totalAvaliacoes": 117,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 3306-7273"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Repasse Nenê",
+    "endereco": "Rua Engenheiro Azeli, 1344",
+    "bairro": "Osvaldo Rezende",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 11,
+    "horariosDeFuncionamento": "Seg: 07:30 – 17:30 | Ter: 07:30 – 17:30 | Qua: 07:30 – 17:30 | Qui: 07:30 – 17:30 | Sex: 07:30 – 17:30 | Sáb: 07:30 – 12:00",
+    "telefones": [
+      "(34) 99862-3055"
+    ],
+    "site": "https://www.instagram.com/repasse_nene_automoveis_udia?knvt=czdvdnhwaTRvM2tl"
+  },
+  {
+    "nome": "Rigonato Motors - Automóveis de Qualidade",
+    "endereco": "Avenida Brasil, 3581",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 198,
+    "horariosDeFuncionamento": "Seg: 08:30 – 18:00 | Ter: 08:30 – 18:00 | Qua: 08:30 – 18:00 | Qui: 08:30 – 18:00 | Sex: 08:30 – 18:00 | Sáb: 08:30 – 18:00",
+    "telefones": [
+      "(34) 3226-0715"
+    ],
+    "site": "https://www.instagram.com/rigonatomotors/"
+  },
+  {
+    "nome": "RM Motors - Veículos em Uberlândia",
+    "endereco": "Rua Paraná, 987",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 167,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 99150-3774"
+    ],
+    "site": "http://instagram.com/rmmotors2024"
+  },
+  {
+    "nome": "Rnt Veiculos",
+    "endereco": "Rua Doutor Manoel Tomás Teixeira de Souza, 307",
+    "bairro": "Tocantins",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Robson Car",
+    "endereco": "Tocantins, Uberlândia",
+    "bairro": "Tocantins",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 1,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 18:00",
+    "telefones": [
+      "(34) 98815-2457"
+    ],
+    "site": "http://www.robsoncar.com.br/"
+  },
+  {
+    "nome": "Robson Car Veículos",
+    "endereco": "Avenida João Pinheiro, 3800",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.7,
+    "totalAvaliacoes": 71,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 3493-0846"
+    ],
+    "site": "http://www.robsoncar.com.br/"
+  },
+  {
+    "nome": "Rofe Motors",
+    "endereco": "Avenida Seme Simão, 2250",
+    "bairro": "Jardim Botânico",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.7,
+    "totalAvaliacoes": 38,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:30",
+    "telefones": [
+      "(34) 3225-5990"
+    ],
+    "site": "https://www.rofemotors.com.br/"
+  },
+  {
+    "nome": "RONDON CAR",
+    "endereco": "Rua Ricardo Siquierolli Tucci, 2711",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:30 | Sáb: 07:30 – 12:00",
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Roseclan Motors",
+    "endereco": "Avenida João Pinheiro, 1946",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 8,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 09:00 – 13:00",
+    "telefones": [
+      "(34) 99692-3333"
+    ],
+    "site": "https://www.roseclanmotors.com.br/"
+  },
+  {
+    "nome": "RS Motors",
+    "endereco": "Avenida João Pinheiro, 1889",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.8,
+    "totalAvaliacoes": 41,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 98835-0000"
+    ],
+    "site": "http://www.rsmotorsudi.com.br/"
+  },
+  {
+    "nome": "Saga Citroën",
+    "endereco": "Avenida João Naves de Ávila, 3333",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.1,
+    "totalAvaliacoes": 272,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 3239-8697"
+    ],
+    "site": "https://www.sagafrance.com.br/mg-saga-citroen-uberlandia"
+  },
+  {
+    "nome": "Saga Jeep",
+    "endereco": "Avenida João Naves de Ávila, 3333",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.2,
+    "totalAvaliacoes": 670,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 3230-9275"
+    ],
+    "site": "https://www.sagajeep.com.br/mg-saga-jeep-uberlandia"
+  },
+  {
+    "nome": "Saga Mitsubishi",
+    "endereco": "Avenida João Naves de Ávila, 3333",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 2028-1700"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Saga Peugeot Uberlândia",
+    "endereco": "Avenida João Naves de Ávila, nº 3333",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.3,
+    "totalAvaliacoes": 156,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 3239-8697"
+    ],
+    "site": "https://www.sagapeugeot.com.br/"
+  },
+  {
+    "nome": "Saga Pneus Uberlândia",
+    "endereco": "Avenida João Naves de Ávila, 3333",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.7,
+    "totalAvaliacoes": 3,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3239-8587"
+    ],
+    "site": "https://sagapneus.com.br/"
+  },
+  {
+    "nome": "Saga Ram Uberlândia: Concessionária, RAM 3500, RAM Classic, Minas Gerais",
+    "endereco": "Avenida João Naves de Ávila, 3333",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.7,
+    "totalAvaliacoes": 62,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3230-9277"
+    ],
+    "site": "https://www.sagaram.com.br/saga-ram-uberlandia"
+  },
+  {
+    "nome": "Saga Volkswagen - Uberlândia MG",
+    "endereco": "Avenida João Naves de Ávila, 3303",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.1,
+    "totalAvaliacoes": 1577,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3230-9253"
+    ],
+    "site": "https://www.sagavw.com.br/"
+  },
+  {
+    "nome": "Saga VW Autominas - Grupo Saga",
+    "endereco": "Alameda Uberaba, 3303",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 3.8,
+    "totalAvaliacoes": 293,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3239-8500"
+    ],
+    "site": "http://www.gruposaga.com.br/"
+  },
+  {
+    "nome": "Samurai Motors",
+    "endereco": "Avenida Afonso Pena, 2179",
+    "bairro": "Centro",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 19,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 99202-7613"
+    ],
+    "site": "http://www.samuraimotors.com.br/"
+  },
+  {
+    "nome": "Schettino",
+    "endereco": "Avenida Anselmo Alves dos Santos",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 2.5,
+    "totalAvaliacoes": 2,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Scuderia Motors",
+    "endereco": "Avenida João Pinheiro, 3554",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.2,
+    "totalAvaliacoes": 58,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 3210-8585"
+    ],
+    "site": "https://www.scuderiamotorsudi.com.br/"
+  },
+  {
+    "nome": "Seminovos Movida",
+    "endereco": "Avenida João Naves de Ávila, 3905",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.3,
+    "totalAvaliacoes": 245,
+    "horariosDeFuncionamento": "Seg: 08:00 – 19:00 | Ter: 08:00 – 19:00 | Qua: 08:00 – 19:00 | Qui: 08:00 – 19:00 | Sex: 08:00 – 19:00 | Sáb: 08:00 – 19:00 | Dom: 09:00 – 17:00",
+    "telefones": [
+      "(34) 3199-9591"
+    ],
+    "site": "https://www.seminovosmovida.com.br/"
+  },
+  {
+    "nome": "SEMINOVOS VOLVO",
+    "endereco": "Minas Gerais, Uberlândia",
+    "bairro": "Minas Gerais",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 2,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "SF Motors",
+    "endereco": "Rua Oscar Gomes de Moreira Júnior, 541",
+    "bairro": "Tubalina",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 21,
+    "horariosDeFuncionamento": "Seg: 08:00 – 07:30 | Ter: 08:00 – 07:30 | Qua: 08:00 – 19:30 | Qui: 08:00 – 19:30 | Sex: 08:00 – 07:30 | Sáb: 08:00 – 13:30",
+    "telefones": [
+      "(34) 99317-6313"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Shaulin Jet Ski Multimarcas",
+    "endereco": "Avenida Amazonas, 1380",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.6,
+    "totalAvaliacoes": 25,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00",
+    "telefones": [
+      "(34) 99145-5935"
+    ],
+    "site": null
+  },
+  {
+    "nome": "SHEIK Motor",
+    "endereco": "Avenida Jerônimo José Alves, 2190",
+    "bairro": "Morumbi",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Shineray Moto da Gente Uberlândia Centro",
+    "endereco": "Avenida João Pinheiro, 1183",
+    "bairro": "Centro",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 3,
+    "totalAvaliacoes": 2,
+    "horariosDeFuncionamento": "Seg: 09:00 – 18:00 | Ter: 09:00 – 18:00 | Qua: 09:00 – 18:00 | Qui: 09:00 – 18:00 | Sex: 09:00 – 18:00 | Sáb: 09:00 – 13:00",
+    "telefones": [
+      "(34) 95330-0865"
+    ],
+    "site": "http://www.motodagente.com.br/"
+  },
+  {
+    "nome": "Shineray Moto da Gente Uberlândia Norte",
+    "endereco": "Avenida João Naves de Ávila, 4152",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 3,
+    "totalAvaliacoes": 2,
+    "horariosDeFuncionamento": "Seg: 09:00 – 18:00 | Ter: 09:00 – 18:00 | Qua: 09:00 – 18:00 | Qui: 09:00 – 18:00 | Sex: 09:00 – 18:00 | Sáb: 09:00 – 13:00",
+    "telefones": [
+      "(34) 95330-0761"
+    ],
+    "site": "http://www.motodagente.com.br/"
+  },
+  {
+    "nome": "Shineray Uberlândia",
+    "endereco": "Avenida Afonso Pena, 3570",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.2,
+    "totalAvaliacoes": 145,
+    "horariosDeFuncionamento": "Seg: 09:00 – 19:00 | Ter: 09:00 – 19:00 | Qua: 09:00 – 19:00 | Qui: 09:00 – 19:00 | Sex: 09:00 – 19:00 | Sáb: 09:00 – 13:00",
+    "telefones": [
+      "(34) 98410-5188"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Shopping Das Vans E Utilitários",
+    "endereco": "Rua Gumercindo Silva, 40",
+    "bairro": "Minas Gerais",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.7,
+    "totalAvaliacoes": 83,
+    "horariosDeFuncionamento": "Seg: 08:00 – 17:30 | Ter: 08:00 – 17:30 | Qua: 08:00 – 17:30 | Qui: 08:00 – 17:30 | Sex: 08:00 – 17:30 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3211-6677"
+    ],
+    "site": "http://www.shoppingdasvans.com/"
+  },
+  {
+    "nome": "SIMARRO VEÍCULOS",
+    "endereco": "Avenida João Pinheiro, 2027",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "SM CAMINHÕES",
+    "endereco": "Rua Paraíba, 2596",
+    "bairro": "Umuarama",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 54,
+    "horariosDeFuncionamento": "Seg: 07:00 – 18:00 | Ter: 07:00 – 18:00 | Qua: 07:00 – 18:00 | Qui: 07:00 – 18:00 | Sex: 07:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 99681-9626"
+    ],
+    "site": "https://smcaminhoesudi.com.br/"
+  },
+  {
+    "nome": "Smith Car",
+    "endereco": "Avenida João Pinheiro, 1936",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4,
+    "totalAvaliacoes": 89,
+    "horariosDeFuncionamento": "Seg: 08:30 – 18:30 | Ter: 08:30 – 18:30 | Qua: 08:30 – 18:30 | Qui: 08:30 – 18:30 | Sex: 08:30 – 18:30 | Sáb: 09:00 – 13:00",
+    "telefones": [
+      "(34) 99991-6959"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Sport Automóveis",
+    "endereco": "Rua Ordália Carneiro de Oliveira, 276",
+    "bairro": "Presidente Roosevelt",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3255-8020"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Star Autos",
+    "endereco": "Avenida João Pinheiro, 1453",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 3305-2880"
+    ],
+    "site": null
+  },
+  {
+    "nome": "STILO GAMES",
+    "endereco": "RUA FULANO",
+    "bairro": "Lídice",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Stockcar Veículos",
+    "endereco": "Avenida dos Eucaliptos, 715",
+    "bairro": "Jardim Patricia",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 3.5,
+    "totalAvaliacoes": 2,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3223-5116"
+    ],
+    "site": "http://carros-uberlandia.temusados.com.br/revenda/stock-car-veiculos/uberlandia/19647"
+  },
+  {
+    "nome": "Strada Locadora",
+    "endereco": "Avenida Platina, n° 295",
+    "bairro": "Dona Zulmira",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 99839-2344"
+    ],
+    "site": "http://stradalocadora.com.br/"
+  },
+  {
+    "nome": "Super Novos Multimarcas",
+    "endereco": "Avenida João Pinheiro, 3435",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.8,
+    "totalAvaliacoes": 88,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:30 | Ter: 08:00 – 18:30 | Qua: 08:00 – 18:30 | Qui: 08:00 – 18:30 | Sex: 08:00 – 18:30 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 3212-7002"
+    ],
+    "site": "https://supernovos.com.br/#/"
+  },
+  {
+    "nome": "Supreme Veículos",
+    "endereco": "Avenida João Pessoa, 1158",
+    "bairro": "Martins",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 2,
+    "horariosDeFuncionamento": "Seg: 08:30 – 18:00 | Ter: 08:30 – 18:00 | Qua: 08:30 – 18:00 | Qui: 08:30 – 18:00 | Sex: 08:30 – 18:00 | Sáb: 08:30 – 12:00",
+    "telefones": [
+      "(34) 99865-5050"
+    ],
+    "site": "http://www.supremeveiculos.udi.br/"
+  },
+  {
+    "nome": "Suécia Veículos - Uberlândia-MG",
+    "endereco": "BR-050, Km 66",
+    "bairro": "Distrito Industrial",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.5,
+    "totalAvaliacoes": 263,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00",
+    "telefones": [
+      "(34) 3228-6211"
+    ],
+    "site": "https://www.suecia.com.br/"
+  },
+  {
+    "nome": "Sérgio Souza",
+    "endereco": "Avenida Segismundo Pereira, 1365",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": "Seg: 09:00 – 11:30, 13:00 – 18:00 | Ter: 09:00 – 11:30, 13:00 – 18:00 | Qua: 09:00 – 11:30, 13:00 – 18:00 | Qui: 09:00 – 11:30, 13:00 – 18:00 | Sex: 09:00 – 11:30, 13:00 – 18:00",
+    "telefones": [
+      "(34) 3236-7713"
+    ],
+    "site": null
+  },
+  {
+    "nome": "T4 Motors",
+    "endereco": "Avenida João Pinheiro, 2135",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 9,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 99252-0559"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Targa Motors",
+    "endereco": "Rua das Papoulas, 60",
+    "bairro": "Cidade Jardim",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.6,
+    "totalAvaliacoes": 10,
+    "horariosDeFuncionamento": "Seg: 08:30 – 18:00 | Ter: 08:30 – 18:00 | Qua: 08:30 – 18:00 | Qui: 08:30 – 18:00 | Sex: 08:30 – 18:00 | Sáb: 08:30 – 12:00",
+    "telefones": [
+      "(34) 98409-4082"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Tecar Concessionária Mercedes-Benz Automóveis - Uberlândia",
+    "endereco": "Avenida João Naves de Ávila, 5149",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 564,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 2512-3000"
+    ],
+    "site": "https://www2.mercedes-benz-tecar.com.br/"
+  },
+  {
+    "nome": "Techno Tunning",
+    "endereco": "Avenida João Naves de Ávila, 1231",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 99914-1349"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Teles Car Veículos - Garagem em Uberlândia",
+    "endereco": "Avenida João Pinheiro, 1850",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 199,
+    "horariosDeFuncionamento": "Seg: 08:30 – 18:00 | Ter: 08:30 – 18:00 | Qua: 08:30 – 18:00 | Qui: 08:30 – 18:00 | Sex: 08:30 – 18:00 | Sáb: 08:30 – 13:00",
+    "telefones": [
+      "(34) 99869-1850"
+    ],
+    "site": "https://www.instagram.com/telescarveiculosudi/"
+  },
+  {
+    "nome": "Tend Tudo Automóveis",
+    "endereco": "Avenida Brasil, 2647",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.7,
+    "totalAvaliacoes": 116,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3219-6022"
+    ],
+    "site": "http://www.tendtudoautomoveis.com.br/"
+  },
+  {
+    "nome": "The Doctor motos udi",
+    "endereco": "Avenida Cesário Crosara, 1846",
+    "bairro": "Presidente Roosevelt",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.7,
+    "totalAvaliacoes": 35,
+    "horariosDeFuncionamento": "Seg: 07:00 – 19:30 | Ter: 07:00 – 19:30 | Qua: 07:00 – 19:30 | Qui: 07:00 – 19:30 | Sex: 07:00 – 19:30 | Sáb: 08:00 – 18:00",
+    "telefones": [
+      "(34) 99776-4434"
+    ],
+    "site": "https://thedoctormotosudi.com.br/"
+  },
+  {
+    "nome": "Tiger udi automóveis e negócios imobiliários",
+    "endereco": "Avenida João Pinheiro, 4000",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 99812-2200"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Top Car Veículos",
+    "endereco": "Avenida João Pinheiro, 1916",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.5,
+    "totalAvaliacoes": 67,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 3225-2283"
+    ],
+    "site": "http://topcaruberlandia.com.br/"
+  },
+  {
+    "nome": "TOPATUDO CAMINHÕES",
+    "endereco": "BR-365, 606",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 3.7,
+    "totalAvaliacoes": 6,
+    "horariosDeFuncionamento": "Seg: 07:30 – 18:00 | Ter: 07:30 – 18:00 | Qua: 07:30 – 18:00 | Qui: 07:30 – 18:00 | Sex: 07:30 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 99111-4077"
+    ],
+    "site": "https://www.instagram.com/topatudo.veiculos/"
+  },
+  {
+    "nome": "Tracan PowerSports Uberlândia",
+    "endereco": "Avenida Manoel Madruga, 136",
+    "bairro": "Shopping Park",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 3,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 2512-7990"
+    ],
+    "site": "https://tracanpowersports.com.br/"
+  },
+  {
+    "nome": "Triumph BHR Uberlândia",
+    "endereco": "Avenida Anselmo Alves dos Santos, 1200",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.5,
+    "totalAvaliacoes": 125,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 3255-0000"
+    ],
+    "site": "https://triumphbhr.com.br/"
+  },
+  {
+    "nome": "Trivel Seminovos Uberlândia",
+    "endereco": "Avenida Afonso Pena, 2605",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 3.9,
+    "totalAvaliacoes": 150,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3256-7066"
+    ],
+    "site": "https://trivelseminovos.com.br/"
+  },
+  {
+    "nome": "Trivel Triângulo Veículos",
+    "endereco": "Avenida Afonso Pena, 2699",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.4,
+    "totalAvaliacoes": 13,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3232-7377"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Triângulo Multimarcas",
+    "endereco": "Avenida João Pinheiro, 2101",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 3.1,
+    "totalAvaliacoes": 9,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 98821-0226"
+    ],
+    "site": null
+  },
+  {
+    "nome": "TRUCKVAN",
+    "endereco": "Nossa Sra. das Graças, Uberlândia",
+    "bairro": "Nossa Senhora das Graças",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Ts Motors",
+    "endereco": "Avenida Nicomedes Alves dos Santos, 3600",
+    "bairro": "Morada da Colina",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 3,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00",
+    "telefones": [
+      "(34) 98848-9879"
+    ],
+    "site": "http://tsmotors.com.br/"
+  },
+  {
+    "nome": "TUFÃO MOTORS",
+    "endereco": "Avenida Geraldo Motta Batista",
+    "bairro": "Daniel Fonseca",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Tulio.cars",
+    "endereco": "Rua Lydia Pereira Alves",
+    "bairro": "Laranjeiras",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 3,
+    "totalAvaliacoes": 1,
+    "horariosDeFuncionamento": "Seg: 07:30 – 18:00 | Ter: 07:30 – 18:00 | Qua: 07:30 – 18:00 | Qui: 07:30 – 18:00 | Sex: 07:30 – 18:00 | Sáb: 07:30 – 13:00",
+    "telefones": [
+      "(34) 99216-7603"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Udi Fast Car - Concessionária Multimarcas - Garagem de veículos",
+    "endereco": "Avenida Cesário Alvim, 3758",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.7,
+    "totalAvaliacoes": 303,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 99940-4638"
+    ],
+    "site": "https://www.udifastcar.com.br/"
+  },
+  {
+    "nome": "UDICAR MULTIMARCAS",
+    "endereco": "Rua João Rodrigues de Castro, 420",
+    "bairro": "Jardim Patricia",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 99668-2945"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Uniautos Motors",
+    "endereco": "Avenida João Pinheiro, 1833",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.4,
+    "totalAvaliacoes": 175,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3232-1833"
+    ],
+    "site": "https://uniautosudi.com.br/#/"
+  },
+  {
+    "nome": "Unicar Veículos",
+    "endereco": "Avenida Floriano Peixoto, 3811",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.5,
+    "totalAvaliacoes": 29,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:30",
+    "telefones": [
+      "(34) 99174-3333"
+    ],
+    "site": "https://instagram.com/unicarveiculos33?igshid=MmIzYWVlNDQ5Yg=="
+  },
+  {
+    "nome": "Unidas Aluguel de Carros",
+    "endereco": "Avenida Afonso Pena, 2744",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.1,
+    "totalAvaliacoes": 501,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 2512-0506"
+    ],
+    "site": "https://www.unidas.com.br/"
+  },
+  {
+    "nome": "Unidas Aluguel de Carros",
+    "endereco": "Rua Salgado Filho, 112",
+    "bairro": "Aclimação",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.1,
+    "totalAvaliacoes": 330,
+    "horariosDeFuncionamento": "Seg: 04:30 – 01:00 | Ter: 04:30 – 01:00 | Qua: 04:30 – 01:00 | Qui: 04:30 – 01:00 | Sex: 04:30 – 01:00 | Sáb: 04:30 – 01:00 | Dom: 04:30 – 01:00",
+    "telefones": [
+      "(34) 2512-4310"
+    ],
+    "site": "https://www.unidas.com.br/"
+  },
+  {
+    "nome": "Unimarcas Veículos",
+    "endereco": "Avenida João Pinheiro, 1569",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.7,
+    "totalAvaliacoes": 118,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 14:00",
+    "telefones": [
+      "(34) 3214-0808"
+    ],
+    "site": "http://www.unimarcasveiculos.com.br/"
+  },
+  {
+    "nome": "Unique Motors",
+    "endereco": "Avenida João Pessoa, 1146",
+    "bairro": "Martins",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 7,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:30 | Ter: 08:00 – 18:30 | Qua: 08:00 – 18:30 | Qui: 08:00 – 18:30 | Sex: 08:00 – 18:30 | Sáb: 08:00 – 18:30",
+    "telefones": [
+      "(34) 98426-7331"
+    ],
+    "site": "http://instagram.com/uniquemotorsudi"
+  },
+  {
+    "nome": "Universal Motors",
+    "endereco": "Rua Roosevelt de Oliveira, 283",
+    "bairro": "Centro",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "3235-4676"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Up Motors - Garagem de Veículos Multimarcas",
+    "endereco": "Avenida João Pinheiro, 2845",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 211,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 99838-8727"
+    ],
+    "site": "https://upmotorsudi.com.br/"
+  },
+  {
+    "nome": "Urca Caoa Chery Uberlândia: Venda, Carros, Novos, Seminovos, Consórcio, Peças MG",
+    "endereco": "Avenida João Naves de Ávila, 3330",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4,
+    "totalAvaliacoes": 231,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3210-5010"
+    ],
+    "site": "https://www.urcachery.com.br/"
+  },
+  {
+    "nome": "Urca Gac",
+    "endereco": "Avenida João Naves de Ávila, 3873",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.5,
+    "totalAvaliacoes": 28,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 2589-2200"
+    ],
+    "site": "http://www.urcagac.com.br/"
+  },
+  {
+    "nome": "Urca Seminovos Uberlândia: Venda, Compra, Carros, Veículos, Financiamento MG",
+    "endereco": "Avenida João Naves de Ávila, 3591",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.2,
+    "totalAvaliacoes": 114,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 3255-2400"
+    ],
+    "site": "http://urcaseminovos.com.br/"
+  },
+  {
+    "nome": "Uriel Cars",
+    "endereco": "Avenida João Naves de Ávila, 2565",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 240,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 99160-4044"
+    ],
+    "site": "https://urielcars.com.br/"
+  },
+  {
+    "nome": "V'Car Motors",
+    "endereco": "Rua Oscar Gomes de Moreira Júnior, 670",
+    "bairro": "Tubalina",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 2,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 99236-8979"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Vaapty Select - Uberlândia",
+    "endereco": "Avenida Floriano Peixoto, 4291",
+    "bairro": "Custódio Pereira",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.8,
+    "totalAvaliacoes": 221,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 99996-9100"
+    ],
+    "site": "https://vaaptyselectuberlandia.com/"
+  },
+  {
+    "nome": "Vaapty Uberlândia Rondon",
+    "endereco": "Avenida Rondon Pacheco, 1667",
+    "bairro": "Lídice",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.3,
+    "totalAvaliacoes": 9,
+    "horariosDeFuncionamento": "Seg: 09:00 – 18:00 | Ter: 09:00 – 18:00 | Qua: 09:00 – 18:00 | Qui: 09:00 – 18:00 | Sex: 09:00 – 18:00 | Sáb: 09:00 – 13:00",
+    "telefones": [
+      "(34) 3257-2197"
+    ],
+    "site": "https://www.vaaptyuberlandiarondon.com/"
+  },
+  {
+    "nome": "Vaapty UDI Tibery",
+    "endereco": "Rua Rotary Club, 135",
+    "bairro": "Tibery",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.6,
+    "totalAvaliacoes": 252,
+    "horariosDeFuncionamento": "Seg: 09:00 – 18:00 | Ter: 09:00 – 18:00 | Qua: 09:00 – 18:00 | Qui: 09:00 – 18:00 | Sex: 09:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 99772-7211"
+    ],
+    "site": "https://www.vaapty.com/uberlandiaudi"
+  },
+  {
+    "nome": "Vamaq Motors",
+    "endereco": "Avenida Francisco Galassi, 1434",
+    "bairro": "Copacabana",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 7,
+    "horariosDeFuncionamento": "Seg: 08:30 – 18:00 | Ter: 08:30 – 18:00 | Qua: 08:30 – 18:00 | Qui: 08:30 – 18:00 | Sex: 08:30 – 18:00 | Sáb: 08:30 – 13:00",
+    "telefones": [
+      "(34) 3046-4252"
+    ],
+    "site": "https://vamaqmotors.com.br/"
+  },
+  {
+    "nome": "VANILDÃO VEICULOS",
+    "endereco": "Avenida Maestro Vila Lobos, 320",
+    "bairro": "Tubalina",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 1,
+    "horariosDeFuncionamento": "Seg: 08:00 – 17:00 | Ter: 08:00 – 17:00 | Qua: 08:00 – 17:00 | Qui: 08:00 – 17:00 | Sex: 08:00 – 17:00",
+    "telefones": [
+      "(34) 99765-6914"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Ventura Marine | Uberlândia",
+    "endereco": "Avenida João Naves de Ávila, 2999",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.5,
+    "totalAvaliacoes": 46,
+    "horariosDeFuncionamento": "Seg: 08:00 – 17:30 | Ter: 08:00 – 17:30 | Qua: 08:00 – 17:30 | Qui: 08:00 – 17:30 | Sex: 08:00 – 17:30 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 99985-1532"
+    ],
+    "site": "https://venturauberlandia.com.br/"
+  },
+  {
+    "nome": "Via Boat Marine Motors",
+    "endereco": "Rua Doutor Luiz Antônio Waack, 450",
+    "bairro": "Marta Helena",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 9,
+    "horariosDeFuncionamento": "Seg: 07:30 – 17:50 | Ter: 07:30 – 17:50 | Qua: 07:30 – 17:50 | Qui: 07:30 – 17:50 | Sex: 07:30 – 17:50",
+    "telefones": [
+      "(34) 3226-4433"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Viana Automóveis",
+    "endereco": "Avenida João Pinheiro, 1394",
+    "bairro": "Centro",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "vibe motors",
+    "endereco": "Acesso à Avenida Brasil",
+    "bairro": "Centro",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 14:00",
+    "telefones": [
+      "(34) 99696-2086"
+    ],
+    "site": null
+  },
+  {
+    "nome": "VIP COMERCIO VAREJISTA DE VESTUARIO LTDA",
+    "endereco": "Avenida Rio Mississipi, 1391",
+    "bairro": "Mansour",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [
+      "(34) 99268-8881"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Vitória Veículos",
+    "endereco": "Rua Paraíba, 2567",
+    "bairro": "Umuarama",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 1,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [],
+    "site": "http://meuveiculo.com.br/"
+  },
+  {
+    "nome": "VMG MULTIMARCAS",
+    "endereco": "Rua José Rezende dos Santos, 922",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.4,
+    "totalAvaliacoes": 28,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 13:00",
+    "telefones": [
+      "(34) 98405-7325"
+    ],
+    "site": "https://www.instagram.com/vmg.multimarcas?igsh=MTI3dG11Y25xaGtwdA==&utm_source=qr"
+  },
+  {
+    "nome": "VOLTROCAR MULTIMARCAS",
+    "endereco": "Avenida Brasil, 2309",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 8,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 99639-9999"
+    ],
+    "site": "https://voltrocar.com.br/"
+  },
+  {
+    "nome": "VP Motors",
+    "endereco": "Avenida João Pinheiro, 4050",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:30",
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "Wild Car",
+    "endereco": "Avenida João Pinheiro",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.3,
+    "totalAvaliacoes": 8,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 3211-7799"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Work Vans",
+    "endereco": "Rua Gumercindo Silva, 2-110",
+    "bairro": "Minas Gerais",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": null,
+    "totalAvaliacoes": null,
+    "horariosDeFuncionamento": null,
+    "telefones": [],
+    "site": null
+  },
+  {
+    "nome": "WS CONSÓRCIOS DISAL",
+    "endereco": "Avenida Ana Godoy De Sousa, 1974",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.4,
+    "totalAvaliacoes": 14,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 99935-3227"
+    ],
+    "site": "https://www.instagram.com/wsconsorcios/"
+  },
+  {
+    "nome": "X Motors - Veículos em Uberlândia",
+    "endereco": "Avenida João Pinheiro, 3250",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.9,
+    "totalAvaliacoes": 364,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(34) 99631-7070"
+    ],
+    "site": "https://www.instagram.com/xmotors.udi"
+  },
+  {
+    "nome": "XCMG Triama Norte",
+    "endereco": "Avenida Professora Minervina Candida Oliveira, 2562",
+    "bairro": "Bom Jesus",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 5,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00",
+    "telefones": [
+      "(34) 99948-1882"
+    ],
+    "site": null
+  },
+  {
+    "nome": "Zero34 Auto | VR MULTIMARCAS",
+    "endereco": "Avenida João Pinheiro, 1896",
+    "bairro": "Nossa Senhora Aparecida",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 20,
+    "horariosDeFuncionamento": "Seg: 09:00 – 18:00 | Ter: 09:00 – 18:00 | Qua: 09:00 – 18:00 | Qui: 09:00 – 18:00 | Sex: 09:00 – 18:00 | Sáb: 09:00 – 13:00",
+    "telefones": [
+      "(34) 99303-3131"
+    ],
+    "site": "https://wa.me/c/553493033131"
+  },
+  {
+    "nome": "ZMotors Multimarcas - Automóveis em Uberlândia",
+    "endereco": "Avenida Brasil, 2791",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 5,
+    "totalAvaliacoes": 133,
+    "horariosDeFuncionamento": "Seg: 08:30 – 18:00 | Ter: 08:30 – 18:00 | Qua: 08:30 – 18:00 | Qui: 08:30 – 18:00 | Sex: 08:30 – 18:00 | Sáb: 09:00 – 13:00",
+    "telefones": [
+      "(34) 99891-2905"
+    ],
+    "site": "https://instagram.com/zmotors.multimarcas"
+  },
+  {
+    "nome": "Zé Maria Automóveis | Revenda de carros em Uberlândia, MG",
+    "endereco": "Avenida João Pinheiro, 3135",
+    "bairro": "Brasil",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.5,
+    "totalAvaliacoes": 144,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:30",
+    "telefones": [
+      "(34) 3212-1606"
+    ],
+    "site": "https://zemariaautomoveis.com.br/#/estoque"
+  },
+  {
+    "nome": "Águia Branca Seminovos Uberlândia",
+    "endereco": "Avenida João Naves de Ávila, 4189",
+    "bairro": "Santa Mônica",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4.2,
+    "totalAvaliacoes": 21,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(32) 4004-9770"
+    ],
+    "site": "https://aguiabrancaseminovos.com.br/"
+  },
+  {
+    "nome": "Águia Branca Seminovos Uberlândia JN",
+    "endereco": "Avenida João Naves de Ávila, 5450",
+    "bairro": "Pampulha",
+    "cidade": "Uberlândia",
+    "siglaEstado": "MG",
+    "avaliacao": 4,
+    "totalAvaliacoes": 4,
+    "horariosDeFuncionamento": "Seg: 08:00 – 18:00 | Ter: 08:00 – 18:00 | Qua: 08:00 – 18:00 | Qui: 08:00 – 18:00 | Sex: 08:00 – 18:00 | Sáb: 08:00 – 12:00",
+    "telefones": [
+      "(32) 4004-9770"
+    ],
+    "site": "https://aguiabrancaseminovos.com.br/"
+  }
+]

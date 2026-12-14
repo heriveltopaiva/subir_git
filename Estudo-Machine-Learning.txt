@@ -1,0 +1,329 @@
+ESTUDO COMPLETO - MACHINE LEARNING
+Baseado no post de @ogawaedu - "Machine Learning ❤️"
+=====================================================
+
+Este material aprofunda os 6 temas do carrossel, com conceito, fórmula, quando usar, exemplo prático e pegadinhas de prova/entrevista.
+
+-----------------------------------------------------
+1. CORRELAÇÃO - Pearson, Spearman e Kendall
+-----------------------------------------------------
+
+O QUE É:
+Correlação mede o quanto duas variáveis se movem juntas. Vai de -1 a +1.
++1 = sobem juntas perfeitamente
+0 = nenhuma relação linear/monotônica
+-1 = uma sobe quando a outra desce
+
+1.1 PEARSON (r)
+Fórmula: r = covariância(X,Y) / (desvio_padrão(X) * desvio_padrão(Y))
+
+O que mede: relação LINEAR entre variáveis contínuas.
+Exemplo: altura vs peso. Em geral, quanto maior a altura, maior o peso, de forma quase linear.
+
+Quando usar:
+- As duas variáveis são contínuas
+- A relação parece uma reta no gráfico de dispersão
+- Os dados são mais ou menos normais, sem outliers extremos
+
+Cuidado:
+- MUITO sensível a outliers. Um ponto fora da curva pode mudar o r completamente.
+- Correlação NÃO é causalidade. Sorvete e afogamentos têm correlação alta no verão, mas um não causa o outro. O calor causa os dois.
+- Se a relação for curva (ex: em forma de U), o Pearson pode dar perto de 0 mesmo havendo relação forte.
+
+1.2 SPEARMAN (rho)
+Fórmula: igual ao Pearson, mas aplicado aos RANKS (posições) e não aos valores brutos.
+
+O que mede: relação MONOTÔNICA. Ou seja, se X sobe, Y sobe (ou desce), mas não precisa ser em linha reta. Pode ser curva, desde que sempre suba ou sempre desça.
+
+Exemplo: horas de estudo vs nota no concurso. Dobrar as horas não dobra a nota, mas quem estuda mais tende a tirar nota maior. Spearman capta isso bem.
+
+Quando usar:
+- Dados ordinais (ex: ranking, nota de 1 a 5)
+- Relação não-linear mas monotônica
+- Tem outliers e você quer algo mais robusto
+
+Vantagem: robusto a outliers, porque o rank de um valor absurdo continua sendo só "o maior".
+
+1.3 KENDALL'S TAU (tau)
+Fórmula: tau = (pares concordantes - pares discordantes) / total de pares
+
+O que mede: probabilidade de concordância de ordem.
+Pegue dois pares quaisquer (A e B). Se A > B em X e também A > B em Y, é concordante. Se inverte, é discordante.
+
+Exemplo: comparar o ranking de dois juízes em um concurso. Se os dois ordenam os candidatos de forma parecida, tau é alto.
+
+Quando usar:
+- Amostras pequenas
+- Muitos valores empatados (ties)
+- Você quer uma interpretação mais probabilística: "qual a chance de a ordem se manter?"
+
+RESUMO RÁPIDO PARA DECIDIR:
+- Relação linear + sem outlier forte = Pearson
+- Relação monotônica / curva / com outlier = Spearman
+- Amostra pequena / muitos empates / quer probabilidade de concordância = Kendall
+
+EXERCÍCIO MENTAL:
+Você tem: preço do carro vs ano de fabricação. Qual usar?
+Resposta: Pearson funciona, mas Spearman costuma ser melhor porque a depreciação não é perfeitamente linear (carro novo perde muito valor no 1º ano, depois estabiliza).
+
+-----------------------------------------------------
+2. VARIÂNCIA E DESVIO PADRÃO
+-----------------------------------------------------
+
+O QUE É:
+Medem o ESPALHAMENTO dos dados em torno da média. Dois conjuntos podem ter a mesma média e serem totalmente diferentes.
+
+Exemplo clássico:
+Turma A notas: 7, 7, 7, 7, 7 -> média 7, todo mundo igual
+Turma B notas: 0, 5, 7, 10, 13 -> média 7, mas super espalhada
+
+2.1 VARIÂNCIA (sigma²)
+Fórmula populacional: sigma² = média de (x_i - média)²
+Fórmula amostral: s² = soma de (x_i - média)² / (n - 1)
+
+Por que elevar ao quadrado?
+Se somar só (x_i - média), o resultado sempre dá 0, porque os desvios positivos cancelam os negativos. Elevar ao quadrado resolve isso e penaliza mais os desvios grandes.
+
+Problema: a unidade fica ao quadrado.
+Ex: se os dados estão em reais (R$), a variância está em R$². Ninguém pensa em "reais ao quadrado".
+
+Por que na amostra divide por (n-1) e não por n?
+Correção de Bessel. Ao usar a média da amostra (e não a média real da população), você subestima a variância. Dividir por (n-1) corrige isso.
+
+2.2 DESVIO PADRÃO (sigma)
+Fórmula: sigma = raiz quadrada da variância
+
+É a medida que você vai usar 95% das vezes, porque volta para a unidade original.
+Ex: média de preço de carros = R$ 80.000, desvio padrão = R$ 15.000. Isso significa que a maioria dos carros está entre R$ 65.000 e R$ 95.000.
+
+REGRA PRÁTICA - 68-95-99.7 (para dados normais):
+- 68% dos dados estão a até 1 desvio padrão da média
+- 95% estão a até 2 desvios padrão
+- 99,7% estão a até 3 desvios padrão
+
+APLICAÇÃO EM MACHINE LEARNING:
+- Normalização / Padronização: (x - média) / desvio padrão. Deixa todas as features na mesma escala, o que ajuda muito modelos como Regressão, KNN e Redes Neurais.
+- Detecção de outliers: valor a mais de 3 desvios da média é suspeito.
+- Entender se seu modelo é estável: se o erro varia muito, o desvio padrão do erro é alto.
+
+-----------------------------------------------------
+3. DELINEAMENTO EXPERIMENTAL
+-----------------------------------------------------
+
+O QUE É:
+Como organizar um experimento para testar o efeito de fatores, sem confundir o resultado com outras variáveis.
+
+Imagine que você quer testar qual anúncio vende mais carro: foto A vs foto B. Se você mostrar A de manhã e B à noite, não sabe se a diferença foi da foto ou do horário. Delineamento resolve isso.
+
+3.1 FATORIAL COMPLETO
+Testa TODAS as combinações possíveis dos fatores.
+
+Exemplo: 2 fatores
+- Foto: A ou B (2 níveis)
+- Texto: curto ou longo (2 níveis)
+Total: 2 x 2 = 4 combinações: A-curto, A-longo, B-curto, B-longo
+
+Vantagem: você descobre não só o efeito de cada fator, mas a INTERAÇÃO entre eles. Talvez a foto A seja melhor com texto curto, mas a foto B seja melhor com texto longo. Só o fatorial completo mostra isso.
+
+Desvantagem: explode rápido. 5 fatores com 3 níveis cada = 3^5 = 243 combinações. Fica caro.
+
+3.2 BLOCOS CASUALIZADOS (DBC)
+Você agrupa unidades parecidas em BLOCOS para controlar uma fonte de variação que você NÃO quer testar, mas sabe que atrapalha.
+
+Exemplo: testar 3 tipos de fertilizante em plantações. O solo do lado norte é mais fértil que o do sul. Se você colocar um fertilizante só no norte, vai parecer melhor por causa do solo, não do fertilizante.
+
+Solução: divide o terreno em blocos (norte, centro, sul) e dentro de CADA bloco testa os 3 fertilizantes. Assim, cada fertilizante passa por todos os tipos de solo.
+
+Exemplo em vendas: testar 3 scripts de vendas em 3 vendedores com níveis diferentes. O vendedor é o bloco. Cada vendedor testa os 3 scripts.
+
+3.3 QUADRADO LATINO
+Controla DUAS fontes de variação ao mesmo tempo (linhas e colunas).
+
+Exemplo: testar 4 layouts de loja.
+- Linhas = 4 semanas diferentes
+- Colunas = 4 lojas diferentes
+Cada layout aparece 1 vez em cada semana e 1 vez em cada loja. Assim, nem a semana nem a loja distorcem o resultado.
+
+Tabela exemplo (4x4):
+Semana 1: Loja1=A, Loja2=B, Loja3=C, Loja4=D
+Semana 2: Loja1=B, Loja2=C, Loja3=D, Loja4=A
+Semana 3: Loja1=C, Loja2=D, Loja3=A, Loja4=B
+Semana 4: Loja1=D, Loja2=A, Loja3=B, Loja4=C
+
+RESUMO:
+- Quer ver interação entre fatores e tem poucas combinações = Fatorial Completo
+- Tem 1 fonte de variação chata para controlar = Blocos Casualizados
+- Tem 2 fontes de variação chatas para controlar = Quadrado Latino
+
+-----------------------------------------------------
+4. MODELOS LINEARES GENERALIZADOS (GLM)
+-----------------------------------------------------
+
+O QUE É:
+Uma família que unifica vários modelos de regressão. A ideia: nem toda variável resposta é contínua e normal.
+
+A estrutura do GLM tem 3 partes:
+1. PREDITOR LINEAR: eta = b0 + b1*x1 + b2*x2 + ...
+2. FUNÇÃO DE LIGAÇÃO (g): conecta a média da resposta ao preditor linear. g(media) = eta
+3. DISTRIBUIÇÃO DA RESPOSTA: qual distribuição os dados seguem (Normal, Binomial, Poisson, etc.)
+
+4.1 REGRESSÃO LINEAR (clássica)
+- Resposta: contínua (ex: preço do carro, temperatura)
+- Distribuição: Normal
+- Função de ligação: identidade. media = eta
+- Exemplo: prever preço do carro baseado em ano, km e marca.
+
+4.2 REGRESSÃO LOGÍSTICA
+- Resposta: binária (sim/não, comprou/não comprou, 0/1)
+- Distribuição: Binomial
+- Função de ligação: logit. log(p / (1-p)) = eta
+- Saída: probabilidade entre 0 e 1, pela função sigmoide: p = 1 / (1 + e^-eta)
+- Exemplo: probabilidade de um lead fechar a compra dado que ele clicou no anúncio e visitou a loja.
+
+Por que não usar regressão linear para sim/não?
+Porque ela pode prever 1.5 ou -0.3, que não fazem sentido como probabilidade. A logística trava a saída entre 0 e 1.
+
+4.3 REGRESSÃO DE POISSON
+- Resposta: contagem (0, 1, 2, 3...)
+- Distribuição: Poisson
+- Função de ligação: log. log(media) = eta
+- Exemplo: quantos carros uma loja vende por dia, quantos clientes entram por hora, quantos cliques um anúncio recebe.
+
+Cuidado: Poisson assume que média = variância. Se seus dados têm variância muito maior que a média (superdispersão), use Binomial Negativa.
+
+OUTROS GLMs QUE VALE CONHECER:
+- Gamma: para valores positivos contínuos e assimétricos, como tempo de espera ou valor de sinistro.
+- Multinomial: para resposta com mais de 2 categorias (ex: qual marca o cliente escolheu: A, B ou C).
+
+COMO INTERPRETAR:
+Em GLM, os coeficientes não são interpretados direto como na regressão linear, porque passam pela função de ligação.
+- Na logística: exp(b) = razão de chances (odds ratio). Se b = 0.7 para "visitou a loja", exp(0.7) = 2.0. Ou seja, quem visitou tem 2x mais chance de comprar.
+- Na Poisson: exp(b) = multiplicador na contagem média.
+
+-----------------------------------------------------
+5. BACKPROPAGATION (RETROPROPAGAÇÃO)
+-----------------------------------------------------
+
+O QUE É:
+O algoritmo que ensina uma rede neural, ajustando os pesos para diminuir o erro.
+
+Pense assim: a rede chuta um valor. Ela erra. A pergunta é: qual peso é mais culpado pelo erro? O backprop responde isso, e aí cada peso é corrigido proporcionalmente à sua culpa.
+
+AS 3 ETAPAS (em loop, milhares de vezes):
+
+ETAPA 1 - FORWARD PASS (ida)
+A entrada passa camada por camada até sair a previsão.
+Exemplo simples: entrada x -> peso w -> soma -> função de ativação -> previsão y_pred
+Depois calcula a PERDA (Loss): o quanto errou.
+Ex: Loss = (y_real - y_pred)² (erro quadrático)
+
+ETAPA 2 - BACKWARD PASS (volta) - O coração do backprop
+O erro volta de trás para frente, usando a REGRA DA CADEIA do cálculo.
+
+A fórmula do post:
+dL/dw = (dL / d y_pred) * (d y_pred / d h) * (d h / d w)
+
+Traduzindo:
+- dL / d y_pred: quanto a perda muda se a previsão mudar?
+- d y_pred / d h: quanto a previsão muda se a camada escondida mudar?
+- d h / d w: quanto a camada escondida muda se o peso mudar?
+
+Multiplicando os três, você descobre: quanto a perda muda se ESSE peso mudar? Isso é o gradiente.
+
+Intuição: é como rastrear a culpa. Se o erro final foi grande, você vai voltando e vendo quem contribuiu mais.
+
+ETAPA 3 - ATUALIZAÇÃO DOS PESOS
+Fórmula: w_novo = w_antigo - taxa_de_aprendizado * gradiente
+Ou: w_novo = w_antigo - eta * (dL / d w_antigo)
+
+- eta (taxa de aprendizado) é o tamanho do passo.
+- Se eta for muito grande: você pula por cima do mínimo e nunca converge, fica oscilando.
+- Se eta for muito pequeno: demora uma eternidade para aprender.
+- Valores comuns: 0.001, 0.01, 0.1. Na prática, usa-se otimizadores como Adam que ajustam isso sozinhos.
+
+EXEMPLO NUMÉRICO SUPER SIMPLES:
+Você quer que a rede aprenda que 2 * 3 = 6.
+Peso inicial w = 0. Perda = (6 - 0)² = 36.
+Gradiente diz: "aumenta o w". w vira 1. Perda = (6 - 3)² = 9.
+De novo: w vira 1.8. Perda = (6 - 5.4)² = 0.36.
+E assim vai até w chegar perto de 2.
+
+PROBLEMAS CLÁSSICOS:
+- Vanishing Gradient (gradiente sumindo): em redes muito profundas, o gradiente vai ficando cada vez menor ao voltar, e as primeiras camadas quase não aprendem. Solução: usar ReLU no lugar de Sigmoid, e arquiteturas com skip connections (ResNet).
+- Exploding Gradient (gradiente explodindo): o gradiente fica gigante e os pesos explodem. Solução: gradient clipping (cortar o gradiente).
+- Overfitting: a rede decora os dados de treino e vai mal em dados novos. Solução: mais dados, dropout, regularização.
+
+-----------------------------------------------------
+6. MECANISMO DE ATENÇÃO (ATTENTION) EM LLMs
+-----------------------------------------------------
+
+O QUE É:
+Antes do Transformer (2017), os modelos liam palavra por palavra em sequência e esqueciam o começo da frase. A atenção resolveu isso: o modelo olha para TODAS as palavras ao mesmo tempo e decide em quais prestar atenção para entender cada palavra.
+
+Exemplo: "O banco da praça está quebrado, vou sentar no outro banco."
+A palavra "banco" aparece 2 vezes com sentidos diferentes. Para entender o segundo "banco", o modelo precisa prestar atenção em "sentar", "outro", etc. A atenção faz isso.
+
+PASSO A PASSO:
+
+PASSO 1 - EMBEDDINGS
+Cada palavra vira um vetor de números (ex: 512 dimensões) que representa o significado dela. Palavras parecidas ficam com vetores parecidos.
+
+PASSO 2 - CRIAR Q, K, V
+Para cada palavra, criamos 3 vetores a partir do embedding dela, multiplicando por 3 matrizes aprendidas (Wq, Wk, Wv):
+- Q (Query / Pergunta): "O que eu estou procurando?"
+- K (Key / Chave): "O que eu tenho para oferecer?"
+- V (Value / Valor): "Qual é o meu conteúdo real?"
+
+Analogia: é como um sistema de busca.
+Você faz uma pergunta (Q), compara com as chaves dos documentos (K) para ver qual é relevante, e pega o conteúdo (V) dos mais relevantes.
+
+PASSO 3 - CALCULAR OS SCORES
+Fórmula do post:
+Attention(Q,K,V) = softmax( Q * K^T / raiz(d_k) ) * V
+
+Desmontando:
+- Q * K^T: produto escalar. Mede o quanto cada Query combina com cada Key. Se Q e K são parecidos, o score é alto.
+- / raiz(d_k): divide pela raiz da dimensão da chave. Sem isso, em dimensões grandes os scores ficam gigantes e o softmax trava. É só um ajuste de escala.
+- softmax: transforma os scores em probabilidades que somam 1. Ex: [0.7, 0.2, 0.1]. Agora sabemos que a palavra deve prestar 70% de atenção na primeira, 20% na segunda, etc.
+- * V: multiplica esses pesos pelos Values. O resultado é uma média ponderada: uma mistura das palavras mais relevantes.
+
+PASSO 4 - SAÍDA CONTEXTUAL
+Cada palavra agora tem um novo vetor que NÃO é só ela, mas ela + o contexto das palavras importantes ao redor. É por isso que o mesmo "banco" vira dois vetores diferentes dependendo da frase.
+
+CONCEITOS QUE VÊM JUNTO:
+- Self-Attention: a atenção dentro da mesma frase (a palavra presta atenção nas outras palavras da mesma frase). É o que vimos acima.
+- Multi-Head Attention: em vez de fazer 1 atenção, o modelo faz várias em paralelo (ex: 8 ou 12 cabeças). Cada cabeça aprende um tipo de relação diferente: uma pode focar em sujeito-verbo, outra em adjetivo-substantivo, outra em posição, etc. No final, junta tudo.
+- Masked Attention (no decoder): ao gerar texto, o modelo não pode olhar para as palavras do futuro, senão ele "cola" a resposta. A máscara zera os scores das palavras futuras.
+- Cross-Attention: em tradução, por exemplo, a frase em português presta atenção na frase em inglês. Q vem de uma língua, K e V vêm da outra.
+
+POR QUE ISSO MUDOU TUDO:
+- Paralelização: como olha tudo ao mesmo tempo, dá para treinar em GPUs muito mais rápido que RNNs, que eram sequenciais.
+- Memória longa: consegue relacionar palavras que estão longe uma da outra na frase/texto.
+- Base de tudo: GPT, BERT, Claude, Gemini, Llama - todos são Transformers baseados em atenção.
+
+-----------------------------------------------------
+ROTEIRO DE ESTUDO SUGERIDO (7 DIAS)
+-----------------------------------------------------
+
+Dia 1: Correlação - Faça 3 gráficos de dispersão à mão ou no Excel: um linear, um curvo, um com outlier. Calcule Pearson e Spearman e compare.
+Dia 2: Variância / Desvio - Pegue preços de 10 carros à venda. Calcule média, variância e desvio. Interprete: a maioria está em que faixa?
+Dia 3: Delineamento - Desenhe um experimento para testar 2 versões de anúncio. Qual delineamento você usaria? Por quê?
+Dia 4: GLM - Liste 3 problemas seus: um de preço (linear), um de sim/não (logística), um de contagem (Poisson).
+Dia 5: Backprop - Refaça o exemplo numérico simples com papel e calculadora. Depois assista um vídeo de "neural network from scratch".
+Dia 6: Atenção - Leia a frase "O animal não atravessou a rua porque estava cansado". Quem estava cansado? Como a atenção resolveria isso? Releia o passo a passo.
+Dia 7: Revisão - Tente explicar cada um dos 6 temas em 1 minuto, sem olhar. Se travar, volte no tema.
+
+-----------------------------------------------------
+GLOSSÁRIO RÁPIDO
+-----------------------------------------------------
+- Feature: variável de entrada (ex: ano, km, marca)
+- Target / Label: o que você quer prever (ex: preço)
+- Loss / Perda: medida do erro do modelo
+- Gradiente: direção e intensidade para onde o erro aumenta. O modelo anda na direção contrária.
+- Overfitting: decorar o treino e ir mal no teste
+- Underfitting: nem o treino o modelo aprende direito
+- Embedding: vetor que representa o significado de uma palavra
+- Softmax: transforma números em probabilidades que somam 1
+
+-----------------------------------------------------
+FIM - Bons estudos!
