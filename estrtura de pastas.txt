@@ -1,0 +1,18 @@
+agentes-ia-avancados/
+├── SKILL.md                    ← arquivo acima
+├── modules/
+│   ├── 00-fundamentos.md
+│   ├── 01-crewai.md
+│   ├── 02-llamaindex.md
+│   ├── 03-langchain.md
+│   ├── 04-langgraph.md
+│   └── 05-n8n.md
+├── exercises/
+│   ├── m0-fluxo-desenhado.md
+│   ├── m1-crew-noticias/
+│   ├── m2-agente-pesquisa/
+│   ├── m3-analista-dados/
+│   ├── m4-suporte-triagem/
+│   └── m5-atendimento-multimodal/
+└── final-project/
+    └── README.md

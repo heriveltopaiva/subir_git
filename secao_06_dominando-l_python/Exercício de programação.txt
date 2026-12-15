@@ -1,0 +1,63 @@
+Exercício de programação 1: Exercício 1 - Hello World
+
+
+Exercício 2 - Tipos de Dados
+Escreva um programa que imprima na tela, cada um em uma linha, um número inteiro, um número decimal (float) e um texto (string).
+
+Formato esperado da saída:
+
+42
+
+3.14
+
+Python
+
+
+
+Exercício 3 - Concatenando Valores
+Escreva um programa que leia o nome de uma pessoa usando input() e imprima a mensagem:
+
+
+
+"Olá, <nome>!"
+
+
+
+(com ponto de exclamação no final e quebra de linha no final).
+
+
+
+
+
+Exercício 10 - Condições
+Escreva um programa que:
+
+Leia o nome de um produto e o valor da compra (float).
+
+Calcule o desconto de acordo com as regras:
+
+Compras de R$ 200,00 ou mais: desconto de 20%
+
+Compras de R$ 100,00 até R$ 199,99: desconto de 10%
+
+Compras abaixo de R$ 100,00: sem desconto
+
+Imprima:
+
+O nome do produto.
+
+O percentual de desconto aplicado.
+
+O valor final com duas casas decimais.
+
+Exemplo
+
+Entrada:
+
+Notebook
+250.00
+Saída:
+
+Produto: Notebook
+Desconto: 20%
+Valor final: 200.00
